@@ -1,0 +1,14 @@
+[Unit]
+Description=Run the Varta apple alerts once a day
+
+[Timer]
+# Early morning local time, so a frost warning for tonight arrives with a day
+# to act on it. The forecast is daily, so running more often would only ask
+# the same question again.
+OnCalendar=*-*-* 05:30:00
+# Run on boot if the machine was off at 05:30 rather than skipping the day.
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,769 @@
+{
+  "$comment": "Apple rootstock catalogue. Every field is traceable to an evidence entry; nothing is inferred. Absent knowledge is recorded as null, never as a guess. Vocabulary is kept flat and will be mapped onto MCPD/UPOV descriptors once the schema is agreed with the mentor.",
+  "schema_version": "0.1",
+  "records": [
+    {
+      "id": "M.9",
+      "preferred_name": "M-9",
+      "aliases": [
+        "M9",
+        "M 9",
+        "M.9",
+        "Malling 9",
+        "EMLA 9"
+      ],
+      "series": "Malling",
+      "parentage": null,
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": {
+        "min": 25,
+        "max": 30
+      },
+      "traits": {
+        "precocity": "precocious",
+        "root_system": "shallow",
+        "anchorage": "poor",
+        "requires_support": true,
+        "requires_assured_irrigation": true,
+        "burr_knots": "readily forms",
+        "suckering": "prone",
+        "propagation_ease": null,
+        "soil_adaptability": "tolerant to a wide range of soil and climatic conditions",
+        "waterlogging_tolerance": null,
+        "replant_disease_tolerance": null
+      },
+      "reaction": {
+        "woolly_aphid": "susceptible",
+        "fire_blight": "susceptible",
+        "collar_rot": null,
+        "crown_gall": null,
+        "white_root_rot": "susceptible",
+        "scab": null,
+        "powdery_mildew": null
+      },
+      "recommended_for": [
+        "high density plantation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "tree_size_pct_of_standard",
+            "traits.precocity",
+            "traits.root_system",
+            "traits.anchorage",
+            "traits.requires_support",
+            "traits.requires_assured_irrigation",
+            "traits.burr_knots",
+            "traits.suckering",
+            "traits.soil_adaptability",
+            "reaction.woolly_aphid",
+            "reaction.fire_blight",
+            "recommended_for"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+        },
+        {
+          "fields": [
+            "reaction.white_root_rot",
+            "quantitative.white_root_rot_mortality_pct_at_10g_per_kg"
+          ],
+          "source_file": "mentor doc/uthrakhnad specif.pdf",
+          "page": 3,
+          "region": "Uttarakhand",
+          "grade": "B",
+          "source_held": true,
+          "note": "Transferred, not Kashmir-measured. 100% mortality at 10 g/kg inoculum of Dematophora necatrix.",
+          "quote": "At this dose, all the other rootstocks were found dead on 60th day after inoculation. It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ],
+      "quantitative": {
+        "white_root_rot_mortality_pct_at_10g_per_kg": 100.0
+      }
+    },
+    {
+      "id": "M.9-T339",
+      "preferred_name": "M9-T339",
+      "aliases": [
+        "M9 T339",
+        "M.9 T339"
+      ],
+      "series": "Malling",
+      "parentage": "clonal selection of M.9",
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "relative_vigour_note": "slightly more vigorous than M9-T337"
+      },
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "series",
+            "parentage",
+            "vigour_class",
+            "traits.relative_vigour_note"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Clonal rootstock of M9. Slightly vigorous than M9 T337."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        },
+        {
+          "fields": [
+            "vigour_class"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "Grouping taken from the table's own section heading in the source, not from prose.",
+          "quote": "Dwarf rootstock"
+        }
+      ]
+    },
+    {
+      "id": "M.9-T337",
+      "preferred_name": "M9-T337",
+      "aliases": [
+        "M9 T337",
+        "M.9 T337",
+        "M9T337"
+      ],
+      "series": "Malling",
+      "parentage": "improved clone of M.9",
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "origin_programme": "Dutch research programmes",
+        "propagation_ease": "easier to propagate than M.9",
+        "burr_knots": "produces less than M.9"
+      },
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "traits.origin_programme",
+            "traits.propagation_ease",
+            "traits.burr_knots"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Developed from Dutch research programs. It is an improved clone of M9 that can be easily propagated than M9 and produces less burr knots"
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        },
+        {
+          "fields": [
+            "vigour_class"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "Grouping taken from the table's own section heading in the source, not from prose.",
+          "quote": "Dwarf rootstock"
+        }
+      ]
+    },
+    {
+      "id": "G.65",
+      "preferred_name": "G.65",
+      "aliases": [
+        "G 65",
+        "Geneva 65",
+        "CG.65"
+      ],
+      "series": "Geneva",
+      "parentage": null,
+      "vigour_class": "very dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "breeding_programme": "Cornell University, New York State",
+        "relative_vigour_note": "produces a tree smaller than M.9",
+        "precocity": "precocious",
+        "productivity": "productive",
+        "suckering": "few suckers",
+        "burr_knots": "few"
+      },
+      "reaction": {
+        "collar_rot": "resistant",
+        "fire_blight": "almost immune",
+        "woolly_aphid": "moderately susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "series",
+            "vigour_class",
+            "traits.breeding_programme",
+            "traits.relative_vigour_note",
+            "traits.precocity",
+            "traits.productivity",
+            "traits.suckering",
+            "traits.burr_knots",
+            "reaction.collar_rot",
+            "reaction.fire_blight",
+            "reaction.woolly_aphid"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ]
+    },
+    {
+      "id": "G.11",
+      "preferred_name": "G.11",
+      "aliases": [
+        "G 11",
+        "Geneva 11",
+        "CG.11"
+      ],
+      "series": "Geneva",
+      "parentage": "M.26 x Robusta 5",
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "breeding_programme": "Cornell University",
+        "relative_vigour_note": "similar in vigour to M.26",
+        "yield_efficiency": "similar or better than M.26"
+      },
+      "reaction": {
+        "collar_rot": "resistant",
+        "fire_blight": "resistant"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "traits.breeding_programme",
+            "traits.relative_vigour_note",
+            "traits.yield_efficiency",
+            "reaction.collar_rot",
+            "reaction.fire_blight"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        },
+        {
+          "fields": [
+            "vigour_class"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "Grouping taken from the table's own section heading in the source, not from prose.",
+          "quote": "Dwarf rootstock"
+        }
+      ]
+    },
+    {
+      "id": "G.16",
+      "preferred_name": "G.16",
+      "aliases": [
+        "G 16",
+        "Geneva 16",
+        "CG.16"
+      ],
+      "series": "Geneva",
+      "parentage": "Ottawa 3 x Malus floribunda, 1981",
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "relative_vigour_note": "growth and vigour similar to vigorous clones of M.9, e.g. Nic-28 or Pajam 2",
+        "precocity": "similar or slightly better than M.9",
+        "yield_efficiency": "cumulative yield efficiency similar or slightly better than M.9",
+        "nursery_behaviour": "excellent in stool beds; produces a large tree in nursery",
+        "early_orchard_vigour": "vigorous for the first 2 years, then moderates to M.9 level with the onset of cropping",
+        "soil_adaptability": "wide",
+        "replant_disease_tolerance": "some tolerance"
+      },
+      "reaction": {
+        "fire_blight": "essentially immune"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "vigour_class",
+            "traits.relative_vigour_note",
+            "traits.precocity",
+            "traits.yield_efficiency",
+            "traits.nursery_behaviour",
+            "traits.early_orchard_vigour",
+            "traits.soil_adaptability",
+            "traits.replant_disease_tolerance",
+            "reaction.fire_blight"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ]
+    },
+    {
+      "id": "Pajam.1",
+      "preferred_name": "Pajam 1",
+      "aliases": [
+        "Pajam-1",
+        "Lancep Pajam 1"
+      ],
+      "series": null,
+      "parentage": null,
+      "vigour_class": "dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "origin_programme": "French",
+        "propagation_ease": "easy to propagate in comparison to M.9"
+      },
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "traits.origin_programme",
+            "traits.propagation_ease"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "French apple rootstock, dwarfing and easy to propagate in comparison to M9"
+        },
+        {
+          "fields": [
+            "vigour_class"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "Grouping taken from the table's own section heading in the source, not from prose.",
+          "quote": "Dwarf rootstock"
+        }
+      ]
+    },
+    {
+      "id": "M.7",
+      "preferred_name": "M-7",
+      "aliases": [
+        "M7",
+        "M 7",
+        "Malling 7"
+      ],
+      "series": "Malling",
+      "parentage": null,
+      "vigour_class": "semi-dwarf",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "adoption": "the most widely planted semi-dwarf rootstock",
+        "growth_habit": "open spreading",
+        "anchorage": "well anchored",
+        "hardiness": "hardy"
+      },
+      "reaction": {
+        "crown_gall": "susceptible",
+        "crown_rot": "susceptible",
+        "scab": "moderately resistant"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "traits.adoption",
+            "traits.growth_habit",
+            "traits.anchorage",
+            "traits.hardiness",
+            "reaction.crown_gall",
+            "reaction.crown_rot",
+            "reaction.scab"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ]
+    },
+    {
+      "id": "MM.106",
+      "preferred_name": "MM 106",
+      "aliases": [
+        "MM-106",
+        "MM106",
+        "EMLA 106",
+        "EMLA-106",
+        "Malling-Merton 106"
+      ],
+      "series": "Malling-Merton",
+      "parentage": null,
+      "vigour_class": "semi-vigorous",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "propagation_ease": "roots easily in nursery",
+        "cropping": "bears crop early and heavily"
+      },
+      "reaction": {
+        "woolly_aphid": "free from",
+        "collar_rot": "susceptible",
+        "white_root_rot": "susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "traits.propagation_ease",
+            "traits.cropping",
+            "reaction.woolly_aphid",
+            "reaction.collar_rot"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+        },
+        {
+          "fields": [
+            "reaction.white_root_rot",
+            "quantitative.white_root_rot_mortality_pct_at_10g_per_kg"
+          ],
+          "source_file": "mentor doc/uthrakhnad specif.pdf",
+          "page": 3,
+          "region": "Uttarakhand",
+          "grade": "B",
+          "source_held": true,
+          "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum.",
+          "quote": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture."
+        },
+        {
+          "fields": [
+            "reaction.woolly_aphid"
+          ],
+          "source_file": "mentor doc/9-5-403-591.pdf",
+          "page": 2,
+          "region": "North-Western Himalaya",
+          "grade": "C",
+          "source_held": true,
+          "note": "CONTRADICTS the POP. Reported second-hand from Srivastava et al. (2016), which we do not hold. Both statements are retained deliberately; the primary paper should settle it.",
+          "quote": "They found highest incidence of wooly apple aphid infestation in EMLA-106, M-9, M-27 and ALNARP whereas least in indigenous apple rootstock (CITH-ARS-01, CITH-ARS-02, CITH-ARS-03, CITH-ARS-10)."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ],
+      "quantitative": {
+        "white_root_rot_mortality_pct_at_10g_per_kg": 100.0
+      }
+    },
+    {
+      "id": "MM.111",
+      "preferred_name": "MM 111",
+      "aliases": [
+        "MM-111",
+        "MM111",
+        "EMLA 111",
+        "Malling-Merton 111"
+      ],
+      "series": "Malling-Merton",
+      "parentage": null,
+      "vigour_class": "vigorous",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "relative_vigour_note": "produces trees larger than EMLA 106",
+        "anchorage": "well anchored",
+        "soil_adaptability": "a good selection for heavy and poorly drained soils"
+      },
+      "reaction": {
+        "collar_rot": "resistant",
+        "woolly_aphid": "resistant",
+        "white_root_rot": "susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "traits.relative_vigour_note",
+            "traits.anchorage",
+            "traits.soil_adaptability",
+            "reaction.collar_rot",
+            "reaction.woolly_aphid"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+        },
+        {
+          "fields": [
+            "reaction.white_root_rot",
+            "quantitative.white_root_rot_mortality_pct_at_10g_per_kg"
+          ],
+          "source_file": "mentor doc/uthrakhnad specif.pdf",
+          "page": 3,
+          "region": "Uttarakhand",
+          "grade": "B",
+          "source_held": true,
+          "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum.",
+          "quote": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture."
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ],
+      "quantitative": {
+        "white_root_rot_mortality_pct_at_10g_per_kg": 100.0
+      }
+    },
+    {
+      "id": "Merton.793",
+      "preferred_name": "Merton 793",
+      "aliases": [
+        "M 793",
+        "MM 793",
+        "Merton-793"
+      ],
+      "series": "Merton",
+      "parentage": null,
+      "vigour_class": "vigorous",
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "high_temperature_tolerance": "tolerant",
+        "high_soil_moisture_tolerance": "tolerant",
+        "replant_disease_tolerance": "comparatively resistant to specific apple replant disease"
+      },
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "vigour_class",
+            "traits.high_temperature_tolerance",
+            "traits.high_soil_moisture_tolerance",
+            "traits.replant_disease_tolerance"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "It is a vigorous rootstock and tolerant to high temperature and high soil moisture comparatively resistant to SARD (Specific Apple Replant Disease)"
+        },
+        {
+          "fields": [
+            "series"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 14,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+        }
+      ]
+    },
+    {
+      "id": "Paron",
+      "preferred_name": "Paron",
+      "aliases": [
+        "Malus baccata var. himalaica"
+      ],
+      "series": null,
+      "parentage": "Malus baccata var. himalaica",
+      "vigour_class": null,
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "root_system": "long tap root"
+      },
+      "reaction": {
+        "white_root_rot": "resistant",
+        "collar_rot": null,
+        "woolly_aphid": null
+      },
+      "quantitative": {
+        "white_root_rot_mortality_pct_at_10g_per_kg": 15.33,
+        "white_root_rot_disease_severity_pct": 4.35
+      },
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "traits.root_system",
+            "reaction.white_root_rot",
+            "quantitative.white_root_rot_mortality_pct_at_10g_per_kg",
+            "quantitative.white_root_rot_disease_severity_pct"
+          ],
+          "source_file": "mentor doc/uthrakhnad specif.pdf",
+          "page": 1,
+          "region": "Uttarakhand",
+          "grade": "B",
+          "source_held": true,
+          "note": "Three-year RBD trial, polyhouse and field, ICAR-CITH Mukteshwar, 2013-2015, grafted with CITH Lodh Apple-1. Transferred, not Kashmir-measured, but the rootstock is an indigenous Himalayan Malus baccata and the pathogen occurs in Kashmir.",
+          "quote": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... It was rated as resistant against D. necatrix as compared to other test rootstocks on the basis of significantly lowest disease severity (4.35%)"
+        }
+      ],
+      "note": "described in the source as a 'less known' rootstock of the region"
+    },
+    {
+      "id": "Srinagar.crab",
+      "preferred_name": "Srinagar crab",
+      "aliases": [
+        "Srinagar crab apple"
+      ],
+      "series": null,
+      "parentage": null,
+      "vigour_class": null,
+      "tree_size_pct_of_standard": null,
+      "traits": {
+        "root_system": "deep tap root"
+      },
+      "reaction": {
+        "white_root_rot": "highly susceptible"
+      },
+      "quantitative": {
+        "white_root_rot_disease_severity_pct": 69.8,
+        "white_root_rot_wilting_pct": 58.15
+      },
+      "evidence": [
+        {
+          "fields": [
+            "traits.root_system",
+            "reaction.white_root_rot",
+            "quantitative.white_root_rot_disease_severity_pct",
+            "quantitative.white_root_rot_wilting_pct"
+          ],
+          "source_file": "mentor doc/uthrakhnad specif.pdf",
+          "page": 1,
+          "region": "Uttarakhand",
+          "grade": "B",
+          "source_held": true,
+          "note": "Transferred. Named for Srinagar but tested in Uttarakhand.",
+          "quote": "Srinagar crab was rated as highly susceptible in comparison as, it exhibited significantly highest disease severity (69.80%)."
+        }
+      ]
+    }
+  ]
+}

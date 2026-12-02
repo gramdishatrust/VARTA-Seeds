@@ -1,0 +1,24 @@
+[Unit]
+Description=Varta apple alerts - one pass over the registered plots
+Documentation=file:/opt/varta/ALERTS.md
+# The only outbound call is to the forecast provider.
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=varta
+Group=varta
+WorkingDirectory=/opt/varta
+Environment=PYTHONIOENCODING=utf-8
+ExecStart=/opt/varta/.venv/bin/python scripts/29_alerts.py --days 7 --log /var/log/varta/alerts.jsonl
+
+# Nothing here needs to write outside its own data and log directories.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/varta/data /var/log/varta
+
+[Install]
+WantedBy=multi-user.target

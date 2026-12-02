@@ -1,0 +1,4004 @@
+{
+ "schema_version": "2.0",
+ "standard": "BrAPI v2.1",
+ "$comment": "BrAPI v2.1 GermplasmAttributeValue. One row per recorded value. additionalInfo.provenance carries the document, page, region, confidence grade and the verbatim sentence the value was read from. A value with no row simply was not recorded.",
+ "result": {
+  "data": [
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "intensive red with stripes",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Braeburn",
+     "Granny Smith",
+     "Cox",
+     "Fuji",
+     "Golden Delicious"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "early to mid-August",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_REDLUM",
+    "germplasmName": "Gala Redlum",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 7,
+     "max": 8
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet, honeyed flavour",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "orange-red stripe over a yellow background",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Braeburn",
+     "Elstar",
+     "Golden Delicious",
+     "Idared",
+     "Pinova"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "mid to late August",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GALA_MITCH",
+    "germplasmName": "Gala Mitch",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium to large",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet, reduced acidity",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "bright red covering at least 80% of the surface; glossy and smooth skin",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Golden Delicious",
+     "Gala",
+     "Fuji",
+     "Golden Hornet",
+     "Elstar"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "mid-September",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_CHIEF_CAMSPUR",
+    "germplasmName": "Red Chief Camspur",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium to large",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "intensive red",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Braeburn",
+     "Idared",
+     "Granny Smith",
+     "Fuji",
+     "Golden Delicious"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "mid-September",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_MEAN_YIELD_KG_PER_TREE",
+    "attributeName": "mean_yield_kg_per_tree",
+    "value": 25.31,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "TBF_2023_REHMAN",
+      "sourceFile": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 2,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "irrespective of area and planting density, average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg). Significantly higher quantities of fancy grade apples were obtained in Red Velox (3.45kg)",
+      "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_VELOX",
+    "germplasmName": "Red Velox",
+    "attributeDbId": "ATTR_MEAN_FANCY_GRADE_KG_PER_TREE",
+    "attributeName": "mean_fancy_grade_kg_per_tree",
+    "value": 3.45,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "TBF_2023_REHMAN",
+      "sourceFile": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 2,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "irrespective of area and planting density, average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg). Significantly higher quantities of fancy grade apples were obtained in Red Velox (3.45kg)",
+      "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "juicy, slightly sweet",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "dark red",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "early to mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Elstar",
+     "Gala",
+     "Golden Delicious",
+     "Granny Smith"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "late September",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RED_DELICIOUS_SILVER_SPUR",
+    "germplasmName": "Red Delicious (Silver Spur)",
+    "attributeDbId": "ATTR_REACTION_ALTERNARIA_LEAF_BLOTCH",
+    "attributeName": "reaction_alternaria_leaf_blotch",
+    "value": "more susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 33,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Strains of \"Delicious\" have been observed to be more susceptible to Altenaria blotch.",
+      "note": "Stated for 'strains of Delicious' generally, not for Silver Spur specifically."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium to large",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "dark red blushed with stripes",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Braeburn",
+     "Elstar",
+     "Gala",
+     "Idared",
+     "Pinova"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "late September",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_MEAN_YIELD_KG_PER_TREE",
+    "attributeName": "mean_yield_kg_per_tree",
+    "value": 22.89,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "TBF_2023_REHMAN",
+      "sourceFile": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 2,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg)",
+      "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUPER_CHIEF_SANDIDGE",
+    "germplasmName": "Super Chief Sandidge",
+    "attributeDbId": "ATTR_MEAN_FANCY_GRADE_KG_PER_TREE",
+    "attributeName": "mean_fancy_grade_kg_per_tree",
+    "value": 3.2,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "TBF_2023_REHMAN",
+      "sourceFile": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 2,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg)",
+      "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "slightly acidic",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "very attractive intense pink red, blushed with a few stripes",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid to late season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Gala",
+     "Elstar",
+     "Granny Smith",
+     "Golden Delicious"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "mid to late October",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FUJI_ZEHN_AZTEC",
+    "germplasmName": "Fuji Zehn Aztec",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 7,
+     "max": 8
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium to large",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sweet with slight acidic taste",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "yellow; smooth skin and very light lenticels",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Braeburn",
+     "Elstar",
+     "Gala",
+     "Pinova",
+     "crab apples"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "early October",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GOLDEN_DELICIOUS_REINDERS",
+    "germplasmName": "Golden Delicious Reinders",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_FRUIT_SIZE",
+    "attributeName": "fruit_size",
+    "value": "medium to large",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_FRUIT_TASTE",
+    "attributeName": "fruit_taste",
+    "value": "sour acidic taste",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE",
+    "attributeName": "fruit_overcolor_hue",
+    "value": "green with white lenticels",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING",
+    "attributeName": "time_of_beginning_of_flowering",
+    "value": "mid to late season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS",
+    "attributeName": "compatible_pollinizers",
+    "value": [
+     "Gala",
+     "Red Delicious",
+     "Golden Delicious",
+     "Idared"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW",
+    "attributeName": "harvest_picking_window",
+    "value": "early to mid-October",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_GRANNY_SMITH",
+    "germplasmName": "Granny Smith",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS",
+    "attributeName": "cold_storage_capacity_months",
+    "value": {
+     "min": 6,
+     "max": 7
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 16,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_PRIMA",
+    "germplasmName": "Prima",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "enzyme assays were performed using the detached leaf technique on apple scab-resistant varieties (Prima, Firdous, Shireen) and susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)",
+      "note": "ICAR-CITH Srinagar Annual Report 2024. Eight cultivars assessed before and after scab infection; Prima, Firdous and Shireen grouped as resistant."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_FIRDOUS",
+    "germplasmName": "Firdous",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "apple scab-resistant varieties (Prima, Firdous, Shireen)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SHIREEN",
+    "germplasmName": "Shireen",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "apple scab-resistant varieties (Prima, Firdous, Shireen)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_OREGON_SPUR",
+    "germplasmName": "Oregon Spur",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_STARKRIMSON",
+    "germplasmName": "Starkrimson",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_VISTA_BELLA",
+    "germplasmName": "Vista Bella",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "ICAR_CITH_AR2024",
+      "sourceFile": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 90,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMBRI",
+    "germplasmName": "Ambri",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMBRI",
+    "germplasmName": "Ambri",
+    "attributeDbId": "ATTR_CONSERVATION_STATUS",
+    "attributeName": "conservation_status",
+    "value": "at the verge of extinction",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Due to the monoculture of Delicious group, many indigenous cultivars, including Ambri, Kashur Farash, and Shireen Dahan, are at the verge of extinction.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMBRI",
+    "germplasmName": "Ambri",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "PPJ_2015_DAR",
+      "sourceFile": "project papers/DistributionofapplescabracefloraandidentificationofresistantsourcesagainstventuriainaequalisinKashmir.pdf",
+      "page": 3,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Ambri, Cox Orange Pippen, Gala, Gulshan, Lal Ambri, Red Delicious, Red Gold and Spartan were susceptible to all the 4 races of pathogen (Table 2)."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMBRI",
+    "germplasmName": "Ambri",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJBT_2014_KHAJURIA",
+      "sourceFile": "project papers/screening-of-apple-germplasm-of-kashmir-himalayas-for-scab-a1cqkkso3h.pdf",
+      "page": 4,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "[Lane 1, Ambri (S); lane 2, Red Delicious (S); lane 3, Chemura (S); lane 4, YP 105 (S); lane 5, Golden Delicious (M); lane 6, Khuroo (R); lane 7, Firdous (R); lane 8, Maharaji (R); lane 9, Shireen (R)",
+      "note": "Second, independent confirmation of susceptibility, by marker screening rather than race inoculation."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_MAHARAJI",
+    "germplasmName": "Maharaji",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJBT_2014_KHAJURIA",
+      "sourceFile": "project papers/screening-of-apple-germplasm-of-kashmir-himalayas-for-scab-a1cqkkso3h.pdf",
+      "page": 7,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Maharaji is another well known scab resistant cultivar in Kashmir valley. ... So, it seems that Maharaji contains new scab resistance gene(s) other than those already known."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_LAL_AMBRI",
+    "germplasmName": "Lal Ambri",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_LAL_AMBRI",
+    "germplasmName": "Lal Ambri",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "PPJ_2015_DAR",
+      "sourceFile": "project papers/DistributionofapplescabracefloraandidentificationofresistantsourcesagainstventuriainaequalisinKashmir.pdf",
+      "page": 3,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Ambri, Cox Orange Pippen, Gala, Gulshan, Lal Ambri, Red Delicious, Red Gold and Spartan were susceptible to all the 4 races of pathogen (Table 2)."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_SUNHARI",
+    "germplasmName": "Sunhari",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "late",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_RAZAKWARI",
+    "germplasmName": "Razakwari",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "mid-season",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Mid-season—Razakwari, Jonathan, Cox’s Orange Pippin, Red Gold, Rome Beauty, Scarlet Spur, Royal Delicious, Rich-e-Red, Red Delicious, Starkrimson, Red Chief, Oregon Spur, Gala, Granny Smith, Gala Must, Vance Delicious, Silver Spur, and Golden Spur.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_HAZRATBALI",
+    "germplasmName": "Hazratbali",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING",
+    "attributeName": "time_for_harvest_ripening",
+    "value": "early",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SPRINGER_WANI_2020",
+      "sourceFile": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Early season—Hazratbali, Saharanpuri, Benoni, Michal, Mollies Delicious, and Tydeman’s Early.",
+      "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMERICAN_TREL",
+    "germplasmName": "American Trel",
+    "attributeDbId": "ATTR_FRUIT_FIRMNESS",
+    "attributeName": "fruit_firmness",
+    "value": "highest of the six genotypes compared",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "CHROMBOT_2015_DAR",
+      "sourceFile": "project papers/google scholar papers/10_39.pdf",
+      "page": 5,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "In the present investigation maximum firmness of fruit was found in ‚American Trel‘"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_SCN_AMERICAN_TREL",
+    "germplasmName": "American Trel",
+    "attributeDbId": "ATTR_TREE_HABIT",
+    "attributeName": "tree_habit",
+    "value": "spreading",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "CHROMBOT_2015_DAR",
+      "sourceFile": "project papers/google scholar papers/10_39.pdf",
+      "page": 2,
+      "region": "Kashmir",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "The most common tree habit was upright but spreading type was found in ‚Gole Delicious‘ and ‚American Trel‘."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_TREE_SIZE_PCT_OF_STANDARD",
+    "attributeName": "tree_size_pct_of_standard",
+    "value": {
+     "min": 25,
+     "max": 30
+    },
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_PRECOCITY",
+    "attributeName": "precocity",
+    "value": "precocious",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_ROOT_SYSTEM",
+    "attributeName": "root_system",
+    "value": "shallow",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_ANCHORAGE",
+    "attributeName": "anchorage",
+    "value": "poor",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_REQUIRES_SUPPORT",
+    "attributeName": "requires_support",
+    "value": true,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_REQUIRES_ASSURED_IRRIGATION",
+    "attributeName": "requires_assured_irrigation",
+    "value": true,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_BURR_KNOTS",
+    "attributeName": "burr_knots",
+    "value": "readily forms",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_SUCKERING",
+    "attributeName": "suckering",
+    "value": "prone",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_SOIL_ADAPTABILITY",
+    "attributeName": "soil_adaptability",
+    "value": "tolerant to a wide range of soil and climatic conditions",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID",
+    "attributeName": "reaction_woolly_aphid",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_REACTION_FIRE_BLIGHT",
+    "attributeName": "reaction_fire_blight",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_RECOMMENDED_FOR",
+    "attributeName": "recommended_for",
+    "value": [
+     "high density plantation"
+    ],
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a dwarfing rootstock ideal for raising high density plantation in apple. The trees on this rootstock are precocious and tolerant to a wide range of soil and climatic conditions. It produces a tree size approximately 25-30% of the full size with most of the cultivars. The rootstock has shallow root system and poor anchorage, hence requires assured irrigation and mechanical support to hold the tree. M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT",
+    "attributeName": "reaction_white_root_rot",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "At this dose, all the other rootstocks were found dead on 60th day after inoculation. It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred, not Kashmir-measured. 100% mortality at 10 g/kg inoculum of Dematophora necatrix."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_MORTALITY_PCT_AT_10G_PER_KG",
+    "attributeName": "white_root_rot_mortality_pct_at_10g_per_kg",
+    "value": 100.0,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "At this dose, all the other rootstocks were found dead on 60th day after inoculation. It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred, not Kashmir-measured. 100% mortality at 10 g/kg inoculum of Dematophora necatrix."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_9",
+    "germplasmName": "M-9",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T339",
+    "germplasmName": "M9-T339",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Clonal rootstock of M9. Slightly vigorous than M9 T337."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T339",
+    "germplasmName": "M9-T339",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Clonal rootstock of M9. Slightly vigorous than M9 T337."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T339",
+    "germplasmName": "M9-T339",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE",
+    "attributeName": "relative_vigour_note",
+    "value": "slightly more vigorous than M9-T337",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Clonal rootstock of M9. Slightly vigorous than M9 T337."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T339",
+    "germplasmName": "M9-T339",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T339",
+    "germplasmName": "M9-T339",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Dwarf rootstock",
+      "note": "Grouping taken from the table's own section heading in the source, not from prose."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T337",
+    "germplasmName": "M9-T337",
+    "attributeDbId": "ATTR_ORIGIN_PROGRAMME",
+    "attributeName": "origin_programme",
+    "value": "Dutch research programmes",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed from Dutch research programs. It is an improved clone of M9 that can be easily propagated than M9 and produces less burr knots"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T337",
+    "germplasmName": "M9-T337",
+    "attributeDbId": "ATTR_PROPAGATION_EASE",
+    "attributeName": "propagation_ease",
+    "value": "easier to propagate than M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed from Dutch research programs. It is an improved clone of M9 that can be easily propagated than M9 and produces less burr knots"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T337",
+    "germplasmName": "M9-T337",
+    "attributeDbId": "ATTR_BURR_KNOTS",
+    "attributeName": "burr_knots",
+    "value": "produces less than M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed from Dutch research programs. It is an improved clone of M9 that can be easily propagated than M9 and produces less burr knots"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T337",
+    "germplasmName": "M9-T337",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M9_T337",
+    "germplasmName": "M9-T337",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Dwarf rootstock",
+      "note": "Grouping taken from the table's own section heading in the source, not from prose."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Geneva",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "very dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_BREEDING_PROGRAMME",
+    "attributeName": "breeding_programme",
+    "value": "Cornell University, New York State",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE",
+    "attributeName": "relative_vigour_note",
+    "value": "produces a tree smaller than M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_PRECOCITY",
+    "attributeName": "precocity",
+    "value": "precocious",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_PRODUCTIVITY",
+    "attributeName": "productivity",
+    "value": "productive",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_SUCKERING",
+    "attributeName": "suckering",
+    "value": "few suckers",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_BURR_KNOTS",
+    "attributeName": "burr_knots",
+    "value": "few",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_REACTION_COLLAR_ROT",
+    "attributeName": "reaction_collar_rot",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_REACTION_FIRE_BLIGHT",
+    "attributeName": "reaction_fire_blight",
+    "value": "almost immune",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID",
+    "attributeName": "reaction_woolly_aphid",
+    "value": "moderately susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "This rootstock is from the Cornell University breeding program, New York state. It is a very dwarfing rootstock producing a tree smaller than M.9. It is precocious and productive. It is resistant to collar rot, almost immune to fire blight, but moderately susceptible to woolly aphid. It produces few suckers and burr-knots."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_65",
+    "germplasmName": "G.65",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Geneva",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_BREEDING_PROGRAMME",
+    "attributeName": "breeding_programme",
+    "value": "Cornell University",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE",
+    "attributeName": "relative_vigour_note",
+    "value": "similar in vigour to M.26",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_YIELD_EFFICIENCY",
+    "attributeName": "yield_efficiency",
+    "value": "similar or better than M.26",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_REACTION_COLLAR_ROT",
+    "attributeName": "reaction_collar_rot",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_REACTION_FIRE_BLIGHT",
+    "attributeName": "reaction_fire_blight",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Developed by Cornell University, M.26 x Robusta 5 cross. Similar in vigor to M.26. Similar or better yield efficiency than M.26, resistant to collar rot and fire blight."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Geneva",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_11",
+    "germplasmName": "G.11",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Dwarf rootstock",
+      "note": "Grouping taken from the table's own section heading in the source, not from prose."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE",
+    "attributeName": "relative_vigour_note",
+    "value": "growth and vigour similar to vigorous clones of M.9, e.g. Nic-28 or Pajam 2",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_PRECOCITY",
+    "attributeName": "precocity",
+    "value": "similar or slightly better than M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_YIELD_EFFICIENCY",
+    "attributeName": "yield_efficiency",
+    "value": "cumulative yield efficiency similar or slightly better than M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_NURSERY_BEHAVIOUR",
+    "attributeName": "nursery_behaviour",
+    "value": "excellent in stool beds; produces a large tree in nursery",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_EARLY_ORCHARD_VIGOUR",
+    "attributeName": "early_orchard_vigour",
+    "value": "vigorous for the first 2 years, then moderates to M.9 level with the onset of cropping",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_SOIL_ADAPTABILITY",
+    "attributeName": "soil_adaptability",
+    "value": "wide",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_REPLANT_DISEASE_TOLERANCE",
+    "attributeName": "replant_disease_tolerance",
+    "value": "some tolerance",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_REACTION_FIRE_BLIGHT",
+    "attributeName": "reaction_fire_blight",
+    "value": "essentially immune",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A 1981 cross of 'Ottawa 3 x Malus floribunda', G.16 is a fully dwarfing rootstock with tree growth and vigour similar to vigorous clones of M.9 i.e. Nic-28 or Pajam2. Precocity and cumulative yield efficiency have been similar or slightly better than M.9. It is essential immune to fire blight. It has excellent performance in stool beds and produces a large tree in nursery. Tree growth in the first 2 years in the orchard is vigorous but with the onset of cropping tree vigor is moderated similar to M.9. G.16 has wide soil adaptability and some tolerance to replant disease."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_G_16",
+    "germplasmName": "G.16",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Geneva",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PAJAM_1",
+    "germplasmName": "Pajam 1",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "French apple rootstock, dwarfing and easy to propagate in comparison to M9"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PAJAM_1",
+    "germplasmName": "Pajam 1",
+    "attributeDbId": "ATTR_ORIGIN_PROGRAMME",
+    "attributeName": "origin_programme",
+    "value": "French",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "French apple rootstock, dwarfing and easy to propagate in comparison to M9"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PAJAM_1",
+    "germplasmName": "Pajam 1",
+    "attributeDbId": "ATTR_PROPAGATION_EASE",
+    "attributeName": "propagation_ease",
+    "value": "easy to propagate in comparison to M.9",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "French apple rootstock, dwarfing and easy to propagate in comparison to M9"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PAJAM_1",
+    "germplasmName": "Pajam 1",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "Dwarf rootstock",
+      "note": "Grouping taken from the table's own section heading in the source, not from prose."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "semi-dwarf",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_ADOPTION",
+    "attributeName": "adoption",
+    "value": "the most widely planted semi-dwarf rootstock",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_GROWTH_HABIT",
+    "attributeName": "growth_habit",
+    "value": "open spreading",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_ANCHORAGE",
+    "attributeName": "anchorage",
+    "value": "well anchored",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_HARDINESS",
+    "attributeName": "hardiness",
+    "value": "hardy",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_REACTION_CROWN_GALL",
+    "attributeName": "reaction_crown_gall",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_REACTION_CROWN_ROT",
+    "attributeName": "reaction_crown_rot",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB",
+    "attributeName": "reaction_apple_scab",
+    "value": "moderately resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is the most widely planted semi-dwarf rootstock. It exhibits an open spreading type growth. The trees are well anchored and hardy. The drawback is that it is susceptible to crown gall and crown rot. Moderately resistant to scab."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_M_7",
+    "germplasmName": "M-7",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "semi-vigorous",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_PROPAGATION_EASE",
+    "attributeName": "propagation_ease",
+    "value": "roots easily in nursery",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_CROPPING",
+    "attributeName": "cropping",
+    "value": "bears crop early and heavily",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID",
+    "attributeName": "reaction_woolly_aphid",
+    "value": "free from",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_REACTION_COLLAR_ROT",
+    "attributeName": "reaction_collar_rot",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is semi dwarfing rootstock, roots easily in nursery. The rootstock is free from wooly aphid and susceptible to collar rot. It bears crop early ad heavily."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT",
+    "attributeName": "reaction_white_root_rot",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_MORTALITY_PCT_AT_10G_PER_KG",
+    "attributeName": "white_root_rot_mortality_pct_at_10g_per_kg",
+    "value": 100.0,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID",
+    "attributeName": "reaction_woolly_aphid",
+    "value": "free from",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "JPP_2020_CHAUHAN",
+      "sourceFile": "mentor doc/9-5-403-591.pdf",
+      "page": 2,
+      "region": "North-Western Himalaya",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "They found highest incidence of wooly apple aphid infestation in EMLA-106, M-9, M-27 and ALNARP whereas least in indigenous apple rootstock (CITH-ARS-01, CITH-ARS-02, CITH-ARS-03, CITH-ARS-10).",
+      "note": "CONTRADICTS the POP. Reported second-hand from Srivastava et al. (2016), which we do not hold. Both statements are retained deliberately; the primary paper should settle it."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_106",
+    "germplasmName": "MM 106",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling-Merton",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "vigorous",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE",
+    "attributeName": "relative_vigour_note",
+    "value": "produces trees larger than EMLA 106",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_ANCHORAGE",
+    "attributeName": "anchorage",
+    "value": "well anchored",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_SOIL_ADAPTABILITY",
+    "attributeName": "soil_adaptability",
+    "value": "a good selection for heavy and poorly drained soils",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_REACTION_COLLAR_ROT",
+    "attributeName": "reaction_collar_rot",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID",
+    "attributeName": "reaction_woolly_aphid",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "A vigorous semi-dwarf, produces trees larger than EMLA 106. Trees are well anchored, resistant to collar rot and woolly aphid. A good selection for heavy and poorly drained soils."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT",
+    "attributeName": "reaction_white_root_rot",
+    "value": "susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_MORTALITY_PCT_AT_10G_PER_KG",
+    "attributeName": "white_root_rot_mortality_pct_at_10g_per_kg",
+    "value": 100.0,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 3,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "It was considered as complete resistance breakdown in MM 106, MM 111, M 9 and Srinagar crab which might led them to their 100 percent mortality under pot culture.",
+      "note": "Transferred. 100% mortality at 10 g/kg Dematophora necatrix inoculum."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MM_111",
+    "germplasmName": "MM 111",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Malling-Merton",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MERTON_793",
+    "germplasmName": "Merton 793",
+    "attributeDbId": "ATTR_TREE_VIGOR",
+    "attributeName": "tree_vigor",
+    "value": "vigorous",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a vigorous rootstock and tolerant to high temperature and high soil moisture comparatively resistant to SARD (Specific Apple Replant Disease)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MERTON_793",
+    "germplasmName": "Merton 793",
+    "attributeDbId": "ATTR_HIGH_TEMPERATURE_TOLERANCE",
+    "attributeName": "high_temperature_tolerance",
+    "value": "tolerant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a vigorous rootstock and tolerant to high temperature and high soil moisture comparatively resistant to SARD (Specific Apple Replant Disease)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MERTON_793",
+    "germplasmName": "Merton 793",
+    "attributeDbId": "ATTR_HIGH_SOIL_MOISTURE_TOLERANCE",
+    "attributeName": "high_soil_moisture_tolerance",
+    "value": "tolerant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a vigorous rootstock and tolerant to high temperature and high soil moisture comparatively resistant to SARD (Specific Apple Replant Disease)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MERTON_793",
+    "germplasmName": "Merton 793",
+    "attributeDbId": "ATTR_REPLANT_DISEASE_TOLERANCE",
+    "attributeName": "replant_disease_tolerance",
+    "value": "comparatively resistant to specific apple replant disease",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 15,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "It is a vigorous rootstock and tolerant to high temperature and high soil moisture comparatively resistant to SARD (Specific Apple Replant Disease)"
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_MERTON_793",
+    "germplasmName": "Merton 793",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES",
+    "attributeName": "rootstock_series",
+    "value": "Merton",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "SKUAST_POP_HDP",
+      "sourceFile": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 14,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "sourceHeld": true,
+      "verbatimText": "The promising size-controlling clonal apple rootstocks include Malling (M) series, Malling- Merton (MM) series and Geneva series etc."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PARON",
+    "germplasmName": "Paron",
+    "attributeDbId": "ATTR_ROOT_SYSTEM",
+    "attributeName": "root_system",
+    "value": "long tap root",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... It was rated as resistant against D. necatrix as compared to other test rootstocks on the basis of significantly lowest disease severity (4.35%)",
+      "note": "Three-year RBD trial, polyhouse and field, ICAR-CITH Mukteshwar, 2013-2015, grafted with CITH Lodh Apple-1. Transferred, not Kashmir-measured, but the rootstock is an indigenous Himalayan Malus baccata and the pathogen occurs in Kashmir."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PARON",
+    "germplasmName": "Paron",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT",
+    "attributeName": "reaction_white_root_rot",
+    "value": "resistant",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... It was rated as resistant against D. necatrix as compared to other test rootstocks on the basis of significantly lowest disease severity (4.35%)",
+      "note": "Three-year RBD trial, polyhouse and field, ICAR-CITH Mukteshwar, 2013-2015, grafted with CITH Lodh Apple-1. Transferred, not Kashmir-measured, but the rootstock is an indigenous Himalayan Malus baccata and the pathogen occurs in Kashmir."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PARON",
+    "germplasmName": "Paron",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_MORTALITY_PCT_AT_10G_PER_KG",
+    "attributeName": "white_root_rot_mortality_pct_at_10g_per_kg",
+    "value": 15.33,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... It was rated as resistant against D. necatrix as compared to other test rootstocks on the basis of significantly lowest disease severity (4.35%)",
+      "note": "Three-year RBD trial, polyhouse and field, ICAR-CITH Mukteshwar, 2013-2015, grafted with CITH Lodh Apple-1. Transferred, not Kashmir-measured, but the rootstock is an indigenous Himalayan Malus baccata and the pathogen occurs in Kashmir."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_PARON",
+    "germplasmName": "Paron",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_DISEASE_SEVERITY_PCT",
+    "attributeName": "white_root_rot_disease_severity_pct",
+    "value": 4.35,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... It was rated as resistant against D. necatrix as compared to other test rootstocks on the basis of significantly lowest disease severity (4.35%)",
+      "note": "Three-year RBD trial, polyhouse and field, ICAR-CITH Mukteshwar, 2013-2015, grafted with CITH Lodh Apple-1. Transferred, not Kashmir-measured, but the rootstock is an indigenous Himalayan Malus baccata and the pathogen occurs in Kashmir."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_SRINAGAR_CRAB",
+    "germplasmName": "Srinagar crab",
+    "attributeDbId": "ATTR_ROOT_SYSTEM",
+    "attributeName": "root_system",
+    "value": "deep tap root",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Srinagar crab was rated as highly susceptible in comparison as, it exhibited significantly highest disease severity (69.80%).",
+      "note": "Transferred. Named for Srinagar but tested in Uttarakhand."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_SRINAGAR_CRAB",
+    "germplasmName": "Srinagar crab",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT",
+    "attributeName": "reaction_white_root_rot",
+    "value": "highly susceptible",
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Srinagar crab was rated as highly susceptible in comparison as, it exhibited significantly highest disease severity (69.80%).",
+      "note": "Transferred. Named for Srinagar but tested in Uttarakhand."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_SRINAGAR_CRAB",
+    "germplasmName": "Srinagar crab",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_DISEASE_SEVERITY_PCT",
+    "attributeName": "white_root_rot_disease_severity_pct",
+    "value": 69.8,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Srinagar crab was rated as highly susceptible in comparison as, it exhibited significantly highest disease severity (69.80%).",
+      "note": "Transferred. Named for Srinagar but tested in Uttarakhand."
+     }
+    }
+   },
+   {
+    "germplasmDbId": "APPL_RTS_SRINAGAR_CRAB",
+    "germplasmName": "Srinagar crab",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_WILTING_PCT",
+    "attributeName": "white_root_rot_wilting_pct",
+    "value": 58.15,
+    "determinedDate": null,
+    "externalReferences": [],
+    "additionalInfo": {
+     "provenance": {
+      "documentId": "IJAS_90_1_KUMAR_2020",
+      "sourceFile": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "Uttarakhand",
+      "grade": "B",
+      "sourceHeld": true,
+      "verbatimText": "Srinagar crab was rated as highly susceptible in comparison as, it exhibited significantly highest disease severity (69.80%).",
+      "note": "Transferred. Named for Srinagar but tested in Uttarakhand."
+     }
+    }
+   }
+  ]
+ }
+}

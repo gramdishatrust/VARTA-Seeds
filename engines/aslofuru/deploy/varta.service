@@ -1,0 +1,30 @@
+[Unit]
+Description=VARTA apple site portal
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=varta
+Group=varta
+WorkingDirectory=/opt/varta/app
+
+# The portal binds 127.0.0.1 only. nginx is what faces the internet.
+ExecStart=/opt/varta/venv/bin/python -c "import sys; sys.path.insert(0,'.'); from varta.web import app; app.main(8000, open_browser=False)"
+
+Restart=always
+RestartSec=5
+
+# The box has 15 GB; let GDAL keep raster blocks hot between requests.
+Environment=GDAL_CACHEMAX=1024
+Environment=PYTHONUNBUFFERED=1
+
+# It only ever reads. Nothing here should be able to write outside its own tree.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/opt/varta
+
+[Install]
+WantedBy=multi-user.target

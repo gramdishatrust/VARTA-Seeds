@@ -1,0 +1,1383 @@
+{
+ "$comment": "Pest and disease catalogue. Same provenance rule as the other two files. `eppo_code` is null throughout and must be filled from the EPPO database before the MCPD/EPPO alignment the mentor asked for. `critical_window` uses the phenological stage names the source itself uses, so it can be joined to the GDD stage model in scripts/23_frost_risk.py.  EPPO codes verified individually against gd.eppo.int; four records carry no code and say why.",
+ "schema_version": "0.1",
+ "records": [
+  {
+   "id": "apple.scab",
+   "preferred_name": "Apple scab",
+   "aliases": [
+    "scab",
+    "Venturia"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Venturia inaequalis (Wint.)",
+   "eppo_code": "VENTIN",
+   "affects": [
+    "leaves",
+    "fruit",
+    "twigs",
+    "pedicel"
+   ],
+   "critical_window": "lesions develop on the lower leaf surface after green tip stage; primary infection from ascospores released from overwintered leaves",
+   "favourable_conditions": "duration of leaf wetness",
+   "symptoms": "olivaceous-green lesions on young fruit turning almost black; on mature fruit the lesion centre turns brown and corky; distorted growth and cracking when infection occurs early; leaf blades curled, dwarfed and distorted under heavy infection",
+   "cultural_control": [
+    "use resistant cultivars",
+    "prune to ensure good air circulation, which decreases the duration of leaf wetness",
+    "spray fallen leaves with urea",
+    "shred fallen leaves in autumn or winter",
+    "orchard sanitation to reduce ascospore inoculum"
+   ],
+   "chemical_control": [
+    "protective spray programme of 8-9 protectant and systemic fungicide sprays during the growing season, as adopted in the valley"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [
+    "Prima",
+    "Firdous",
+    "Shireen"
+   ],
+   "susceptible_cultivars": [
+    "Oregon Spur",
+    "Starkrimson",
+    "Vista Bella"
+   ],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "favourable_conditions",
+      "symptoms",
+      "cultural_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 31,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "SCAB: Causal organism: Venturia inaequalis (Wint.) Symptoms: The most conspicuous symptoms appear on leaves and fruit. Scab lesions first develop on lower leaf surface after green tip stage ... Control measures: Use resistant cultivars. Prune to ensure good air circulation, this decreases the duration of leaf wetness. Spray fallen leaves with urea. Primary infection of apple scab is mainly caused by ascospores released from infected leaves that overwinter on the orchard floor. ... Shred fallen leaves in autumn/winter."
+    },
+    {
+     "fields": [
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 43,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "A protective spray programme comprising of 8-9 sprays of both protectant and systemic fungicides during the growing season, is being adopted in apple orchards of the valley."
+    },
+    {
+     "fields": [
+      "resistant_cultivars",
+      "susceptible_cultivars"
+     ],
+     "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+     "page": 90,
+     "region": "Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "enzyme assays were performed using the detached leaf technique on apple scab-resistant varieties (Prima, Firdous, Shireen) and susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/VENTIN",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Venturia inaequalis (EPPO code VENTIN)"
+    }
+   ]
+  },
+  {
+   "id": "alternaria.leaf.blotch",
+   "preferred_name": "Alternaria leaf blotch",
+   "aliases": [
+    "ALB",
+    "Alternaria blotch"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Alternaria mali",
+   "eppo_code": "ALTEMA",
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": "initial symptoms about one month after petal fall",
+   "favourable_conditions": "mite feeding predisposes the leaf to infection",
+   "symptoms": "small circular light brown non-sporulating lesions with purplish margins, about 0.5 mm; ageing lesions turn greyish brown; coalescing lesions form large irregular necrotic patches turning silvery grey with black spore masses; premature defoliation under severe infection",
+   "cultural_control": [
+    "foliar and ground applications of urea well after harvest to break down leaves and reduce overwintering spores",
+    "removal of winter prunings and fallen leaves",
+    "adequate nutrition and water to maintain tree health",
+    "maintain low mite population particularly in spring to early summer"
+   ],
+   "chemical_control": [
+    "spray fungicides early in the season just after petal fall"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "favourable_conditions",
+      "symptoms",
+      "susceptible_cultivar_groups"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 33,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "Susceptibility is stated for 'strains of Delicious' collectively, not for a named clone.",
+     "quote": "ALTERNARIA LEAF BLOTCH Causal organism: Alternaria mali Symptoms: The disease affects the leaves, which under severe infection cause pre-mature defoliation. Initial symptoms appear about one month after petal fall, as small circular, light brown, non-sporulating lesion with purplish margins, measuring 0.5 mm in size. ... Strains of \"Delicious\" have been observed to be more susceptible to Altenaria blotch. Mites predispose the leaf to infection by A. mali."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 34,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Foliar and ground applications of urea well after harvest can assist in the rapid breakdown of leaves helping to reduce levels of overwintering spores. II. Removal of winter pruning's and fallen leaves also help minimise spread. ... IV. When required, spray fungicides early in the season just after petal fall."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/ALTEMA",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Alternaria mali (EPPO code ALTEMA)"
+    }
+   ],
+   "susceptible_cultivar_groups": [
+    "Red Delicious"
+   ]
+  },
+  {
+   "id": "powdery.mildew",
+   "preferred_name": "Powdery mildew",
+   "aliases": [
+    "apple powdery mildew"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Podosphaera leucotricha",
+   "eppo_code": "PODOLE",
+   "affects": [
+    "buds",
+    "leaves",
+    "young shoots",
+    "flowers",
+    "fruit"
+   ],
+   "critical_window": "fruit buds on spurs are susceptible for about one month between pink bud and petal fall; leaf buds susceptible for about one month after they appear",
+   "favourable_conditions": "high relative humidity at the leaf surface but not free water; calm air; dense canopies",
+   "symptoms": "small irregular white or greyish felt-like powdery patches on the lower leaf surface, then white mycelium over the whole leaf; young leaves lengthen but do not widen and fold longitudinally; severely infected leaves in-roll, become hard and brittle; fruit russeted in a network of fine lines",
+   "cultural_control": [
+    "remove infected terminal buds when pruning",
+    "maintain open canopies to increase air turbulence and reduce leaf-surface humidity",
+    "manage windbreaks so turbulence is reduced enough to prevent fruit damage but not so much as to give completely calm conditions",
+    "remove dormant shoot tip and silvered area to reduce primary inoculum"
+   ],
+   "chemical_control": [
+    "spray frequently from pink bud until the end of lateral extension"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 34,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "POWDERY MILDEW Causal organism: Podosphaerea leucotricha Symptoms: The disease appears on buds, leaves, young shoots, flowers and rarely on fruits. The symptoms are first noticed on leaves in spring as small, irregular, white or greyish felt like powdery patches on the under surface."
+    },
+    {
+     "fields": [
+      "critical_window",
+      "favourable_conditions",
+      "cultural_control",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 35,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Fruit buds on spurs are susceptible to infection by powdery mildew for about 1 month, between pink bud and petal fall. ... Maximum germination occurs at high relative humidity, but not in free water. High relative humidity occurs at leaf surfaces when the air is calm, but it's reduced by air turbulence. Trees with open canopies have more air turbulence and less powdery mildew than trees with dense foliage. ... To protect fruit, leaf and terminal buds, you need to spray frequently from pink bud until the end of lateral extension."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/PODOLE",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Podosphaera leucotricha (EPPO code PODOLE)"
+    }
+   ]
+  },
+  {
+   "id": "marssonina.leaf.blotch",
+   "preferred_name": "Marssonina leaf blotch",
+   "aliases": [
+    "Marssonina blotch",
+    "premature leaf fall"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Marssonina coronaria",
+   "eppo_code": "DIPCML",
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": "mature ascospores found just before bloom; discharge lasts 3-4 weeks and requires rain; primary symptoms appear mid-June, sometimes as late as August or September",
+   "favourable_conditions": "rain required for spore release; conidial infection most frequent at 68-77 F (20-25 C); excessively humid conditions",
+   "symptoms": "dark green areas interspersed with lighter or yellow portions giving a mosaic appearance on mature leaves, followed by brown to dark brown lesions 5-10 mm; infected leaves turn yellow and fall early; lower tree defoliated within weeks in humid conditions; repeated premature defoliation causes crop failure the following season",
+   "cultural_control": [
+    "orchard sanitation",
+    "pruning",
+    "removal of overwintered leaves on the ground to reduce inoculum"
+   ],
+   "chemical_control": [
+    "Fluopyram 200 + Tebuconazole 200 SC is a promising fungicide against Marssonina blotch"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 36,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "MARSSONINA LEAF BLOTCH Causal organism: Marssonina coronaria Symptoms: The disease appears as dark green areas interspersed with lighter or yellow portions mosaic like on the mature leaves ... followed by brown to dark brown lesions of varying size ranging from 5 to 10 mm in diameter."
+    },
+    {
+     "fields": [
+      "critical_window",
+      "favourable_conditions",
+      "cultural_control",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 37,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Mature ascospores have been found just before the bloom stage of bud development. Ascospore discharge usually lasts for 3-4 weeks. Rain is required for spore release. Primary symptoms appear in the middle of June ... Infection of leaves by conidia takes place most frequently at 68-77F, and symptoms are present within 8 days of inoculation. ... Spray of Fluopyram 200 + Tebuconazole 200 SC is a promising fungicide against the Marssonina blotch diseases in apple."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/DIPCML",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Diplocarpon coronariae (EPPO code DIPCML)",
+     "note": "EPPO's preferred name is Diplocarpon coronariae; Marssonina coronaria, the name our source uses, is listed there as a synonym."
+    }
+   ]
+  },
+  {
+   "id": "sooty.blotch.flyspeck",
+   "preferred_name": "Sooty blotch and flyspeck",
+   "aliases": [
+    "sooty blotch",
+    "flyspeck"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Gloeodes pomigena (sooty blotch); Zygophiala jamaicensis (flyspeck)",
+   "eppo_code": null,
+   "affects": [
+    "fruit surface"
+   ],
+   "critical_window": "severe in late summer with the onset of rains; symptoms appear 3-6 weeks after initial colonisation",
+   "favourable_conditions": "late summer rain; fruit in clusters providing a favourable microclimate",
+   "symptoms": "sooty blotch gives dull black to grey spots with indefinite outline; flyspeck gives definite circular black often glistening spots; both superficial and often mistaken for one disease",
+   "cultural_control": [
+    "trim hedgerows to limit inoculum",
+    "prune to ensure light penetration and air circulation so fruit dries rapidly",
+    "maintain good weed control",
+    "thin fruit clusters"
+   ],
+   "chemical_control": [
+    "where the disease occurred the previous season, spray fruit in early summer (mid to late June) and in July and August; Mancozeb is the most effective fungicide"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 37,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "SOOTY BLOTCH AND FLYSPECK Causal organism: Sooty blotch-Gloeodes pomigena Fly speck-Zygophiala jamaicensis Symptoms: These two superficial diseases appear simultaneously on fruit surface and can be easily mistaken as single disease. These diseases become severe in late summer with the on-set of rains."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 38,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Trim hedgerows to limit inoculum. II. Prune apple trees to ensure good light penetration and air circulation so that fruit dries rapidly. III. Maintain good weed control ... V. Where the disease has been a problem the previous season, apply sprays of an effective fungicide to fruit in early summer (mid-late June) and in July and August. Mancozeb is the most effective fungicide."
+    },
+    {
+     "fields": [
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 43,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Fruits in clusters provide favourable microclimate for sooty blotch and flyspeck spread. Thinning of such fruits is important in reducing the disease incidence."
+    }
+   ],
+   "eppo_code_absent_reason": "EPPO has no entry for Gloeodes pomigena. The record also names two organisms, so one code would not describe it."
+  },
+  {
+   "id": "collar.rot",
+   "preferred_name": "Collar rot",
+   "aliases": [
+    "crown rot",
+    "Phytophthora collar rot"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Phytophthora cactorum",
+   "eppo_code": "PHYTCC",
+   "affects": [
+    "collar",
+    "phloem",
+    "bark",
+    "roots"
+   ],
+   "critical_window": null,
+   "favourable_conditions": "high soil water content and water splash; over-irrigation and overhead irrigation promote the disease",
+   "symptoms": "poor terminal growth, stunted trees, sparse chlorotic or bronze foliage, small prematurely coloured fruit; inner phloem necrotic, orange to red brown, eventually dark brown; cankers near the ground line may girdle the tree",
+   "cultural_control": [
+    "hygiene: clean machinery and tools, destroy waste heaps, remove remaining roots and infested leaves",
+    "choose less susceptible or resistant cultivars and rootstocks",
+    "prevent over-irrigation and be careful with overhead irrigation",
+    "ensure fast drying and wound healing by allowing air circulation",
+    "keep the graft union above the soil surface",
+    "keep 60 cm of soil around the trunk undisturbed",
+    "improve drainage around the tree basin"
+   ],
+   "chemical_control": [
+    "clean the infected collar area and apply Chaubattia paste (copper carbonate : red lead : linseed oil, 1:1:1.25) or Bordeaux paste (copper sulphate : lime : linseed oil, 1:2:3)",
+    "drench soil under the canopy with metalaxyl MZ 72 WP (0.5%) or mancozeb 75 WP (0.6%) or copper oxychloride 50 WP (0.6%), repeated after 15-20 days",
+    "Metalaxyl + Mancozeb around the base of the tree"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [
+    "G.65",
+    "G.11",
+    "MM 111"
+   ],
+   "susceptible_rootstocks": [
+    "MM 106",
+    "M-7"
+   ],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "favourable_conditions",
+      "cultural_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 39,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "COLLAR ROT Causal organism: Phytopthora cactorum Symptoms: The affected trees exhibit poor terminal growth and may remain stunted. Foliage is sparse, chlorotic or bronze in colour. ... Prevent over-irrigating and be careful with overhead irrigation since both a high-water content of the soil and water splash promote disease."
+    },
+    {
+     "fields": [
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 44,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Management of Collar Rot 1. Clean the infected collar area with a sharp edged knife and apply Chaubattia (copper carbonate + red lead + linseed oil in a ratio of 1: 1: 1.25 parts) or Bordeaux paste ... 3. Drench the soil under tree canopy with metalaxyl MZ 72 WP (0.5%) or mancozeb 75 WP (0.6%) or copper oxy-chloride 50 WP (0.6%). Repeat drenching after 15-20 days ... 4. Keep the graft union above the soil surface. 5. Keep 60cm of soil around tree trunks undisturbed."
+    },
+    {
+     "fields": [
+      "resistant_rootstocks",
+      "susceptible_rootstocks"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 14,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "Assembled from the rootstock table on pages 14-15; each statement is recorded on its own rootstock record too.",
+     "quote": "G.65 ... It is resistant to collar rot ... G.11 ... resistant to collar rot and fire blight ... MM 106 ... susceptible to collar rot ... MM 111 ... resistant to collar rot and woolly aphid ... M-7 ... susceptible to crown gall and crown rot."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/PHYTCC",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Phytophthora cactorum (EPPO code PHYTCC)"
+    }
+   ]
+  },
+  {
+   "id": "white.root.rot",
+   "preferred_name": "White root rot",
+   "aliases": [
+    "root rot",
+    "Dematophora root rot",
+    "Rosellinia root rot"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Dematophora necatrix",
+   "eppo_code": "ROSLNE",
+   "affects": [
+    "roots",
+    "whole tree"
+   ],
+   "critical_window": null,
+   "favourable_conditions": "clayey soils; poor drainage; non-rotation of nursery site building up inoculum",
+   "symptoms": "bronzing of leaves, reduced leaf size, stunted growth, progressive decline in vigour; heavy blossom and fruiting the following year then fewer leaves; lateral roots dark brown with greenish grey or white mycelial mat; fibrous root system almost disappears; infected trees persist 2-3 years",
+   "cultural_control": [
+    "treat known infested pits with 3% formaldehyde three weeks before new plantation",
+    "cut rotten roots and paint cut ends with Bordeaux or Chaubattia paste",
+    "replace or treat infected basin soil with 3% formaldehyde during dormancy",
+    "approach-graft affected trees with seedlings",
+    "amend clayey soil texture with more organic matter",
+    "follow a central drainage system",
+    "dig channels 60 cm deep and 90 cm wide between infected and healthy trees"
+   ],
+   "chemical_control": [
+    "drench soil under the canopy with carbendazim 50 WP throughout the tree basin"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [
+    "Paron"
+   ],
+   "susceptible_rootstocks": [
+    "MM 106",
+    "MM 111",
+    "M-9",
+    "Srinagar crab"
+   ],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 40,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Causal organism: Dematophora necatrix Symptoms: The disease symptoms appear on the underground parts of the tree but the effects are also manifested on the above ground parts. The earliest above ground manifestation of the disease is bronzing of the leaves, diminution in their size and a stunted tree growth resulting in the progressive decline of the tree vigour."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "chemical_control",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 44,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Management of Root Rot 1. The known infested pits should be treated with 3% formaldehyde three weeks before new plantation. ... 6. Texture of clayey soils should be amended by adding more organic matter. 7. Central drainage system should be followed. 8. Channels 60 cm deep and 90 cm wide be prepared in between the infected and healthy trees."
+    },
+    {
+     "fields": [
+      "resistant_rootstocks",
+      "susceptible_rootstocks"
+     ],
+     "source_file": "mentor doc/uthrakhnad specif.pdf",
+     "page": 1,
+     "region": "Uttarakhand",
+     "grade": "B",
+     "source_held": true,
+     "note": "Transferred, not Kashmir-measured. Three-year RBD trial at ICAR-CITH Mukteshwar.",
+     "quote": "Paron showed high resistance against D. necatrix by exhibiting least mortality (15.33%) at highest test dose (10 g/kg soil) of inoculum in pot culture under polyhouse, whereas other test rootstocks showed 100 percent mortality at this dose of inoculum. ... Srinagar crab was rated as highly susceptible."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/ROSLNE",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Dematophora necatrix (EPPO code ROSLNE)",
+     "note": "EPPO prefers Dematophora necatrix and lists Rosellinia necatrix as the alternative, which is the reverse of most recent literature."
+    }
+   ]
+  },
+  {
+   "id": "apple.canker",
+   "preferred_name": "Canker",
+   "aliases": [
+    "black rot canker",
+    "Botryosphaeria canker"
+   ],
+   "kind": "fungal_disease",
+   "causal_organism": "Botryosphaeria obtusa",
+   "eppo_code": "BOTSOB",
+   "affects": [
+    "trunk",
+    "limbs",
+    "branches",
+    "twigs"
+   ],
+   "critical_window": "cankers usually develop in summer months; inspect during winter pruning and for shoot dieback in spring and summer",
+   "favourable_conditions": "tree stress; sunburn on branches; mechanical injury; high temperature injury to the trunk",
+   "symptoms": "small sunken reddish brown well-demarcated areas that enlarge, become elliptical, develop concentric rings, turn smoky and girdle the trunk and limbs; some cankers remain superficial and roughen the bark",
+   "cultural_control": [
+    "regular inspection of trunks and branches",
+    "removal and destruction of dead wood, mummified fruits and pruned branches",
+    "balanced fertiliser and irrigation during hot dry periods to avoid stress",
+    "whitewash trunks to protect from high temperature injury",
+    "judicious training and pruning to protect branches from sunburn",
+    "avoid mechanical injuries",
+    "remove prunings from the orchard and burn"
+   ],
+   "chemical_control": [
+    "prune out cankers in winter or cut back to healthy tissue and treat immediately with canker paint",
+    "at low incidence, copper fungicide at 10% leaf fall repeated at 50% leaf fall",
+    "at moderate to high incidence, tebuconazole before the end of leaf fall, then copper at 10% leaf fall, then tebuconazole or thiophanate-methyl at 50% leaf fall",
+    "fungicidal paints in 1:2:5 parts, e.g. Carbendazim 50 WP + Mancozeb 75 WP + linseed oil, repeated after 3 months"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "critical_window"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 40,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "CANKER Causal organism: Botryosphaeria obtusa Symptoms: Cankers usually develop in summer months and appear as small, sunken, reddish brown well demarcated areas which later enlarge, become elliptical, develop series of concentric rings, turn smoky and completely girdle the trunk and limbs."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 43,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Management of Canker diseases 1. Cultural control i. Regular inspection of tree trunks/ branches for canker symptoms. ii. Removal and proper destruction of dead wood, mummified fruits and pruned branches. iii. Application of balanced dose of fertilizers, irrigation during hot dry periods to avoid tree stress. iv. Protect plant trunks from high temperature injury by applying white washing. v. Judicious training and pruning of trees to protect branches from sun burn. vi. Avoid mechanical injuries"
+    },
+    {
+     "fields": [
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 41,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "In winter, prune out cankers where possible or cut back cankers on scaffold branches to healthy tissue. Treat with a suitable canker paint immediately after pruning. ... In orchards with low canker incidence at autumn leaf fall, apply a spray of a copper fungicide at 10% leaf fall and repeat at 50% leaf fall. V. In orchards with moderate to high canker incidence apply a spray of tebuconazole before the end of leaf fall"
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/BOTSOB",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Diplodia seriata (EPPO code BOTSOB)",
+     "note": "EPPO's preferred name is Diplodia seriata; Botryosphaeria obtusa, the name our source uses, is listed there as a synonym."
+    }
+   ]
+  },
+  {
+   "id": "apple.mosaic",
+   "preferred_name": "Apple mosaic",
+   "aliases": [
+    "apple mosaic virus",
+    "viral mosaic"
+   ],
+   "kind": "viral_disease",
+   "causal_organism": "virus",
+   "eppo_code": "APMV00",
+   "affects": [
+    "leaves",
+    "whole tree"
+   ],
+   "critical_window": null,
+   "favourable_conditions": null,
+   "symptoms": "creamy white to yellow patches on the lamina, sometimes so numerous that part or all of the leaf turns yellow; leaves become necrotic and wither; plant loses vigour and yield is considerably reduced",
+   "transmission": "through budwood, by natural root grafting and by budding",
+   "cultural_control": [
+    "index mother plants for the virus to ensure infection-free graft and budwood",
+    "prune marked virus-infected plants last, then sterilise pruning equipment with ethanol",
+    "rogue and destroy infected plants where possible",
+    "do not use graft or budwood from infected plants"
+   ],
+   "chemical_control": [],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "transmission"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 42,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "APPLE MOSAIC Causal organism: Virus Symptoms: Infected apple trees plants show variable symptoms in field. Usually creamy white to yellow patches appear on the lamina. The spots may be so numerous that a part or whole leaf may turn yellow. The leaves become necrotic and finally wither away. Gradually plant looses vigour, and yield is reduced considerably. The virus is transmitted through bud-wood, by natural root grafting and budding."
+    },
+    {
+     "fields": [
+      "cultural_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 43,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Management of Viral Mosaic Disease 1. To ensure infection free graft and bud wood, mother plants should be indexed for the virus. 2. Pruning of virus infected plants, properly marked should be carried out at last followed by proper sterilization of pruning equipments with ethanol."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/APMV00",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Ilarvirus ApMV (EPPO code APMV00)",
+     "note": "Our record names the causal agent only as 'virus'. EPPO identifies it as Ilarvirus ApMV, apple mosaic virus."
+    }
+   ]
+  },
+  {
+   "id": "san.jose.scale",
+   "preferred_name": "San Jose scale",
+   "aliases": [
+    "SJS",
+    "Quadraspidiotus perniciosus"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Quadraspidiotus perniciosus",
+   "eppo_code": "QUADPE",
+   "affects": [
+    "bark",
+    "one-year-old wood",
+    "fruit"
+   ],
+   "critical_window": "overwinters as immature scales; winged males emerge in spring; first crawlers about one month after male flight",
+   "favourable_conditions": "willow and poplar shade trees in and around orchards act as hosts",
+   "symptoms": "reddish blemishes on fruit at harvest; purplish-red halos on young bark; reduced vigour, thin foliage, cracked or dying branches; can kill an entire tree in a couple of years",
+   "cultural_control": [
+    "avoid infested nursery plantation, buds and graft material",
+    "do not plant willow, poplar and similar shade trees in and around fruit orchards",
+    "prune heavily infested branches during dormancy and burn them",
+    "scrape scale from infested branches with gunny bags"
+   ],
+   "chemical_control": [
+    "delayed dormant spray before green tip with HMO at 2% (2 litres in 100 litres of water); repeat if rain washes it off within 24 hours",
+    "pink bud: Dimethoate 30 EC at 100 ml/100 litres if the dormant HMO was missed",
+    "petal fall, need based: Dimethoate 30 EC or Quinalphos 25 EC at 100 ml/100 litres",
+    "fruitlet (pea size), essential: Chlorpyriphos 20 EC or Dimethoate 30 EC at 100 ml/100 litres",
+    "fruit development II, essential: Dimethoate 30 EC at 100 ml/100 litres",
+    "fruit development III, need based: Dimethoate 30 EC (100 ml) or summer spray oil (750 ml) per 100 litres"
+   ],
+   "biological_control": [
+    "Encarsia perniciosi",
+    "Aphytis proclia",
+    "Chilocorus infernalis"
+   ],
+   "monitoring_threshold": "at 80% petal fall, 6-12 crawlers per cm2 on twigs triggers a spray; at fruit development III, more than 13 crawlers per cm2",
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 45,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "SANJOSE SCALE (Quadraspidiotus perniciosus) San Jose scale is an extremely important indirect pest of apples, pears, peaches, and plums. ... The presence of reddish blemishes on fruit at harvest indicates potentially damaging numbers on the trees. ... Purplish-red halos on young bark are indications of scale infestation. ... If left uncontrolled, San Jose scale can kill the entire tree in a couple years."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "favourable_conditions",
+      "biological_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 46,
+     "region": "Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "The three natural enemies are recorded specifically for the orchards of Kashmir.",
+     "quote": "Shade trees especially willow, poplar etc. should not be planted in and around fruit orchards. ... Two parasitoids namely Encarsia perniciosi and Aphytis proclia and a predatory Coccinellid beetle, Chilocorous infernalis are found actively associated with San Jose scale in the orchards of Kashmir."
+    },
+    {
+     "fields": [
+      "chemical_control",
+      "monitoring_threshold"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 47,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Petal Fall (Need based): At 80 % petal fall if 6-12 SJS crawlers/cm2 are observed on twigs, sprays the trees with any of the insecticides i.e. Dimethoate 30 EC or Quinalphos 25 EC @ 100 ml in 100 lit. of water. ... Fruit development-III (Need Based): If more than 13 crawlers/cm2 of SJS are observed on twigs, spray Dimethoate 30 EC (100 ml) or summer spray oil (750 ml) per 100 lit. of water."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/QUADPE",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Comstockaspis perniciosa (EPPO code QUADPE)",
+     "note": "EPPO's preferred name is Comstockaspis perniciosa; Quadraspidiotus perniciosus, the name our source uses, is listed there as a synonym."
+    }
+   ]
+  },
+  {
+   "id": "woolly.apple.aphid",
+   "preferred_name": "Woolly apple aphid",
+   "aliases": [
+    "WAA",
+    "Eriosoma lanigerum",
+    "woolly aphid"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Eriosoma lanigerum",
+   "eppo_code": "ERISLA",
+   "affects": [
+    "roots",
+    "trunk",
+    "limbs",
+    "shoots",
+    "fruit"
+   ],
+   "critical_window": "found on aerial parts in colonies and on roots during winter; nymphs migrate down the trunk in autumn and back up in summer",
+   "favourable_conditions": "cracks, crevices and pruning wounds; excessive water sprouts",
+   "symptoms": "bodies covered by masses of white wool-like waxy material; galls on roots where aphids feed, hampering nutrient uptake; black sooty mould from honeydew hampering photosynthesis; stunted growth and reduced fruit size",
+   "cultural_control": [
+    "remove excessive water sprouts",
+    "cover cracks, crevices and pruning wounds with Chaubatia paste",
+    "use resistant rootstocks"
+   ],
+   "chemical_control": [
+    "delayed dormant oils (HMO) at 2%",
+    "fruitlet (pea size), essential: Chlorpyriphos 20 EC or Dimethoate 30 EC at 100 ml/100 litres",
+    "fruit development II, essential: Dimethoate 30 EC at 100 ml/100 litres",
+    "fruit development III, need based: Dimethoate 30 EC (100 ml) or summer spray oil (750 ml) per 100 litres",
+    "subterranean infestation: drench the canopy area with Chlorpyriphos 20 EC at 3 ml/litre in December or March, or apply Carbofuran 3% CG at 70-100 g per tree"
+   ],
+   "biological_control": [
+    "Aphelinus mali"
+   ],
+   "monitoring_threshold": "colonies observed on terminal shoots at fruit development III",
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [
+    "MM 111"
+   ],
+   "susceptible_rootstocks": [
+    "M-9",
+    "G.65"
+   ],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "symptoms"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 47,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "WOOLLY APPLE APHID (Eriosoma lanigerum) Woolly apple aphids infest roots, trunks, limbs, shoots, and occasionally fruit of apple trees. The bodies of these bark-feeding aphids are completely covered by masses of white, wool-like, waxy materials. ... Galls are formed on roots where aphids feed and hamper in the uptake of nutrients."
+    },
+    {
+     "fields": [
+      "cultural_control",
+      "chemical_control",
+      "biological_control",
+      "monitoring_threshold",
+      "resistant_rootstock_series",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 48,
+     "region": "Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "Aphelinus mali is recorded as established in the orchards of the valley specifically.",
+     "quote": "Removal of excessive water sprouts and covering of cracks, crevices and wounds caused by pruning should be covered with Chaubatia paste. b) Delayed dormant oils (HMO): Some control of Woolly apple aphid is obtained by the spraying delayed dormant oils (HMO) @ 2% recommended by SKUAST-K. c) Resistant root stocks: The root stocks of Malling Merton (MM) series show resistance to WAA. d) Biological control: An aphelinid endoparasitoid, Aphelinus mali is well established against WAA in the orchards of valley."
+    },
+    {
+     "fields": [
+      "susceptible_rootstocks",
+      "resistant_rootstocks"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 14,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "Assembled from the rootstock table. NOTE a contradiction recorded on the MM 106 record: the Chauhan review reports the opposite for EMLA-106.",
+     "quote": "M-9 readily forms burr knots and is prone to suckering, susceptible to woolly aphid and fire blight. ... G.65 ... moderately susceptible to woolly aphid. ... MM 111 ... Trees are well anchored, resistant to collar rot and woolly aphid."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/ERISLA",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Eriosoma lanigerum (EPPO code ERISLA)"
+    }
+   ],
+   "resistant_rootstock_series": [
+    "Malling Merton (MM) series"
+   ]
+  },
+  {
+   "id": "european.red.mite",
+   "preferred_name": "European red mite",
+   "aliases": [
+    "Panonychus ulmi",
+    "red mite"
+   ],
+   "kind": "mite_pest",
+   "causal_organism": "Panonychus ulmi",
+   "eppo_code": "METTUL",
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": "overwinters as fertilised eggs; egg hatch begins at tight cluster, over 50% complete at pink, virtually 100% by end of bloom; first summer eggs at petal fall or fruit set",
+   "favourable_conditions": "hot summer months shorten generation time to 10-14 days; 4-9 generations a year",
+   "symptoms": "speckled foliage; heavily infested leaves dull green, brownish yellow or bronzed giving a burnt appearance; reduced fruit size and premature fruit drop; damaged leaves exposed to secondary Alternaria leaf blotch infection",
+   "cultural_control": [
+    "maintain plant vigour with balanced fertiliser and proper irrigation",
+    "prune and destroy infested twigs and branches during dormancy"
+   ],
+   "chemical_control": [
+    "delayed dormant spray oils at 2%",
+    "petal fall, need based: Hexythiazox 5.45 EC or Spiromesifen 22.9 SC or Fenazaquin 10 EC at 40 ml/100 litres",
+    "fruit development III, need based: Fenazaquin 10 EC or Spiromesifen 22.9 SC at 40 ml/100 litres, or Cyenopyrafen 30 SC at 30 ml/100 litres"
+   ],
+   "biological_control": [
+    "Stethorus punctum",
+    "Amblyseius fallacis"
+   ],
+   "monitoring_threshold": "petal fall: 4-5 mites per leaf; fruitlet (pea size): more than 5 mites per leaf; fruit development III: more than 15 mites per leaf",
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 49,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "EUROPEAN RED MITE (Panonychus ulmi) ... Egg hatch is closely correlated with bud development and first occurs when buds are in the tight cluster stage; hatch is better than 50% complete at the pink stage, and virtually 100% complete by the end of bloom. The first summer eggs as a rule can be found at petal fall or at latest by fruit set."
+    },
+    {
+     "fields": [
+      "symptoms",
+      "favourable_conditions",
+      "cultural_control",
+      "chemical_control",
+      "biological_control",
+      "monitoring_threshold"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 50,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Heavily infested leaves become dull green, brownish yellow or bronzed giving burnt appearance to orchards. Due to foliar damage, the fruit size is reduced and there is premature fruit drop. The damaged leaves are exposed secondary infection of fungal diseases like Alternaria leaf blotch. ... A lady bird beetle, Stethorus punctum and predatory mite, Amblyseius fallacis are usually the most important and frequent predator of mites in fruit orchards. ... Petal fall (Need based): Apply acaricide Hexathiazox 5.45 EC or Spiromesifen 22.9 SC or Fenazaquin 10 EC @ 40 ml/100 litre of water when 4-5 mites/ leaf are observed."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/METTUL",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Panonychus ulmi (EPPO code METTUL)",
+     "note": "The code is derived from the former genus name Metatetranychus."
+    }
+   ]
+  },
+  {
+   "id": "two.spotted.mite",
+   "preferred_name": "Two-spotted spider mite",
+   "aliases": [
+    "Tetranychus urticae",
+    "two spotted mite"
+   ],
+   "kind": "mite_pest",
+   "causal_organism": "Tetranychus urticae",
+   "eppo_code": "TETRUR",
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": null,
+   "favourable_conditions": null,
+   "symptoms": "white stippling on leaves progressing to a brown hue called bronzing; premature leaf abscission in August",
+   "cultural_control": [],
+   "chemical_control": [
+    "as for European red mite; no chemicals within a week of releasing the bio-agent"
+   ],
+   "biological_control": [
+    "Blaptostethus pallescens, 8-10 day old nymphs released weekly at 200 per tree from May"
+   ],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "susceptible_cultivar_groups",
+      "biological_control",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 52,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "Red Delicious builds higher mite populations but Golden Delicious suffers more damage - a distinction worth keeping.",
+     "quote": "The individual spots initially look white, giving the leaves a stippled appearance. As the damage progress, the infested leaves take on a brown hue, commonly called bronzing. ... Although Red Delicious trees tend to build higher populations of mites, Golden Delicious is more susceptible to damage by mites. ... All stages of anthocorid bug, Blaptostethus pallescens feed on the eggs of two spotted spider mites ... Preferably 8-10 days' old nymphs are being released weekly @ 200/ tree from May"
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/TETRUR",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Tetranychus urticae (EPPO code TETRUR)"
+    }
+   ],
+   "susceptible_cultivar_groups": [
+    "Golden Delicious"
+   ]
+  },
+  {
+   "id": "shot.hole.borer",
+   "preferred_name": "Shot hole borer",
+   "aliases": [
+    "pin hole borer",
+    "Scolytus nitidus",
+    "borer"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Scolytus nitidus",
+   "eppo_code": null,
+   "affects": [
+    "sapwood",
+    "hardwood",
+    "branches"
+   ],
+   "critical_window": "adult emergence of the first generation in the first week of May and the second in the first week of July",
+   "favourable_conditions": "weak trees; unbalanced nutrition",
+   "symptoms": "adults and grubs tunnel into the sapwood and hardwood making galleries",
+   "cultural_control": [
+    "prune and destroy borer-infested branches during autumn",
+    "apply a balanced dose of fertilisers to reduce borer attack"
+   ],
+   "chemical_control": [
+    "plaster the holes with Chlorpyriphos 1.5% WP mixed with soil in a 1:1 ratio",
+    "apply Dimethoate 30 EC in the first week of May and the first week of July, at adult emergence of the first and second generations"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "critical_window",
+      "cultural_control",
+      "chemical_control",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 53,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "SHOT HOLE BORER/PIN HOLE BORER (Scolytus nitidus) Nature of damage: Adult and grubs tunnel into the sapwood and hardwood of the plant making galleries ... a) Cultural/Mechanical control i. Pruning and destruction of borer infested branches during autumn. ii. Application of balanced dose of fertilizers shall help to reduce the attack of borers. b) Chemical control i. The holes may be plastered with mixture of Chlorphriphos 1.5% WP and soil in the ratio of 1:1 part. ii. Apply Dimethoate 30 EC during 1st week of May and 1st week of July at the time of adult emergence of 1st and 2nd generation of the pest, respectively."
+    }
+   ],
+   "eppo_code_absent_reason": "EPPO has no entry for Scolytus nitidus."
+  },
+  {
+   "id": "green.apple.aphid",
+   "preferred_name": "Green apple aphid",
+   "aliases": [
+    "Aphis pomi"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Aphis pomi",
+   "eppo_code": "APHIPO",
+   "affects": [
+    "leaves",
+    "terminal shoots"
+   ],
+   "critical_window": "spray during late May or early June",
+   "favourable_conditions": "young nursery plantations at terminal shoots are mostly attacked",
+   "symptoms": "severe distortion of leaves which may turn yellow or brown, premature leaf fall, sickly appearance and stunted growth",
+   "cultural_control": [],
+   "chemical_control": [
+    "delayed dormant spraying with HMO at 2%",
+    "Dimethoate 30 EC at 100 ml/100 litres or Imidacloprid 17.8 SL at 28 ml/100 litres during late May or early June"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "symptoms",
+      "critical_window",
+      "favourable_conditions",
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 53,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "GREEN APPLE APHID (Aphis pomi) Nature of damage: Feeding on plants by aphids results in severe distortion of leaves which may turn yellow or brown resulting in premature leaf fall. Infested trees appear sickly and show stunted growth. Young nursery plantations at terminal shoots are mostly attacked. ... Spray with Dimethoate 30 EC @ 100 ml/100 lit. of water or Imidacloprid 17.8 SL @ 28 ml/100 litre of water during late May or early June."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/APHIPO",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Aphis pomi (EPPO code APHIPO)"
+    }
+   ]
+  },
+  {
+   "id": "gypsy.moth",
+   "preferred_name": "Gypsy moth",
+   "aliases": [
+    "hairy caterpillar",
+    "Lymantria obfuscata"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Lymantria obfuscata",
+   "eppo_code": "LYMAOB",
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": "eggs hatch in April; larval period 66-100 days; pupation June to early July; one generation per year",
+   "favourable_conditions": "willow and poplar nearby; loose bark and crevices for daytime shelter",
+   "symptoms": "gregarious voracious feeding on leaves at night; under heavy infestation the entire leaf is eaten sparing only the hard vein; complete defoliation causes failure of fruit formation",
+   "cultural_control": [
+    "collect and destroy egg masses, available for about nine months from July to March on trunks, scaffold branches, willow and poplar, walls, stones and clods",
+    "maintain plant vigour with balanced fertiliser and irrigation",
+    "wrap gunny burlap dipped in Chlorpyriphos 20 EC at 1 ml/litre around the trunk to trap sheltering larvae from April to June"
+   ],
+   "chemical_control": [
+    "Chlorpyriphos 20 EC or Dimethoate 30 EC at 100 ml/100 litres at fruitlet stage"
+   ],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "symptoms",
+      "cultural_control",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 54,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "GYPSY MOTH/HAIRY CATERPILLAR (Lymantria obfuscata) ... The eggs hatch in spring (April) into caterpillars. ... Larva period is 66-100 days. ... Gypsy moth has only one generation per year. ... Collection and destruction of egg masses which are available around 9 months (July to March) on the tree trunk/scaffold branches of willow, poplar plants and hidden places ... putting gunny burlap (dipped in Cholrpyriphos 20 EC@ 1ml/litre of water) around the tree trunk attracts the larvae for hiding."
+    },
+    {
+     "fields": [
+      "chemical_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 55,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "Spray the hairy caterpillar infested trees with Cholrpyriphos 20 EC or Dimethoate 30 EC @ 100 ml/100 lit of water at fruit let stage."
+    },
+    {
+     "fields": [
+      "eppo_code"
+     ],
+     "source_file": "https://gd.eppo.int/taxon/LYMAOB",
+     "page": null,
+     "region": "global",
+     "grade": "A",
+     "source_held": true,
+     "quote": "Preferred name: Lymantria obfuscata (EPPO code LYMAOB)"
+    }
+   ]
+  },
+  {
+   "id": "apple.blossom.thrips",
+   "preferred_name": "Apple blossom thrips",
+   "aliases": [
+    "thrips"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": "Thrips sp.",
+   "eppo_code": null,
+   "affects": [
+    "blossom",
+    "young leaves",
+    "young fruit"
+   ],
+   "critical_window": "highest damage occurs in spring; life cycle 11-43 days, about 17 days at 25 C; many generations a year, fewer and longer in colder regions",
+   "favourable_conditions": "weeds blooming on the orchard floor and on adjacent open land attract thrips",
+   "symptoms": "nymphs and adults lacerate floral parts; sap oozes from injured areas; brownish patches at the base of stamens, styles and petals; distortion of petals and reduction of fruit set",
+   "cultural_control": [
+    "do not disc the cover crop when trees are in bloom, to avoid driving thrips into the trees",
+    "disc open weedy land adjacent to orchards as early as possible"
+   ],
+   "chemical_control": [],
+   "biological_control": [],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "causal_organism",
+      "affects",
+      "critical_window",
+      "symptoms",
+      "cultural_control",
+      "favourable_conditions"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 55,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "quote": "APPLE BLOSSOM THRIPS (Thrips Sp.) ... Nature of damage:- Both nymphs and adults lacerate floral parts. Thrips feeding within the buds may cause oozing of sap from injured areas. Later brownish patches are produced at the base of stamens, styles and petals on infested blossom. Injury may lead to distortion of petals and reduction of fruit set. ... Thrips are often attracted to weeds blooming on the orchard floor. To prevent thrips driving into the trees, do not disc the cover crop when trees are in bloom."
+    }
+   ],
+   "eppo_code_absent_reason": "The record names only a genus, Thrips sp., which no species-level code can represent."
+  },
+  {
+   "id": "leaf.miner",
+   "preferred_name": "Leaf miner",
+   "aliases": [
+    "apple leaf miner"
+   ],
+   "kind": "insect_pest",
+   "causal_organism": null,
+   "eppo_code": null,
+   "affects": [
+    "leaves"
+   ],
+   "critical_window": "insecticide applications timed to coincide with specific life stages",
+   "favourable_conditions": null,
+   "symptoms": "mining activity in leaves",
+   "cultural_control": [
+    "regularly inspect leaves for signs of mining activity",
+    "collect and destroy fallen leaves, which may contain pupae",
+    "remove loose bark to expose and destroy pupae"
+   ],
+   "chemical_control": [
+    "Betacyfluthrin 9% w/v + Imidacloprid 21% w/v"
+   ],
+   "biological_control": [
+    "pheromone traps to capture male moths and reduce egg laying"
+   ],
+   "monitoring_threshold": null,
+   "resistant_cultivars": [],
+   "susceptible_cultivars": [],
+   "resistant_rootstocks": [],
+   "susceptible_rootstocks": [],
+   "evidence": [
+    {
+     "fields": [
+      "affects",
+      "symptoms",
+      "critical_window",
+      "cultural_control",
+      "chemical_control",
+      "biological_control"
+     ],
+     "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+     "page": 33,
+     "region": "Jammu and Kashmir",
+     "grade": "C",
+     "source_held": true,
+     "note": "The source does not name the causal organism for this pest.",
+     "quote": "Management and Control: I. Monitoring: Regularly inspect leaves for signs of mining activity. II. Cultural Practices: Collect and destroy fallen leaves, which may contain pupae. III. Insecticides: Certain insecticides, like Betacyfluthrin 9% w/v + Imidacloprid 21% w/v. IV. Pheromone Traps: These traps attract and capture male moths, reducing the number of eggs laid. V. Non-chemical methods: Removing loose bark can expose and destroy pupae."
+    }
+   ],
+   "eppo_code_absent_reason": "The record names no causal organism."
+  }
+ ]
+}

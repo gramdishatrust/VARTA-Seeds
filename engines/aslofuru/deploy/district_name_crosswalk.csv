@@ -1,0 +1,23 @@
+economic_survey_name,gadm_NAME_2,apple_area_ha_2024_25,note
+Baramulla,Baramulla,25928.10,
+Shopian,Shupiyan,21811.50,GADM spelling differs
+Kupwara,Kupwara,19593.67,
+Anantnag,Anantnag,19149.57,
+Kulgam,Kulgam,18255.00,
+Pulwama,Pulwama,15928.00,
+Budgam,Badgam,15174.38,GADM spelling differs
+Ganderbal,Ganderbal,7808.00,
+Bandipora,Bandipore,5854.00,GADM spelling differs
+Doda,Doda,5832.19,Ambri sites
+Poonch,Poonch,3930.00,
+Kishtwar,Kishtwar,3573.00,Ambri sites
+Ramban,Ramban,3562.40,
+Srinagar,Srinagar,1779.75,SKUAST-K Shalimar
+Udhampur,Udhampur,1306.26,
+Reasi,Reasi,1284.00,
+Rajouri,Rajouri,1286.00,
+Kathua,Kathua,1016.19,
+Jammu,Jammu,1.08,
+Samba,Samba,0.00,
+(not in J&K UT),Kargil,-,"now Ladakh UT, exclude"
+(not in J&K UT),Leh(Ladakh),-,"now Ladakh UT, exclude"

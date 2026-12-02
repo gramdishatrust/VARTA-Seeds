@@ -1,0 +1,1043 @@
+{
+  "$comment": "Apple cultivar catalogue. Same rules as rootstocks.json: every field traceable, nothing inferred, unknown recorded as null. flowering_group is the pollination-window class as printed by the source; it is the field the pollinizer match will key on.",
+  "schema_version": "0.1",
+  "records": [
+    {
+      "id": "Gala.Redlum",
+      "preferred_name": "Gala Redlum",
+      "aliases": [
+        "Redlum Gala",
+        "Gala Red Lum",
+        "Redlum"
+      ],
+      "season": "mid-season",
+      "origin": "New Zealand",
+      "fruit": {
+        "size": "medium",
+        "taste": "sweet",
+        "colour": "intensive red with stripes"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Braeburn",
+        "Granny Smith",
+        "Cox",
+        "Fuji",
+        "Golden Delicious"
+      ],
+      "picking_time": "early to mid-August",
+      "cold_storage_months": {
+        "min": 7,
+        "max": 8
+      },
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": null,
+        "alternaria_blotch": null,
+        "powdery_mildew": null,
+        "marssonina_blotch": null
+      },
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Gala Redlum | Origin New Zealand | Size Medium | Taste Sweet | Colour Intensive red with stripes | Flowering date Mid-season | Pollinizers Breaburn, Granny Smith, Cox, Fuji, Golden Delicious | Picking time Early to Mid-August | Storage (in cold store) 7-8 months"
+        }
+      ]
+    },
+    {
+      "id": "Gala.Mitch",
+      "preferred_name": "Gala Mitch",
+      "aliases": [
+        "Mitch Gala"
+      ],
+      "season": "mid-season",
+      "origin": "New Zealand",
+      "fruit": {
+        "size": "medium",
+        "taste": "sweet, honeyed flavour",
+        "colour": "orange-red stripe over a yellow background"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Braeburn",
+        "Elstar",
+        "Golden Delicious",
+        "Idared",
+        "Pinova"
+      ],
+      "picking_time": "mid to late August",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Gala Mitch | Origin New Zealand | Size Medium | Taste Sweet, honeyed flavour | Colour Orange-red stripe over a yellow background | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Golden Delicious, Idared and Pinova | Picking time Mid to Late August | Storage 6-7 months"
+        }
+      ]
+    },
+    {
+      "id": "RedChief.Camspur",
+      "preferred_name": "Red Chief Camspur",
+      "aliases": [
+        "Red Chief",
+        "Camspur",
+        "Red Delicious Camspur"
+      ],
+      "season": "mid-season",
+      "origin": "USA",
+      "fruit": {
+        "size": "medium to large",
+        "taste": "sweet, reduced acidity",
+        "colour": "bright red covering at least 80% of the surface; glossy and smooth skin"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Golden Delicious",
+        "Gala",
+        "Fuji",
+        "Golden Hornet",
+        "Elstar"
+      ],
+      "picking_time": "mid-September",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Red Chief Camspur | Origin USA | Size Medium to Large | Taste Sweet reduced acidity | Colour Bright red covering at least 80% of the surface. Glossy and smooth skin | Flowering date Mid-season | Pollinizers Golden Delicious, Gala, Fuji, Golden Hornet, Elstar | Picking time Mid-September | Storage 6-7 months"
+        }
+      ]
+    },
+    {
+      "id": "Red.Velox",
+      "preferred_name": "Red Velox",
+      "aliases": [
+        "Velox"
+      ],
+      "season": "mid-season",
+      "origin": "Italy",
+      "fruit": {
+        "size": "medium to large",
+        "taste": "sweet",
+        "colour": "intensive red"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Braeburn",
+        "Idared",
+        "Granny Smith",
+        "Fuji",
+        "Golden Delicious"
+      ],
+      "picking_time": "mid-September",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "performance": {
+        "mean_yield_kg_per_tree": 25.31,
+        "mean_fancy_grade_kg_per_tree": 3.45
+      },
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 15,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Red Velox | Origin Italy | Size Medium to Large | Taste Sweet | Colour Intensive red | Flowering date Mid-season | Pollinizers Braeburn, Idared, Granny Smith, Fuji, Golden Delicious | Picking time Mid-September | Storage 6-7 months"
+        },
+        {
+          "fields": [
+            "performance.mean_yield_kg_per_tree",
+            "performance.mean_fancy_grade_kg_per_tree"
+          ],
+          "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+          "page": 2,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order.",
+          "quote": "irrespective of area and planting density, average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg). Significantly higher quantities of fancy grade apples were obtained in Red Velox (3.45kg)"
+        }
+      ]
+    },
+    {
+      "id": "RedDelicious.SilverSpur",
+      "preferred_name": "Red Delicious (Silver Spur)",
+      "aliases": [
+        "Silver Spur",
+        "Red Del. Silver Spur"
+      ],
+      "season": "late",
+      "origin": "USA",
+      "fruit": {
+        "size": "medium",
+        "taste": "juicy, slightly sweet",
+        "colour": "dark red"
+      },
+      "flowering_group": "early to mid-season",
+      "pollinizers": [
+        "Elstar",
+        "Gala",
+        "Golden Delicious",
+        "Granny Smith"
+      ],
+      "picking_time": "late September",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {
+        "alternaria_blotch": "more susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 16,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Red Del. (Silver Spur) | Origin USA | Size Medium | Taste Juicy, Slightly Sweet | Colour Dark red | Flowering date Early to Mid-season | Pollinizers Elstar, Gala, Golden Delicious and Granny Smith | Picking time Late September | Storage 6-7 months"
+        },
+        {
+          "fields": [
+            "reaction.alternaria_blotch"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 33,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "Stated for 'strains of Delicious' generally, not for Silver Spur specifically.",
+          "quote": "Strains of \"Delicious\" have been observed to be more susceptible to Altenaria blotch."
+        }
+      ]
+    },
+    {
+      "id": "SuperChief.Sandidge",
+      "preferred_name": "Super Chief Sandidge",
+      "aliases": [
+        "Super Chief",
+        "Sandidge"
+      ],
+      "season": "late",
+      "origin": "USA",
+      "fruit": {
+        "size": "medium to large",
+        "taste": "sweet",
+        "colour": "dark red blushed with stripes"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Braeburn",
+        "Elstar",
+        "Gala",
+        "Idared",
+        "Pinova"
+      ],
+      "picking_time": "late September",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "performance": {
+        "mean_yield_kg_per_tree": 22.89,
+        "mean_fancy_grade_kg_per_tree": 3.2
+      },
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 16,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Super Chief Sandidge | Origin USA | Size Medium to Large | Taste Sweet | Colour Dark red blushed with strips | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Idared and Pinova | Picking time Late September | Storage 6-7 months"
+        },
+        {
+          "fields": [
+            "performance.mean_yield_kg_per_tree",
+            "performance.mean_fancy_grade_kg_per_tree"
+          ],
+          "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+          "page": 2,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "note": "Rehman et al. (2023), KVK Kulgam. Zones Manzgam (high), Kadder (mid), Qaimoh (low); densities 444, 1333 and 3333 per ha. CORRECTION to an earlier note in this file: rootstock IS reported. Each density uses exactly one rootstock -- 444/ha on MM.111, 1333/ha on MM.106, 3333/ha on M.9 -- so rootstock and planting density are perfectly aliased and no effect can be attributed to either alone. The paper also contradicts itself on the D-labels: the methods give D1=444 and D3=3333, while the abstract pairs D1 with 3333 and D3 with 444. The pooled cultivar means recorded here are unaffected by that, but any density-specific figure from this paper must not be quoted without resolving the label order.",
+          "quote": "average yield/tree was significantly higher (25.31kg) in the Red Velox apple cultivar as compared to Redlum Gala (23.15kg) and Super Chief (22.89kg)"
+        }
+      ]
+    },
+    {
+      "id": "Fuji.ZehnAztec",
+      "preferred_name": "Fuji Zehn Aztec",
+      "aliases": [
+        "Fuji Zhen Aztec",
+        "Zehn Aztec"
+      ],
+      "season": "late",
+      "origin": "New Zealand",
+      "fruit": {
+        "size": "medium",
+        "taste": "slightly acidic",
+        "colour": "very attractive intense pink red, blushed with a few stripes"
+      },
+      "flowering_group": "mid to late season",
+      "pollinizers": [
+        "Gala",
+        "Elstar",
+        "Granny Smith",
+        "Golden Delicious"
+      ],
+      "picking_time": "mid to late October",
+      "cold_storage_months": {
+        "min": 7,
+        "max": 8
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 16,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Fuji Zehn Aztec | Origin New Zealand | Size Medium | Taste Slightly acidic | Colour Very attractive intense pink red, blushed with a few stripes | Flowering date Mid to late season | Pollinizers Gala, Elstar, Granny Smith, Golden Delicious | Picking time Mid to Late October | Storage 7-8 month"
+        }
+      ]
+    },
+    {
+      "id": "GoldenDelicious.Reinders",
+      "preferred_name": "Golden Delicious Reinders",
+      "aliases": [
+        "Golden Reinders",
+        "Reinders"
+      ],
+      "season": "late",
+      "origin": "Netherlands",
+      "fruit": {
+        "size": "medium to large",
+        "taste": "sweet with slight acidic taste",
+        "colour": "yellow; smooth skin and very light lenticels"
+      },
+      "flowering_group": "mid-season",
+      "pollinizers": [
+        "Braeburn",
+        "Elstar",
+        "Gala",
+        "Pinova",
+        "crab apples"
+      ],
+      "picking_time": "early October",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 16,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Golden Delicious Reinders | Origin Netherland | Size Medium to large | Taste Sweet with slight acidic taste | Colour Yellow; smooth skin and very light lenticels | Flowering date Mid-season | Pollinizers Braeburn, Elstar, Gala, Pinova, and crab apples. | Picking time Early October | Storage 6-7 months"
+        }
+      ]
+    },
+    {
+      "id": "Granny.Smith",
+      "preferred_name": "Granny Smith",
+      "aliases": [],
+      "season": "late",
+      "origin": "Australia",
+      "fruit": {
+        "size": "medium to large",
+        "taste": "sour acidic taste",
+        "colour": "green with white lenticels"
+      },
+      "flowering_group": "mid to late season",
+      "pollinizers": [
+        "Gala",
+        "Red Delicious",
+        "Golden Delicious",
+        "Idared"
+      ],
+      "picking_time": "early to mid-October",
+      "cold_storage_months": {
+        "min": 6,
+        "max": 7
+      },
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season",
+            "origin",
+            "fruit.size",
+            "fruit.taste",
+            "fruit.colour",
+            "flowering_group",
+            "pollinizers",
+            "picking_time",
+            "cold_storage_months"
+          ],
+          "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+          "page": 16,
+          "region": "Jammu and Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Granny Smith | Origin Australia | Size Medium to large | Taste Sour acidic taste | Colour Green with white lenticels | Flowering date Mid to late season | Pollinizers Gala, Red Delicious, Golden Delicious and Idared | Picking time Early to Mid-October | Storage 6-7 months"
+        }
+      ]
+    },
+    {
+      "id": "Prima",
+      "preferred_name": "Prima",
+      "aliases": [],
+      "season": null,
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "resistant"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "note": "ICAR-CITH Srinagar Annual Report 2024. Eight cultivars assessed before and after scab infection; Prima, Firdous and Shireen grouped as resistant.",
+          "quote": "enzyme assays were performed using the detached leaf technique on apple scab-resistant varieties (Prima, Firdous, Shireen) and susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+        }
+      ]
+    },
+    {
+      "id": "Firdous",
+      "preferred_name": "Firdous",
+      "aliases": [],
+      "season": null,
+      "origin": "SKUAST-K bred",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "resistant"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "apple scab-resistant varieties (Prima, Firdous, Shireen)"
+        },
+        {
+          "fields": [
+            "origin"
+          ],
+          "source_file": "project papers/Bhat2822018CJAST41932.pdf",
+          "page": null,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "note": "Bhat et al. (2018), Current Journal of Applied Science and Technology 28(2). Page not yet recorded - verify against the PDF before citing.",
+          "quote": "Cultivars: Lal Ambri, Sunhari, Shireen, Firdous, Akbar - all five bred by SKUAST-K and, critically, previously tested only on seedling rootstock."
+        }
+      ]
+    },
+    {
+      "id": "Shireen",
+      "preferred_name": "Shireen",
+      "aliases": [],
+      "season": null,
+      "origin": "SKUAST-K bred",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "resistant"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "apple scab-resistant varieties (Prima, Firdous, Shireen)"
+        },
+        {
+          "fields": [
+            "origin"
+          ],
+          "source_file": "project papers/Bhat2822018CJAST41932.pdf",
+          "page": null,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "note": "Bhat et al. (2018), Current Journal of Applied Science and Technology 28(2). Page not yet recorded - verify against the PDF before citing.",
+          "quote": "Cultivars: Lal Ambri, Sunhari, Shireen, Firdous, Akbar - all five bred by SKUAST-K and, critically, previously tested only on seedling rootstock."
+        }
+      ]
+    },
+    {
+      "id": "Oregon.Spur",
+      "preferred_name": "Oregon Spur",
+      "aliases": [
+        "Oregon Spur II"
+      ],
+      "season": null,
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+        }
+      ]
+    },
+    {
+      "id": "Starkrimson",
+      "preferred_name": "Starkrimson",
+      "aliases": [],
+      "season": null,
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+        }
+      ]
+    },
+    {
+      "id": "VistaBella",
+      "preferred_name": "Vista Bella",
+      "aliases": [],
+      "season": null,
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "susceptible"
+      },
+      "evidence": [
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+          "page": 90,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "susceptible varieties (Oregon Spur, Starkrimson, Vista Bella)"
+        }
+      ]
+    },
+    {
+      "id": "Ambri",
+      "preferred_name": "Ambri",
+      "aliases": [
+        "Kashmir Ambri",
+        "Kashmiri Ambri"
+      ],
+      "season": "late",
+      "origin": "indigenous to the Kashmir Himalaya",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "conservation_status": "at the verge of extinction",
+      "reaction": {
+        "scab": "susceptible"
+      },
+      "note": "The heritage variety of the valley. Every source that mentions it agrees on two things: it is indigenous, and it is being displaced by the Delicious group.",
+      "evidence": [
+        {
+          "fields": [
+            "origin"
+          ],
+          "source_file": "project papers/s10341-023-00974-w.pdf",
+          "page": 10,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "Among these, ‘Kashmir Ambri’ and ‘Maharaji’ are indigenous genotypes of the Kashmir Himalayan region.",
+          "note": ""
+        },
+        {
+          "fields": [
+            "season"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        },
+        {
+          "fields": [
+            "conservation_status"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 1,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Due to the monoculture of Delicious group, many indigenous cultivars, including Ambri, Kashur Farash, and Shireen Dahan, are at the verge of extinction.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        },
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/DistributionofapplescabracefloraandidentificationofresistantsourcesagainstventuriainaequalisinKashmir.pdf",
+          "page": 3,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "Ambri, Cox Orange Pippen, Gala, Gulshan, Lal Ambri, Red Delicious, Red Gold and Spartan were susceptible to all the 4 races of pathogen (Table 2).",
+          "note": ""
+        },
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/screening-of-apple-germplasm-of-kashmir-himalayas-for-scab-a1cqkkso3h.pdf",
+          "page": 4,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "[Lane 1, Ambri (S); lane 2, Red Delicious (S); lane 3, Chemura (S); lane 4, YP 105 (S); lane 5, Golden Delicious (M); lane 6, Khuroo (R); lane 7, Firdous (R); lane 8, Maharaji (R); lane 9, Shireen (R)",
+          "note": "Second, independent confirmation of susceptibility, by marker screening rather than race inoculation."
+        }
+      ]
+    },
+    {
+      "id": "Maharaji",
+      "preferred_name": "Maharaji",
+      "aliases": [],
+      "season": null,
+      "origin": "indigenous to the Kashmir Himalaya",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "resistant"
+      },
+      "note": "The one indigenous Kashmir variety with recorded scab resistance, and the sources suggest the resistance gene is not one of the known ones. That makes it the most interesting variety in this file for breeding, and it is not in the official high-density package at all.",
+      "evidence": [
+        {
+          "fields": [
+            "origin"
+          ],
+          "source_file": "project papers/s10341-023-00974-w.pdf",
+          "page": 10,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "Among these, ‘Kashmir Ambri’ and ‘Maharaji’ are indigenous genotypes of the Kashmir Himalayan region.",
+          "note": ""
+        },
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/screening-of-apple-germplasm-of-kashmir-himalayas-for-scab-a1cqkkso3h.pdf",
+          "page": 7,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "Maharaji is another well known scab resistant cultivar in Kashmir valley. ... So, it seems that Maharaji contains new scab resistance gene(s) other than those already known.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "Lal.Ambri",
+      "preferred_name": "Lal Ambri",
+      "aliases": [],
+      "season": "late",
+      "origin": "bred in Jammu and Kashmir",
+      "parentage": "Red Delicious x Ambri",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {
+        "scab": "susceptible"
+      },
+      "note": "A cross of the heritage variety with the commercial one. It inherited Ambri's scab susceptibility.",
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "origin"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 6,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Hybridization program in the State resulted in the release of Lal Ambri (Red Delicious x Ambri) and Sunhari (Ambri x Golden Delicious).",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        },
+        {
+          "fields": [
+            "season"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        },
+        {
+          "fields": [
+            "reaction.scab"
+          ],
+          "source_file": "project papers/DistributionofapplescabracefloraandidentificationofresistantsourcesagainstventuriainaequalisinKashmir.pdf",
+          "page": 3,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "Ambri, Cox Orange Pippen, Gala, Gulshan, Lal Ambri, Red Delicious, Red Gold and Spartan were susceptible to all the 4 races of pathogen (Table 2).",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "Sunhari",
+      "preferred_name": "Sunhari",
+      "aliases": [
+        "Sunehri"
+      ],
+      "season": "late",
+      "origin": "bred in Jammu and Kashmir",
+      "parentage": "Ambri x Golden Delicious",
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "parentage",
+            "origin"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 6,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Hybridization program in the State resulted in the release of Lal Ambri (Red Delicious x Ambri) and Sunhari (Ambri x Golden Delicious).",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        },
+        {
+          "fields": [
+            "season"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Late season—American, Ambri, Sunhari, Kitheheme Trel, Chamura, Golden Delicious, Firdous, Lal Ambri, Top Red, Red Gold, and Fuji.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        }
+      ]
+    },
+    {
+      "id": "Razakwari",
+      "preferred_name": "Razakwari",
+      "aliases": [],
+      "season": "mid-season",
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "note": "Named among the valley's prominent cultivars, but nothing beyond season and that standing is recorded anywhere we hold.",
+      "evidence": [
+        {
+          "fields": [
+            "season"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Mid-season—Razakwari, Jonathan, Cox’s Orange Pippin, Red Gold, Rome Beauty, Scarlet Spur, Royal Delicious, Rich-e-Red, Red Delicious, Starkrimson, Red Chief, Oregon Spur, Gala, Granny Smith, Gala Must, Vance Delicious, Silver Spur, and Golden Spur.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        }
+      ]
+    },
+    {
+      "id": "Hazratbali",
+      "preferred_name": "Hazratbali",
+      "aliases": [],
+      "season": "early",
+      "origin": null,
+      "fruit": {},
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "evidence": [
+        {
+          "fields": [
+            "season"
+          ],
+          "source_file": "project papers/2016_screeningofrootstocks_srivastava.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "C",
+          "source_held": true,
+          "quote": "Early season—Hazratbali, Saharanpuri, Benoni, Michal, Mollies Delicious, and Tydeman’s Early.",
+          "note": "FILENAME IS WRONG: the file is named 2016_screeningofrootstocks_srivastava.pdf but its contents are Wani et al. (2020). Cite the contents, not the name."
+        }
+      ]
+    },
+    {
+      "id": "American.Trel",
+      "preferred_name": "American Trel",
+      "aliases": [
+        "American Trael"
+      ],
+      "season": null,
+      "origin": null,
+      "fruit": {
+        "firmness": "highest of the six genotypes compared",
+        "tree_habit": "spreading"
+      },
+      "flowering_group": null,
+      "pollinizers": [],
+      "picking_time": null,
+      "cold_storage_months": null,
+      "chill_requirement_hours": null,
+      "reaction": {},
+      "note": "Season deliberately left unrecorded. Wani's late-season list reads \"American, Ambri, Sunhari, Kitheheme Trel\" and reading the bare \"American\" as this variety is an inference, not a citation.",
+      "evidence": [
+        {
+          "fields": [
+            "fruit.firmness"
+          ],
+          "source_file": "project papers/google scholar papers/10_39.pdf",
+          "page": 5,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "In the present investigation maximum firmness of fruit was found in ‚American Trel‘",
+          "note": ""
+        },
+        {
+          "fields": [
+            "fruit.tree_habit"
+          ],
+          "source_file": "project papers/google scholar papers/10_39.pdf",
+          "page": 2,
+          "region": "Kashmir",
+          "grade": "B",
+          "source_held": true,
+          "quote": "The most common tree habit was upright but spreading type was found in ‚Gole Delicious‘ and ‚American Trel‘.",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

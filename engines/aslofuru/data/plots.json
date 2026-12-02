@@ -1,0 +1,30 @@
+{
+ "$comment": "Plots registered for daily weather alerts. Positions are the ones already used in the worked examples; the cultivar is what the grower says is planted, and is matched against cultivars.json by name. No personal contact details are kept here -- 'contact' is a label the Trust's own delivery list resolves, so this file can sit in the repository.",
+ "plots": [
+  {
+   "id": "kadder",
+   "name": "Kadder, Shopian",
+   "lat": 33.598,
+   "lon": 74.894,
+   "cultivar": "Red Delicious (Silver Spur)",
+   "rootstock": "M 9",
+   "contact": "demo"
+  },
+  {
+   "id": "wet.plot",
+   "name": "High-rainfall plot, Shopian (Ambri)",
+   "lat": 33.65,
+   "lon": 74.78,
+   "cultivar": "Ambri",
+   "contact": "demo"
+  },
+  {
+   "id": "dry.plot",
+   "name": "Dry plot, Ganderbal",
+   "lat": 34.33,
+   "lon": 74.92,
+   "cultivar": "Golden Delicious Reinders",
+   "contact": "demo"
+  }
+ ]
+}

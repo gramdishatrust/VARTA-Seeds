@@ -1,0 +1,1251 @@
+{
+  "$comment": "Normative agronomic values -- the official thresholds and practice norms, as distinct from the descriptive records in rootstocks/cultivars/diseases.json. Each norm names a `quantity`, so norms sharing a quantity can be compared across sources automatically. This file is the reference the computed surfaces are validated against: the POP is a J&K government document, so where our model disagrees with it, the model has a case to answer.",
+  "schema_version": "0.1",
+  "norms": [
+    {
+      "id": "chill.requirement.pop",
+      "quantity": "chilling_hours_below_7C",
+      "value": {
+        "min": 1000,
+        "max": 1500
+      },
+      "unit": "hours",
+      "applies_to": "most apple varieties",
+      "purpose": "break the rest period",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Most of the apple varieties require 1,000 - 1,500 hours of chilling below 7°C during winter to break the rest period."
+    },
+    {
+      "id": "chill.requirement.nhb",
+      "quantity": "chilling_hours_below_7C",
+      "value": {
+        "min": 1000,
+        "max": 1500
+      },
+      "unit": "hours",
+      "applies_to": "apple in the Himalayan range",
+      "purpose": "break the rest period",
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 4,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Apple can be grown at altitudes 1,500-2,700 m. above m.s.l. in the Himalayan range which experience 1,000-1,500 hours of chilling (the no. of hours during which temperature remains at or below 70 C during the winter season)."
+    },
+    {
+      "id": "elevation.range.pop",
+      "quantity": "elevation_suitable_m",
+      "value": {
+        "min": 1500,
+        "max": 2700
+      },
+      "unit": "m amsl",
+      "applies_to": "apple in the Himalayan ranges",
+      "purpose": "where the chilling requirement is met",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "These conditions are available at an elevation of 1,500-2,700m above mean sea-level in the Himalayan ranges."
+    },
+    {
+      "id": "elevation.range.nhb",
+      "quantity": "elevation_suitable_m",
+      "value": {
+        "min": 1500,
+        "max": 2700
+      },
+      "unit": "m amsl",
+      "applies_to": "apple in the Himalayan range",
+      "purpose": "where the chilling requirement is met",
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 4,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Apple can be grown at altitudes 1,500-2,700 m. above m.s.l."
+    },
+    {
+      "id": "elevation.optimum.maheen",
+      "quantity": "elevation_suitable_m",
+      "value": {
+        "min": 1601,
+        "max": 1900
+      },
+      "unit": "m amsl",
+      "applies_to": "highly suitable class only",
+      "purpose": "the band that meets the chilling need for dormancy break",
+      "source_file": "project papers/Maheen, M. & Romshoo, S.A. (2025.pdf",
+      "page": 8,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Narrower than the POP and NHB ranges because it is the optimum class, not the growable range. Our site model uses this; the POP range is what a grower would be told.",
+      "quote": "Elevations between 1601 and 1900 m are highly suitable for horticulture"
+    },
+    {
+      "id": "elevation.frost.limit.maheen",
+      "quantity": "elevation_frost_limit_m",
+      "value": {
+        "min": 2700
+      },
+      "unit": "m amsl",
+      "applies_to": "unsuitable above this",
+      "purpose": "frost occurrence and consequent frost damage",
+      "source_file": "project papers/Maheen, M. & Romshoo, S.A. (2025.pdf",
+      "page": 9,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "quote": "Elevations above 2700 m, prone to frost occurrence and the consequent frost damage, are unsuitable for apple cultivation"
+    },
+    {
+      "id": "summer.temperature.pop",
+      "quantity": "growing_season_mean_temp_C",
+      "value": {
+        "min": 21,
+        "max": 24
+      },
+      "unit": "°C",
+      "applies_to": "average summer temperature during active growth",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "By and large, the average summer temperature should be around 21-24°C during active growth period."
+    },
+    {
+      "id": "summer.temperature.nhb",
+      "quantity": "growing_season_mean_temp_C",
+      "value": {
+        "min": 21,
+        "max": 24
+      },
+      "unit": "°C",
+      "applies_to": "temperature during the growing season",
+      "purpose": null,
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 4,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "quote": "The temperature during the growing season is around 21-240 C."
+    },
+    {
+      "id": "blossom.kill.temperature.pop",
+      "quantity": "blossom_kill_temp_C",
+      "value": {
+        "max": -2.2
+      },
+      "unit": "°C",
+      "applies_to": "fully opened blossoms",
+      "purpose": "frost damage threshold at bloom",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "Matches the -2.2 C critical temperature used for king bloom, full bloom and petal fall in scripts/23_frost_risk.py, which took it from North American extension tables. This is the first J&K source we hold that states the same figure.",
+      "quote": "Fully opened blossoms may be killed at temperatures below - 2.2°C"
+    },
+    {
+      "id": "pollen.germination.optimum.pop",
+      "quantity": "pollen_germination_optimum_temp_C",
+      "value": {
+        "min": 21.1,
+        "max": 26.7
+      },
+      "unit": "°C",
+      "applies_to": "pollen germination and fruit setting",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "the optimum temperature for pollen germination and fruit setting is 21.1-26.7°C"
+    },
+    {
+      "id": "bee.activity.restricted.pop",
+      "quantity": "bee_activity_restricted_below_C",
+      "value": {
+        "max": 15.0
+      },
+      "unit": "°C",
+      "applies_to": "bee activity during bloom",
+      "purpose": "pollination failure risk",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "Not currently modelled anywhere in this project. A site can meet its chill requirement and still fail because it is too cold for pollinators at bloom.",
+      "quote": "Inclement weather, particularly low temperature below 15°C during bloom restricts the bee activity"
+    },
+    {
+      "id": "bee.activity.inhibited.pop",
+      "quantity": "bee_activity_inhibited_below_C",
+      "value": {
+        "max": 4.4
+      },
+      "unit": "°C",
+      "applies_to": "bee activity during bloom",
+      "purpose": "complete pollination failure",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "which is completely inhibited below 4.4°C affecting fruit set"
+    },
+    {
+      "id": "colour.development.limit.pop",
+      "quantity": "anthocyanin_impaired_above_C",
+      "value": {
+        "min": 25.0
+      },
+      "unit": "°C",
+      "applies_to": "fruit colour development",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Colour development associated with anthocyanin production is largely affected at temperature above 25°C."
+    },
+    {
+      "id": "rainfall.requirement.nhb",
+      "quantity": "annual_rainfall_mm",
+      "value": {
+        "min": 1000,
+        "max": 1250
+      },
+      "unit": "mm",
+      "applies_to": "optimum growth and fruiting",
+      "purpose": "evenly distributed during the growing season",
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 4,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "quote": "For optimum growth and fruiting, apple trees need 100-125 cm. of annual rainfall, evenly distributed during the growing season."
+    },
+    {
+      "id": "rainfall.optimum.maheen",
+      "quantity": "annual_rainfall_mm",
+      "value": {
+        "min": 900,
+        "max": 1150
+      },
+      "unit": "mm",
+      "applies_to": "highly suitable class",
+      "purpose": null,
+      "source_file": "project papers/Maheen, M. & Romshoo, S.A. (2025.pdf",
+      "page": 10,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "DISAGREES with the NHB figure. Maheen's optimum band is 900-1150 mm; NHB says 1000-1250 mm. Maheen's own text also cites an optimum of 1000-1250, so the class break and the cited optimum differ within the same paper.",
+      "quote": "about 11% of the land, receiving 1151-1250 mm of rainfall, is just suitable for apples"
+    },
+    {
+      "id": "soil.ph.floor.pop",
+      "quantity": "soil_ph_minimum",
+      "value": {
+        "min": 5.5
+      },
+      "unit": "pH",
+      "applies_to": "fruit trees",
+      "purpose": "below this the soil cannot be used",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 13,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "A soil with a pH lower than 5.5 cannot be used for growing fruit trees."
+    },
+    {
+      "id": "soil.ph.lockout.pop",
+      "quantity": "soil_ph_micronutrient_lockout_above",
+      "value": {
+        "min": 6.5
+      },
+      "unit": "pH",
+      "applies_to": "manganese and boron availability",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 13,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "manganese and boron when the pH is higher than 6.5"
+    },
+    {
+      "id": "soil.ph.range.nhb",
+      "quantity": "soil_ph_suitable",
+      "value": {
+        "min": 5.5,
+        "max": 6.5
+      },
+      "unit": "pH",
+      "applies_to": "loamy soils rich in organic matter",
+      "purpose": null,
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 4,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Loamy soils, rich in organic matter with pH 5.5 to 6.5 and having proper drainage and aeration are suitable for cultivation."
+    },
+    {
+      "id": "terracing.gradient.pop",
+      "quantity": "terracing_required_above_gradient_pct",
+      "value": {
+        "min": 10
+      },
+      "unit": "%",
+      "applies_to": "land preparation",
+      "purpose": "terraces of at least 6 m width so two rows fit per terrace",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 13,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "For areas having gradient of more than 10%, it is recommended to go for terraces. Wherever possible make terraces of at least 6m width so that minimum two rows can be accommodated per terrace"
+    },
+    {
+      "id": "pit.size.pop",
+      "quantity": "planting_pit_size",
+      "value": {
+        "side_ft": 1.5,
+        "vermicompost_kg": {
+          "min": 3,
+          "max": 5
+        }
+      },
+      "unit": "ft cube; kg per pit",
+      "applies_to": "high density planting",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 13,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "The pits need to be of 1.5ft x 1.5 ft x1.5 ft. For better results incorporate 3- 5Kgs of Vermicompost per pit."
+    },
+    {
+      "id": "yield.expectation.pop",
+      "quantity": "yield_t_per_ha",
+      "value": {
+        "conventional": 11,
+        "high_density_expected": 60
+      },
+      "unit": "MT/ha",
+      "applies_to": "J&K with the introduction of high density plantation",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 12,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "An expectation, not an observation. The same page reports the actual UT yield as 18.88 MT/ha in 2024.",
+      "quote": "With the introduction of high-density plantation, the productivity is expected to increase more than five times (11 MT to 60 MT per hectare). Moreover, the quantum of “A” grade apple is likely to increase from 35- 85 percent."
+    },
+    {
+      "id": "yield.hdp.icar",
+      "quantity": "yield_t_per_ha",
+      "value": {
+        "min": 40,
+        "max": 60
+      },
+      "unit": "t/ha",
+      "applies_to": "high density planting on clonal rootstocks",
+      "purpose": null,
+      "source_file": "mentor doc/icar.pdf",
+      "page": 3,
+      "region": "Himachal Pradesh",
+      "grade": "C",
+      "source_held": true,
+      "quote": "These rootstocks enabled precise orchard designs, higher yields (40-60 t/ha), and compatibi"
+    },
+    {
+      "id": "crop.load.tca.pop",
+      "quantity": "crop_load_fruits_per_cm2_TCA",
+      "value": {
+        "target": 6
+      },
+      "unit": "fruits per cm2 trunk cross-sectional area",
+      "applies_to": "high density apple orchards",
+      "purpose": "prevent biennial bearing and balance vegetative and reproductive growth",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 30,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Recommended crop load of 6 fruits/ cm2 TCA (25-40 apples/ tree in the second year, 40-60 apples/tree in third year and 100-200 apples in fourth"
+    },
+    {
+      "id": "nursery.tree.spec.pop",
+      "quantity": "nursery_tree_specification",
+      "value": {
+        "height_m": {
+          "min": 1.7,
+          "preferred_min": 2.0,
+          "preferred_max": 2.2
+        },
+        "feathers": {
+          "min": 5,
+          "max": 7
+        },
+        "feather_length_cm": {
+          "min": 20,
+          "max": 25
+        },
+        "lowest_feather_above_ground_cm": 60
+      },
+      "unit": "mixed",
+      "applies_to": "nursery trees for a high density orchard",
+      "purpose": "early cropping, which is the key to profitability of a new orchard",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 13,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "This is the specification a grower can hold a nursery to. It is the most directly actionable norm in the document for the counter problem this project is about.",
+      "quote": "At least 1.7m (5 ft) tall, preferably 2-2.2 m (6-7ft) · An abundance of healthy roots. · A dominant straight leader · 5-7 \"feathers\" that are 20-25 cm (8-10\") long. The bottom feathers no lower than 24\" (60 cm) above the ground level when the tree is planted in the orchard."
+    },
+    {
+      "id": "antihail.net.white.pop",
+      "quantity": "antihail_net_light_reduction_pct",
+      "value": {
+        "colour": "white",
+        "light_reduction_pct": {
+          "min": 10,
+          "max": 12
+        },
+        "lifetime_years": {
+          "min": 5,
+          "max": 8
+        }
+      },
+      "unit": "%; years",
+      "applies_to": "regions with a chance of hail every year",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 25,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Net Colour Light reduction (%) Life time (years) White 10-12 5-8 Grey 18 12-15 Black 25 15-20"
+    },
+    {
+      "id": "antihail.net.grey.pop",
+      "quantity": "antihail_net_light_reduction_pct",
+      "value": {
+        "colour": "grey",
+        "light_reduction_pct": 18,
+        "lifetime_years": {
+          "min": 12,
+          "max": 15
+        }
+      },
+      "unit": "%; years",
+      "applies_to": "regions with less sunlight",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 25,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Grey or crystal nets are used in regions with less sun light. ... Grey 18 12-15"
+    },
+    {
+      "id": "antihail.net.black.pop",
+      "quantity": "antihail_net_light_reduction_pct",
+      "value": {
+        "colour": "black",
+        "light_reduction_pct": 25,
+        "lifetime_years": {
+          "min": 15,
+          "max": 20
+        }
+      },
+      "unit": "%; years",
+      "applies_to": "regions with a lot of bright sunlight",
+      "purpose": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 25,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Black nets are mostly used in regions with a lot of bright sun light. The lifetime of black nets is much longer than other coloured nets. ... Black 25 15-20"
+    },
+    {
+      "id": "yield.india.cith",
+      "quantity": "yield_t_per_ha",
+      "value": {
+        "min": 6,
+        "max": 7
+      },
+      "unit": "MT/ha",
+      "applies_to": "apple productivity in India",
+      "purpose": "comparison against advanced growing regions",
+      "source_file": "mentor doc/uthrakhnad specif.pdf",
+      "page": 1,
+      "region": "India",
+      "grade": "B",
+      "source_held": true,
+      "note": "Contrasted in the same sentence with more than 40 MT/ha elsewhere. Note the POP reports J&K at 18.88 MT/ha for 2024, well above this national figure.",
+      "quote": "Productivity of apple is only 6-7 MT per ha in India in comparison to more than 40 MT per ha"
+    },
+    {
+      "id": "yield.hp.decline.mashobra",
+      "quantity": "yield_t_per_ha",
+      "value": {
+        "1981": 10.84,
+        "2016": 4.4,
+        "2023": 4.3
+      },
+      "unit": "t/ha",
+      "applies_to": "Himachal Pradesh, observed",
+      "purpose": "a 59% decline from the 1981 peak",
+      "source_file": "mentor doc/04_Innovation+from+the+Himalayas.pdf",
+      "page": 2,
+      "region": "Himachal Pradesh",
+      "grade": "C",
+      "source_held": true,
+      "note": "Observed, not expected. Sits against the POP's expectation of 60 MT/ha under high density, and is the strongest argument in the folder that density alone does not deliver yield.",
+      "quote": "a peak of 10.84 t/ha in 1981, yields decreased to 4.4 t/ha in 2016 and further to 4.3 t/ha in 2023, representing an approximate decline of 59% from the peak."
+    },
+    {
+      "id": "density.traditional.kashmir",
+      "quantity": "planting_density_trees_per_ha",
+      "value": {
+        "traditional": 270
+      },
+      "unit": "plants per hectare",
+      "applies_to": "traditional Kashmir planting system",
+      "purpose": null,
+      "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Lower than the NHB 'low density' class floor of 250 only marginally, and far below the POP's 1000/ha high-density threshold. This is the baseline a Kashmir grower is converting from.",
+      "quote": "In traditional system of the plantation, only 270plants/ha are accommodated"
+    },
+    {
+      "id": "adoption.hdp.kashmir",
+      "quantity": "area_under_modern_systems_pct",
+      "value": {
+        "max": 2
+      },
+      "unit": "% of total apple growing area",
+      "applies_to": "the 444, 1333 and 3333 per ha systems in Kashmir",
+      "purpose": null,
+      "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Worth keeping in view. The POP, the HDP scheme and this project all concern a system covering under 2% of the planted area. The other 98% is the traditional system.",
+      "quote": "Area covered under these planting systems is hardly less than 2% of total apple growing area."
+    },
+    {
+      "id": "elevation.strata.cith",
+      "quantity": "elevation_strata_m",
+      "value": {
+        "low": {
+          "max": 1600
+        },
+        "mid": {
+          "min": 1600,
+          "max": 2000
+        },
+        "high": {
+          "min": 2000
+        }
+      },
+      "unit": "m amsl",
+      "applies_to": "CITH soil sampling stratification",
+      "purpose": "elevation-wise sampling design",
+      "source_file": "project papers/jk government schemes doc/ANNUAL REPORT 2024_7cab69fa8840403ebd2c02edffd441fc.pdf",
+      "page": 63,
+      "region": "Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "An institutional elevation stratification for the same region. Compare with our own 1400-2200 m belt mask and Maheen's 1601-1900 m optimum.",
+      "quote": "elevation wise (<1600 mt, 1600-2000mt and > 2000mts) and 108 composite soil"
+    },
+    {
+      "id": "economics.spnf.mashobra",
+      "quantity": "net_return_inr_per_ha",
+      "value": {
+        "natural_farming": 1274640,
+        "conventional": 830840
+      },
+      "unit": "INR per hectare",
+      "applies_to": "apple orchards under trial at RHR&TS Mashobra, 2020-24",
+      "purpose": null,
+      "source_file": "mentor doc/04_Innovation+from+the+Himalayas.pdf",
+      "page": 1,
+      "region": "Himachal Pradesh",
+      "grade": "C",
+      "source_held": true,
+      "note": "The only net-return figure in the folder. Not comparable with the POP establishment costings, which are capital cost not return.",
+      "quote": "SPNF recorded higher net returns (Rs 12,74,640/ha) compared to conventional farming (Rs 8,30,840/ha)"
+    }
+  ],
+  "planting_systems": [
+    {
+      "id": "mdp.3x3",
+      "name": "Medium Density Planting",
+      "trees_per_ha": 1111,
+      "spacing_m": {
+        "in_row": 3.0,
+        "between_row": 3.0
+      },
+      "rootstocks": [
+        "MM-106",
+        "MM-111",
+        "M-7"
+      ],
+      "training_system": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 10,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Medium Density Planting (MDP): It accommodates 1111 plants per hectare at spacing of 3m x 3m. It requires proper pruning, produces more yield and better-quality fruits and have long productive life. The rootstocks used are MM-106, MM-111, M-7 etc"
+    },
+    {
+      "id": "hdp.1.5x3",
+      "name": "High Density Planting",
+      "trees_per_ha": 2222,
+      "spacing_m": {
+        "in_row": 1.5,
+        "between_row": 3.0
+      },
+      "rootstocks": [
+        "clonal dwarfing rootstocks"
+      ],
+      "training_system": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 10,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "High Density Planting (HDP): This system accommodates 2222 and 3333 fruit trees per hectare at spacing of 1.5m x 3m and 1.0m x 3.0m, respectively. The plants are raised on clonal dwarfing rootstocks. The trees bear fruits in the 2nd or 3rd year"
+    },
+    {
+      "id": "hdp.1x3",
+      "name": "High Density Planting",
+      "trees_per_ha": 3333,
+      "spacing_m": {
+        "in_row": 1.0,
+        "between_row": 3.0
+      },
+      "rootstocks": [
+        "clonal dwarfing rootstocks"
+      ],
+      "training_system": null,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 10,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "This system accommodates 2222 and 3333 fruit trees per hectare at spacing of 1.5m x 3m and 1.0m x 3.0m, respectively."
+    },
+    {
+      "id": "tall.spindle",
+      "name": "Tall spindle",
+      "trees_per_ha": {
+        "min": 2222,
+        "max": 3900
+      },
+      "spacing_m": {
+        "in_row_min": 0.9,
+        "in_row_max": 1.2,
+        "between_row_min": 3.3,
+        "between_row_max": 3.6,
+        "optimum_in_row": 1.0,
+        "optimum_between_row": 3.3
+      },
+      "rootstocks": [
+        "M-9",
+        "B-9"
+      ],
+      "training_system": "tall spindle",
+      "nursery_tree_feathers": {
+        "min": 5,
+        "max": 7
+      },
+      "mature_tree_height_m": 3.0,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 18,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "The source gives 5-7 feathers in the salient features and 10-15 feathers in the year-one planting instruction on p19. Both are recorded; they are not consistent.",
+      "quote": "The optimum spacing for an average vigorous variety is 1m by 3.3m. Fully dwarfing rootstocks should be selected for this system (M- 9 and B-9). Nursery stock ideally having 5-7 feathers per tree should be used. ... Optimum Economic Tree Density: - 2222 to 3900 trees per hectare"
+    },
+    {
+      "id": "kashmir.444.mm111",
+      "name": "Low density on semi-vigorous rootstock",
+      "trees_per_ha": 444,
+      "spacing_m": null,
+      "rootstocks": [
+        "MM.111"
+      ],
+      "training_system": "modified central leader",
+      "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Rootstock is perfectly aliased with density in this study -- see the confounding note on the cultivar records.",
+      "quote": "444 plants/ha using semi-vigorous rootstocks like MM.111"
+    },
+    {
+      "id": "kashmir.1333.mm106",
+      "name": "Medium density on semi-dwarfing rootstock",
+      "trees_per_ha": 1333,
+      "spacing_m": null,
+      "rootstocks": [
+        "MM.106"
+      ],
+      "training_system": "modified central leader",
+      "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Rootstock is perfectly aliased with density in this study.",
+      "quote": "1333 plants/ha using semi-dwarfing rootstocks like MM.106"
+    },
+    {
+      "id": "kashmir.3333.m9",
+      "name": "High density on dwarfing rootstock",
+      "trees_per_ha": 3333,
+      "spacing_m": null,
+      "rootstocks": [
+        "M.9"
+      ],
+      "training_system": "modified central leader",
+      "source_file": "mentor doc/Evaluation-of-different-apple-planting-systems-in-high-mid-and-low-altitudes-of-Kashmir-Valley.pdf",
+      "page": 1,
+      "region": "Kashmir",
+      "grade": "B",
+      "source_held": true,
+      "note": "Rootstock is perfectly aliased with density in this study. This is the design that makes a yield model untrainable on Kashmir data.",
+      "quote": "3333 plants/ha using dwarfing rootstocks like M.9"
+    }
+  ],
+  "density_classes": [
+    {
+      "id": "nhb.density.classes",
+      "classes": {
+        "low": {
+          "max": 250
+        },
+        "moderate": {
+          "min": 250,
+          "max": 500
+        },
+        "high": {
+          "min": 500,
+          "max": 1250
+        },
+        "ultra_high": {
+          "min": 1250
+        }
+      },
+      "unit": "plants per hectare",
+      "source_file": "mentor doc/APPLE.pdf",
+      "page": 5,
+      "region": "India",
+      "grade": "C",
+      "source_held": true,
+      "note": "DISAGREES SHARPLY with the POP. NHB calls 500-1250/ha 'high density'; the POP defines high density as over 1000/ha and its HDP systems are 2222-3333/ha, which NHB would call ultra-high. The NHB document is from 2001-02 data and the POP is current, so this is a change over time rather than a contradiction between peers.",
+      "quote": "Four different categories of planting density are followed viz. low (less than 250 plants/ha.), moderate (250-500 plants/ha.), high (500-1250 plants/ha.) and ultra high density (more than 1250 plants /ha.)."
+    },
+    {
+      "id": "pop.density.threshold",
+      "classes": {
+        "high_density": {
+          "min": 1000
+        }
+      },
+      "unit": "plants per hectare",
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 10,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "quote": "Normally, an orchard is said to be in high density when more than thousand plants are planted per hectare."
+    }
+  ],
+  "fertiliser_schedule": {
+    "unit": "FYM and vermicompost in kg per tree; nutrients and fertilisers in g per tree",
+    "rows": [
+      {
+        "tree_age_years": 0,
+        "fym_kg": 3,
+        "vermicompost_kg": 2.0,
+        "N_g": null,
+        "P2O5_g": null,
+        "K2O_g": null,
+        "urea_g": null,
+        "dap_g": null,
+        "mop_g": null
+      },
+      {
+        "tree_age_years": 1,
+        "fym_kg": 4,
+        "vermicompost_kg": 2.5,
+        "N_g": 50,
+        "P2O5_g": 25,
+        "K2O_g": 60,
+        "urea_g": 108,
+        "dap_g": 54,
+        "mop_g": 100
+      },
+      {
+        "tree_age_years": 2,
+        "fym_kg": 5,
+        "vermicompost_kg": 3.0,
+        "N_g": 95,
+        "P2O5_g": 50,
+        "K2O_g": 120,
+        "urea_g": 206,
+        "dap_g": 108,
+        "mop_g": 200
+      },
+      {
+        "tree_age_years": 3,
+        "fym_kg": 6,
+        "vermicompost_kg": 3.5,
+        "N_g": 140,
+        "P2O5_g": 75,
+        "K2O_g": 180,
+        "urea_g": 303,
+        "dap_g": 162,
+        "mop_g": 300
+      },
+      {
+        "tree_age_years": 4,
+        "fym_kg": 7,
+        "vermicompost_kg": 4.0,
+        "N_g": 185,
+        "P2O5_g": 100,
+        "K2O_g": 240,
+        "urea_g": 401,
+        "dap_g": 217,
+        "mop_g": 400
+      },
+      {
+        "tree_age_years": "5+",
+        "fym_kg": 8,
+        "vermicompost_kg": 5.0,
+        "N_g": 225,
+        "P2O5_g": 125,
+        "K2O_g": 300,
+        "urea_g": 488,
+        "dap_g": 271,
+        "mop_g": 500
+      }
+    ],
+    "timing": "First dose of one third urea with full DAP and half MOP about three weeks before expected bloom as a basal dose. Second dose of one third urea and the remaining MOP about three weeks after fruit set. Third dose of urea during June-July.",
+    "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+    "page": 30,
+    "region": "Jammu and Kashmir",
+    "grade": "C",
+    "source_held": true
+  },
+  "crop_load_by_year": {
+    "unit": "fruits per tree",
+    "rows": [
+      {
+        "leaf_year": 2,
+        "min": 25,
+        "max": 40
+      },
+      {
+        "leaf_year": 3,
+        "min": 40,
+        "max": 60
+      },
+      {
+        "leaf_year": 4,
+        "min": 100,
+        "max": 200
+      }
+    ],
+    "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+    "page": 30,
+    "region": "Jammu and Kashmir",
+    "grade": "C",
+    "source_held": true,
+    "quote": "Recommended crop load of 6 fruits/ cm2 TCA (25-40 apples/ tree in the second year, 40-60 apples/tree in third year and 100-200 apples in fourth"
+  },
+  "irrigation_requirement": {
+    "unit": "litres per plant per day",
+    "note": "Derived from research on a high density apple orchard at Shalimar campus. Estimates are based on average pan evaporation data and a few experiments. The month corresponding to a crop stage varies with elevation and location -- which is precisely what the chill and GDD surfaces could supply per plot.",
+    "rows": [
+      {
+        "crop_stage": "bud break, flowering",
+        "month": "April",
+        "e_pan_mm": {
+          "min": 3.0,
+          "max": 3.8
+        },
+        "y1": [
+          0.5,
+          0.9
+        ],
+        "y2": [
+          1.1,
+          1.8
+        ],
+        "y3": [
+          2.1,
+          2.9
+        ],
+        "y4": [
+          2.8,
+          3.9
+        ],
+        "y5": [
+          1.2,
+          1.6
+        ],
+        "y6_plus": [
+          2.1,
+          2.5
+        ]
+      },
+      {
+        "crop_stage": "vegetative growth and fruit set",
+        "month": "May",
+        "e_pan_mm": {
+          "min": 4.3,
+          "max": 4.8
+        },
+        "y1": [
+          0.9,
+          1.2
+        ],
+        "y2": [
+          1.7,
+          2.5
+        ],
+        "y3": [
+          3.4,
+          4.2
+        ],
+        "y4": [
+          4.6,
+          5.6
+        ],
+        "y5": [
+          2.9,
+          3.1
+        ],
+        "y6_plus": [
+          3.3,
+          3.8
+        ]
+      },
+      {
+        "crop_stage": "initial fruit growth",
+        "month": "June",
+        "e_pan_mm": {
+          "min": 4.3,
+          "max": 5.2
+        },
+        "y1": [
+          1.9,
+          3.3
+        ],
+        "y2": [
+          3.0,
+          3.7
+        ],
+        "y3": [
+          3.9,
+          4.3
+        ],
+        "y4": [
+          4.5,
+          5.2
+        ],
+        "y5": [
+          4.9,
+          6.2
+        ],
+        "y6_plus": [
+          6.0,
+          7.4
+        ]
+      },
+      {
+        "crop_stage": "rapid fruit growth",
+        "month": "July",
+        "e_pan_mm": {
+          "min": 4.5,
+          "max": 4.6
+        },
+        "y1": [
+          2.1,
+          2.5
+        ],
+        "y2": [
+          3.5,
+          4.0
+        ],
+        "y3": [
+          4.2,
+          5.0
+        ],
+        "y4": [
+          6.5,
+          6.8
+        ],
+        "y5": [
+          7.1,
+          8.3
+        ],
+        "y6_plus": [
+          8.0,
+          8.5
+        ]
+      },
+      {
+        "crop_stage": "harvest",
+        "month": "August-September",
+        "e_pan_mm": {
+          "min": 4.0,
+          "max": 4.4
+        },
+        "y1": [
+          1.4,
+          1.7
+        ],
+        "y2": [
+          2.8,
+          2.9
+        ],
+        "y3": [
+          3.0,
+          3.5
+        ],
+        "y4": [
+          3.7,
+          4.1
+        ],
+        "y5": [
+          4.9,
+          5.8
+        ],
+        "y6_plus": [
+          6.5,
+          7.8
+        ]
+      },
+      {
+        "crop_stage": "leaf fall",
+        "month": "October",
+        "e_pan_mm": {
+          "min": 3.6,
+          "max": 3.9
+        },
+        "y1": [
+          0.3,
+          0.5
+        ],
+        "y2": [
+          0.5,
+          0.6
+        ],
+        "y3": [
+          0.8,
+          0.9
+        ],
+        "y4": [
+          1.0,
+          1.1
+        ],
+        "y5": [
+          1.0,
+          1.1
+        ],
+        "y6_plus": [
+          1.3,
+          1.5
+        ]
+      }
+    ],
+    "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+    "page": 27,
+    "region": "Jammu and Kashmir",
+    "grade": "C",
+    "source_held": true
+  },
+  "establishment_cost": [
+    {
+      "id": "cost.hdp.3333",
+      "system": "High Density Orcharding",
+      "trees_per_ha": 3333,
+      "spacing_m": {
+        "in_row": 1.0,
+        "between_row": 3.0
+      },
+      "currency": "INR lakh per hectare",
+      "components": [
+        {
+          "item": "plant material, 3 feathered, at Rs.500 per plant",
+          "total": 16.67,
+          "govt_share": 15.0,
+          "beneficiary_share": 1.67
+        },
+        {
+          "item": "4-wire trellis system with installation",
+          "total": 12.0,
+          "govt_share": 6.0,
+          "beneficiary_share": 6.0
+        },
+        {
+          "item": "anti-hail net with installation, or fencing",
+          "total": 4.5,
+          "govt_share": 0.0,
+          "beneficiary_share": 4.5
+        },
+        {
+          "item": "micro-irrigation system",
+          "total": 2.4,
+          "govt_share": 1.2,
+          "beneficiary_share": 1.2
+        },
+        {
+          "item": "land development",
+          "total": 1.5,
+          "govt_share": 0.0,
+          "beneficiary_share": 1.5
+        },
+        {
+          "item": "pit digging and plantation at Rs.70 per pit",
+          "total": 2.33,
+          "govt_share": 0.0,
+          "beneficiary_share": 2.33
+        },
+        {
+          "item": "vermicompost unit",
+          "total": 0.8,
+          "govt_share": 0.0,
+          "beneficiary_share": 0.8
+        },
+        {
+          "item": "pesticides",
+          "total": 0.4,
+          "govt_share": 0.0,
+          "beneficiary_share": 0.4
+        },
+        {
+          "item": "plant protection machinery",
+          "total": 0.2,
+          "govt_share": 0.1,
+          "beneficiary_share": 0.1
+        }
+      ],
+      "total": 40.8,
+      "govt_share": 22.3,
+      "beneficiary_share": 18.5,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 57,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "As per the scheme formulated by the Department of Horticulture, Govt. of J&K, for promotion of High-Density Plantation. This is the same scheme whose SoP is held in project papers/jk government schemes doc/."
+    },
+    {
+      "id": "cost.mdp.2222",
+      "system": "Medium Density Orcharding",
+      "trees_per_ha": 2222,
+      "spacing_m": null,
+      "currency": "INR lakh per hectare",
+      "components": [
+        {
+          "item": "plant material, 3 feathered, at Rs.500 per plant",
+          "total": 11.0,
+          "govt_share": 9.9,
+          "beneficiary_share": 1.1
+        },
+        {
+          "item": "4-wire trellis system with installation",
+          "total": 10.0,
+          "govt_share": 5.0,
+          "beneficiary_share": 5.0
+        },
+        {
+          "item": "anti-hail net with installation, or fencing",
+          "total": 4.5,
+          "govt_share": 0.0,
+          "beneficiary_share": 4.5
+        },
+        {
+          "item": "micro-irrigation system",
+          "total": 2.0,
+          "govt_share": 1.0,
+          "beneficiary_share": 1.0
+        },
+        {
+          "item": "land development",
+          "total": 1.5,
+          "govt_share": 0.0,
+          "beneficiary_share": 1.5
+        },
+        {
+          "item": "pit digging and plantation at Rs.70 per pit",
+          "total": 1.6,
+          "govt_share": 0.0,
+          "beneficiary_share": 1.6
+        },
+        {
+          "item": "vermicompost unit",
+          "total": 0.8,
+          "govt_share": 0.0,
+          "beneficiary_share": 0.8
+        },
+        {
+          "item": "pesticides",
+          "total": 0.4,
+          "govt_share": 0.0,
+          "beneficiary_share": 0.4
+        },
+        {
+          "item": "plant protection machinery",
+          "total": 0.2,
+          "govt_share": 0.1,
+          "beneficiary_share": 0.1
+        }
+      ],
+      "total": 32.0,
+      "govt_share": 16.0,
+      "beneficiary_share": 16.0,
+      "source_file": "mentor doc/POP-High-Density-Apple.pdf",
+      "page": 57,
+      "region": "Jammu and Kashmir",
+      "grade": "C",
+      "source_held": true,
+      "note": "The source's own line item says '3333 trees' in the 2222-tree table, which is an error in the document. The per-hectare total of 11.00 lakh at Rs.500 per plant implies 2200 trees, consistent with the 2222 heading."
+    }
+  ]
+}

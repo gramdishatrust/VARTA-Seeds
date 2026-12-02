@@ -1,0 +1,4 @@
+# Pinned to what the project was developed and checked against.
+numpy==2.4.6
+rasterio==1.4.4
+networkx==3.6.1

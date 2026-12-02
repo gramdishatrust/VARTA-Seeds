@@ -1,0 +1,401 @@
+{
+ "schema_version": "2.0",
+ "standard": "BrAPI v2.1",
+ "$comment": "BrAPI v2.1 GermplasmAttribute. attributePUI points at the external term where one is verified. It is null for every UPOV character because we do not hold TG/14 or TG/163 and will not assert a character number we have not read.",
+ "result": {
+  "data": [
+   {
+    "attributeName": "time_of_beginning_of_flowering",
+    "attributeCategory": "Phenological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/14/9 (apple fruit varieties). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_TIME_OF_BEGINNING_OF_FLOWERING"
+   },
+   {
+    "attributeName": "time_for_harvest_ripening",
+    "attributeCategory": "Phenological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/14/9 (apple fruit varieties). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_TIME_FOR_HARVEST_RIPENING"
+   },
+   {
+    "attributeName": "tree_habit",
+    "attributeCategory": "Morphological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/14/9 (apple fruit varieties). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_TREE_HABIT"
+   },
+   {
+    "attributeName": "fruit_size",
+    "attributeCategory": "Morphological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/14/9 (apple fruit varieties). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_FRUIT_SIZE"
+   },
+   {
+    "attributeName": "fruit_overcolor_hue",
+    "attributeCategory": "Morphological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/14/9 (apple fruit varieties). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_FRUIT_OVERCOLOR_HUE"
+   },
+   {
+    "attributeName": "tree_vigor",
+    "attributeCategory": "Morphological",
+    "attributePUI": null,
+    "attributeDescription": "UPOV TG/163 (apple rootstocks). Character number not yet read off the guideline.",
+    "attributeDbId": "ATTR_TREE_VIGOR"
+   },
+   {
+    "attributeName": "fruit_taste",
+    "attributeCategory": "Quality",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_FRUIT_TASTE"
+   },
+   {
+    "attributeName": "fruit_firmness",
+    "attributeCategory": "Quality",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_FRUIT_FIRMNESS"
+   },
+   {
+    "attributeName": "harvest_picking_window",
+    "attributeCategory": "Phenological",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_HARVEST_PICKING_WINDOW"
+   },
+   {
+    "attributeName": "cold_storage_capacity_months",
+    "attributeCategory": "Quality",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_COLD_STORAGE_CAPACITY_MONTHS"
+   },
+   {
+    "attributeName": "winter_chilling_requirement_hours",
+    "attributeCategory": "Phenological",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_WINTER_CHILLING_REQUIREMENT_HOURS"
+   },
+   {
+    "attributeName": "compatible_pollinizers",
+    "attributeCategory": "Reproductive",
+    "attributePUI": null,
+    "attributeDescription": "Pollinizer cultivars as printed by the source, not resolved against the site.",
+    "attributeDbId": "ATTR_COMPATIBLE_POLLINIZERS"
+   },
+   {
+    "attributeName": "conservation_status",
+    "attributeCategory": "Passport",
+    "attributePUI": null,
+    "attributeDescription": "Conservation status as stated by the source.",
+    "attributeDbId": "ATTR_CONSERVATION_STATUS"
+   },
+   {
+    "attributeName": "mean_yield_kg_per_tree",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_MEAN_YIELD_KG_PER_TREE"
+   },
+   {
+    "attributeName": "mean_fancy_grade_kg_per_tree",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Crop Ontology CO_333 candidate; term not yet matched.",
+    "attributeDbId": "ATTR_MEAN_FANCY_GRADE_KG_PER_TREE"
+   },
+   {
+    "attributeName": "rootstock_series",
+    "attributeCategory": "Passport",
+    "attributePUI": null,
+    "attributeDescription": "Clonal rootstock series, e.g. Malling-Merton.",
+    "attributeDbId": "ATTR_ROOTSTOCK_SERIES"
+   },
+   {
+    "attributeName": "tree_size_pct_of_standard",
+    "attributeCategory": "Morphological",
+    "attributePUI": null,
+    "attributeDescription": "Mature tree size as a percentage of a seedling standard.",
+    "attributeDbId": "ATTR_TREE_SIZE_PCT_OF_STANDARD"
+   },
+   {
+    "attributeName": "recommended_for",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Context the source recommends this rootstock for.",
+    "attributeDbId": "ATTR_RECOMMENDED_FOR"
+   },
+   {
+    "attributeName": "structural_constraints",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Brittle roots, trellis dependence, snow-load failure. Empty: no source held.",
+    "attributeDbId": "ATTR_STRUCTURAL_CONSTRAINTS"
+   },
+   {
+    "attributeName": "hydrological_constraints",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Waterlogging and saturated-clay tolerance. Empty: no source held.",
+    "attributeDbId": "ATTR_HYDROLOGICAL_CONSTRAINTS"
+   },
+   {
+    "attributeName": "reaction_apple_scab",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/VENTIN",
+    "attributeDescription": "Host reaction to Venturia inaequalis. EPPO code VENTIN.",
+    "attributeDbId": "ATTR_REACTION_APPLE_SCAB"
+   },
+   {
+    "attributeName": "reaction_alternaria_leaf_blotch",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/ALTEMA",
+    "attributeDescription": "Host reaction to Alternaria mali. EPPO code ALTEMA.",
+    "attributeDbId": "ATTR_REACTION_ALTERNARIA_LEAF_BLOTCH"
+   },
+   {
+    "attributeName": "reaction_marssonina_blotch",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/DIPCML",
+    "attributeDescription": "Host reaction to Diplocarpon coronariae. EPPO code DIPCML.",
+    "attributeDbId": "ATTR_REACTION_MARSSONINA_BLOTCH"
+   },
+   {
+    "attributeName": "reaction_powdery_mildew",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/PODOLE",
+    "attributeDescription": "Host reaction to Podosphaera leucotricha. EPPO code PODOLE.",
+    "attributeDbId": "ATTR_REACTION_POWDERY_MILDEW"
+   },
+   {
+    "attributeName": "reaction_collar_rot",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/PHYTCC",
+    "attributeDescription": "Host reaction to Phytophthora cactorum. EPPO code PHYTCC.",
+    "attributeDbId": "ATTR_REACTION_COLLAR_ROT"
+   },
+   {
+    "attributeName": "reaction_crown_gall",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/AGRBTU",
+    "attributeDescription": "Host reaction to Agrobacterium tumefaciens. EPPO code AGRBTU.",
+    "attributeDbId": "ATTR_REACTION_CROWN_GALL"
+   },
+   {
+    "attributeName": "reaction_crown_rot",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": null,
+    "attributeDescription": "Host reaction to Phytophthora spp.. EPPO code not yet verified.",
+    "attributeDbId": "ATTR_REACTION_CROWN_ROT"
+   },
+   {
+    "attributeName": "reaction_fire_blight",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/ERWIAM",
+    "attributeDescription": "Host reaction to Erwinia amylovora. EPPO code ERWIAM.",
+    "attributeDbId": "ATTR_REACTION_FIRE_BLIGHT"
+   },
+   {
+    "attributeName": "reaction_white_root_rot",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/ROSLNE",
+    "attributeDescription": "Host reaction to Dematophora necatrix. EPPO code ROSLNE.",
+    "attributeDbId": "ATTR_REACTION_WHITE_ROOT_ROT"
+   },
+   {
+    "attributeName": "reaction_woolly_aphid",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": "https://gd.eppo.int/taxon/ERISLA",
+    "attributeDescription": "Host reaction to Eriosoma lanigerum. EPPO code ERISLA.",
+    "attributeDbId": "ATTR_REACTION_WOOLLY_APHID"
+   },
+   {
+    "attributeName": "precocity",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_PRECOCITY"
+   },
+   {
+    "attributeName": "root_system",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_ROOT_SYSTEM"
+   },
+   {
+    "attributeName": "anchorage",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_ANCHORAGE"
+   },
+   {
+    "attributeName": "requires_support",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_REQUIRES_SUPPORT"
+   },
+   {
+    "attributeName": "requires_assured_irrigation",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_REQUIRES_ASSURED_IRRIGATION"
+   },
+   {
+    "attributeName": "burr_knots",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_BURR_KNOTS"
+   },
+   {
+    "attributeName": "suckering",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_SUCKERING"
+   },
+   {
+    "attributeName": "soil_adaptability",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_SOIL_ADAPTABILITY"
+   },
+   {
+    "attributeName": "white_root_rot_mortality_pct_at_10g_per_kg",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": null,
+    "attributeDescription": "Quantitative disease measurement.",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_MORTALITY_PCT_AT_10G_PER_KG"
+   },
+   {
+    "attributeName": "relative_vigour_note",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_RELATIVE_VIGOUR_NOTE"
+   },
+   {
+    "attributeName": "origin_programme",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_ORIGIN_PROGRAMME"
+   },
+   {
+    "attributeName": "propagation_ease",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_PROPAGATION_EASE"
+   },
+   {
+    "attributeName": "breeding_programme",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_BREEDING_PROGRAMME"
+   },
+   {
+    "attributeName": "productivity",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_PRODUCTIVITY"
+   },
+   {
+    "attributeName": "yield_efficiency",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_YIELD_EFFICIENCY"
+   },
+   {
+    "attributeName": "nursery_behaviour",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_NURSERY_BEHAVIOUR"
+   },
+   {
+    "attributeName": "early_orchard_vigour",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_EARLY_ORCHARD_VIGOUR"
+   },
+   {
+    "attributeName": "replant_disease_tolerance",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_REPLANT_DISEASE_TOLERANCE"
+   },
+   {
+    "attributeName": "adoption",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_ADOPTION"
+   },
+   {
+    "attributeName": "growth_habit",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_GROWTH_HABIT"
+   },
+   {
+    "attributeName": "hardiness",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_HARDINESS"
+   },
+   {
+    "attributeName": "cropping",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_CROPPING"
+   },
+   {
+    "attributeName": "high_temperature_tolerance",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_HIGH_TEMPERATURE_TOLERANCE"
+   },
+   {
+    "attributeName": "high_soil_moisture_tolerance",
+    "attributeCategory": "Agronomic",
+    "attributePUI": null,
+    "attributeDescription": "Rootstock trait as described by the source.",
+    "attributeDbId": "ATTR_HIGH_SOIL_MOISTURE_TOLERANCE"
+   },
+   {
+    "attributeName": "white_root_rot_disease_severity_pct",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": null,
+    "attributeDescription": "Quantitative disease measurement.",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_DISEASE_SEVERITY_PCT"
+   },
+   {
+    "attributeName": "white_root_rot_wilting_pct",
+    "attributeCategory": "Biotic stress",
+    "attributePUI": null,
+    "attributeDescription": "Quantitative disease measurement.",
+    "attributeDbId": "ATTR_WHITE_ROOT_ROT_WILTING_PCT"
+   }
+  ]
+ }
+}

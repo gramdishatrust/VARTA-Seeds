@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.claude/
+
+# generated surfaces -- rebuild with scripts 12, 21, 22, 23
+outputs/
+
+# build artefact
+deploy/varta-app.zip
+
+# the raster stack lives outside the repo; never commit it
+data/dem/
+data/climate_chelsa/
+data/lulc/
+data/soil/
+data/boundaries/
+*.tif
+*.vrt

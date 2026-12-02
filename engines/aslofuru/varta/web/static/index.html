@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Aslofuru Algorithm</title>
+<style>
+  :root{
+    /* Orchard green carries the identity. The three verdict colours stay
+       distinguishable from it and from each other, and none of them is ever
+       the only signal -- every one is also a word. */
+    --brand:#2f6b4f;   --brand-dark:#234f3b;  --brand-ink:#19402f;
+    --brand-tint:#eff6f1;  --brand-line:#cfe1d6;
+    --accent:#b4322f;
+
+    --ink:#15191b;
+    --body:#3d464b;
+    --muted:#687278;
+    --faint:#96a0a5;
+    --line:#e2e7e4;
+    --line-2:#edf1ee;
+    --surface:#f7faf8;
+    --paper:#fff;
+
+    --ok:#1d6b45;      --ok-bg:#e7f3ec;
+    --no:#a8302a;      --no-bg:#fbeceb;
+    --mix:#8a610f;     --mix-bg:#fdf3e0;
+    --unk:#3f5366;     --unk-bg:#edf1f5;
+
+    --r:6px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  body{margin:0;background:var(--paper);color:var(--body);
+       font:15px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Roboto,
+            "Helvetica Neue",Arial,sans-serif;
+       font-feature-settings:"tnum" 1}
+
+  /* ---------- header ---------- */
+  header{border-bottom:1px solid var(--brand-line);padding:26px 0 22px;
+         background:linear-gradient(180deg,var(--brand-tint),var(--paper))}
+  header::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;
+         background:linear-gradient(90deg,var(--brand),#5d9b78 55%,var(--accent))}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 32px}
+  header{position:relative}
+  .lang{position:absolute;top:0;right:32px;font:600 13px inherit;
+        color:var(--brand);background:var(--paper);
+        border:1px solid var(--brand-line);
+        border-radius:100px;padding:7px 16px;cursor:pointer}
+  .lang:hover{background:var(--brand-tint);color:var(--brand-dark)}
+  header h1{margin:0;font-size:25px;line-height:1.2;font-weight:680;
+            letter-spacing:-.022em;color:var(--brand-ink)}
+  header .by{margin:7px 0 0;font-size:14.5px;color:var(--ink);font-weight:550;
+            letter-spacing:-.008em}
+  header .by2{margin:4px 0 0;font-size:13px;color:var(--muted)}
+
+  /* ---------- controls ---------- */
+  .controls{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;
+            padding:26px 0 0}
+  .field label{display:block;font-size:11.5px;font-weight:600;color:var(--muted);
+        letter-spacing:.03em;margin-bottom:6px}
+  select,input{font:14.5px inherit;color:var(--ink);padding:9px 11px;
+        border:1px solid var(--line);background:var(--paper);border-radius:var(--r);
+        transition:border-color .12s,box-shadow .12s}
+  select{min-width:290px;appearance:none;padding-right:34px;
+        background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='11' height='7'><path d='M1 1l4.5 4.5L10 1' fill='none' stroke='%236b7379' stroke-width='1.6' stroke-linecap='round'/></svg>");
+        background-repeat:no-repeat;background-position:right 12px center}
+  input{width:104px}
+  select:focus,input:focus{outline:none;border-color:var(--brand);
+        box-shadow:0 0 0 3px rgba(47,107,79,.14)}
+  button{font:600 14.5px inherit;color:#fff;background:var(--brand);
+        border:1px solid var(--brand);border-radius:var(--r);padding:10px 20px;
+        cursor:pointer;transition:background .12s,border-color .12s}
+  button:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+  .hint{margin:11px 0 0;font-size:12.5px;color:var(--faint)}
+  select.sm{min-width:auto;width:100%}
+  .picker{display:grid;grid-template-columns:1fr 250px;gap:28px;
+          align-items:start;margin-top:22px}
+  @media (max-width:900px){.picker{grid-template-columns:1fr}}
+  .grid3{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:12px}
+  @media (max-width:640px){.grid3{grid-template-columns:1fr}}
+  .searchwrap{position:relative;margin-top:12px}
+  .searchwrap input{width:100%}
+  .sugg{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);
+        background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+        box-shadow:0 8px 26px rgba(16,20,24,.14);max-height:264px;overflow:auto;
+        display:none}
+  .sugg div{padding:9px 12px;cursor:pointer;font-size:14px;border-bottom:1px solid var(--line-2)}
+  .sugg div:last-child{border-bottom:none}
+  .sugg div:hover,.sugg div.on{background:var(--surface)}
+  .sugg .w{color:var(--faint);font-size:12.5px}
+  .mapbox{border:1px solid var(--line);border-radius:var(--r);padding:8px;
+          background:var(--surface)}
+  .mapbox svg{width:100%;height:auto;display:block}
+  .mapbox path{fill:#dde9e1;stroke:#fff;stroke-width:1;cursor:pointer;
+        transition:fill .12s}
+  .mapbox path:hover{fill:#c2dacd}
+  .mapbox path.sel{fill:var(--brand)}
+  .mapbox .cap{font-size:11.5px;color:var(--faint);padding:7px 3px 2px}
+  .latlon{display:flex;gap:10px;margin-top:12px}
+
+  /* ---------- site ---------- */
+  /* Explicit proportions: the land verdict is the longest string here and
+     wraps awkwardly under an even split. */
+  .site{margin-top:26px;border:1px solid var(--line);border-radius:var(--r);
+        display:grid;
+        grid-template-columns:1.2fr 1fr .9fr .7fr .9fr .9fr 1.1fr .75fr;
+        overflow:hidden}
+  @media (max-width:880px){
+    .site{grid-template-columns:repeat(2,1fr)}
+    .cell{border-bottom:1px solid var(--line-2)}
+  }
+  .cell{padding:15px 18px;border-right:1px solid var(--line-2)}
+  .cell:last-child{border-right:none}
+  .cell .k{font-size:11px;font-weight:600;color:var(--faint);letter-spacing:.04em;
+        text-transform:uppercase}
+  .cell .v{margin-top:5px;font-size:19px;font-weight:620;color:var(--ink);
+        letter-spacing:-.01em}
+  .cell .v.na{color:var(--faint);font-weight:500}
+  .cell.lead{background:var(--brand-tint)}
+  .cell.lead .v{color:var(--brand-ink)}
+
+  /* ---------- tables ---------- */
+  h2{font-size:15px;font-weight:650;color:var(--ink);letter-spacing:-.005em;
+     margin:34px 0 2px;display:flex;align-items:center;gap:9px}
+  h2::before{content:"";width:4px;height:15px;border-radius:2px;
+     background:var(--brand);flex:none}
+  h2 + .sub{font-size:13px;color:var(--faint);margin:0 0 12px}
+  table{width:100%;border-collapse:collapse}
+  th{text-align:left;font-size:11px;font-weight:650;color:var(--brand-dark);
+     letter-spacing:.045em;text-transform:uppercase;
+     padding:9px 14px;border-bottom:1px solid var(--brand-line);
+     background:var(--brand-tint)}
+  td{padding:13px 14px;border-bottom:1px solid var(--line-2);vertical-align:middle}
+  tbody tr{cursor:pointer;transition:background .1s}
+  tbody tr:hover{background:var(--brand-tint)}
+  tbody tr:hover .name{color:var(--brand-ink)}
+  .name{font-weight:600;color:var(--ink);font-size:14.5px}
+  .why{font-size:13px;color:var(--muted);line-height:1.45}
+  .pill{display:inline-block;padding:3.5px 10px;border-radius:100px;
+        font-size:12.5px;font-weight:600;letter-spacing:-.005em;white-space:nowrap}
+  .good{color:var(--ok);background:var(--ok-bg)}
+  .bad{color:var(--no);background:var(--no-bg)}
+  .mixed{color:var(--mix);background:var(--mix-bg)}
+  .unknown{color:var(--unk);background:var(--unk-bg)}
+  .chev{float:right;color:var(--faint);font-size:15px;line-height:1}
+
+  /* ---------- dialog ---------- */
+  dialog{border:none;border-radius:10px;padding:0;max-width:760px;width:92%;
+         box-shadow:0 1px 2px rgba(0,0,0,.05),0 18px 50px rgba(16,20,24,.22)}
+  dialog::backdrop{background:rgba(16,20,24,.38)}
+  .dhead{padding:22px 26px 18px;border-bottom:1px solid var(--line);position:relative}
+  .dhead h3{margin:0;font-size:19px;font-weight:640;color:var(--ink);
+            letter-spacing:-.015em}
+  .dhead p{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+  .close{position:absolute;top:16px;right:18px;background:none;border:none;
+         color:var(--faint);font-size:17px;cursor:pointer;line-height:1;padding:6px;
+         border-radius:var(--r)}
+  .close:hover{background:var(--surface);color:var(--ink)}
+  .dbody{padding:6px 26px 26px;max-height:60vh;overflow:auto}
+  .chan{margin-top:22px}
+  .chan h4{margin:0;font-size:13px;font-weight:650;color:var(--ink)}
+  .chan .desc{font-size:12.5px;color:var(--faint);margin:2px 0 10px}
+  .ev{padding:12px 14px;border:1px solid var(--line-2);border-radius:var(--r);
+      margin-bottom:8px;font-size:13.5px;color:var(--body)}
+  .ev strong{color:var(--ink)}
+  .ev em{font-style:normal;color:var(--muted)}
+  .meta{font-size:12px;color:var(--faint);margin-top:6px}
+  .grade{display:inline-block;min-width:18px;text-align:center;font-weight:700;
+         font-size:10.5px;padding:2px 6px;background:#eceeef;color:#5b636a;
+         border-radius:3px;margin-right:7px;letter-spacing:.02em}
+  .ev .claim{font-size:12.5px;color:var(--faint);margin-top:8px;
+      padding-top:8px;border-top:1px solid var(--line-2)}
+  .ev .quote{color:var(--ink);font-size:13.5px;line-height:1.5}
+  .ev .quote b{background:#fbf0c4;font-weight:inherit;padding:0 1px}
+  /* ---------- hard limits ---------- */
+  /* Kept visually apart from the site card on purpose: the weighted score and
+     the limits are two different tests and blending them on screen would
+     undo the reason for separating them in the code. */
+  .limits{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);
+      overflow:hidden}
+  .limits .lh{padding:11px 18px;background:var(--brand-tint);
+      border-bottom:1px solid var(--brand-line);font-size:12px;font-weight:650;
+      color:var(--brand-dark);letter-spacing:.03em;text-transform:uppercase}
+  .lim{display:flex;gap:14px;padding:13px 18px;align-items:baseline;
+      border-bottom:1px solid var(--line-2)}
+  .lim:last-child{border-bottom:none}
+  .lim .dot{width:8px;height:8px;border-radius:50%;flex:none;
+      transform:translateY(-1px)}
+  .lim.pass .dot{background:var(--ok)}   .lim.fail .dot{background:var(--no)}
+  .lim.marginal .dot{background:#d19b1f}  .lim.unknown .dot{background:#9fb0bd}
+  .lim.fail{background:linear-gradient(90deg,var(--no-bg),transparent 42%)}
+  .lim.marginal{background:linear-gradient(90deg,var(--mix-bg),transparent 42%)}
+  .lim .nm{font-weight:600;color:var(--ink);font-size:14px;min-width:190px}
+  .lim .tx{font-size:13.5px;color:var(--body);flex:1}
+  .lim .ru{font-size:12px;color:var(--faint);margin-top:3px}
+
+  /* ---------- weather watch ----------
+     Deliberately styled as a second block, not folded into the site card.
+     The card above is a reading of land and does not change between visits;
+     this is a reading of a forecast and is only true today. */
+  .wrow{display:flex;gap:12px;align-items:flex-end;margin:2px 0 14px;
+        flex-wrap:wrap}
+  .wrow .field{min-width:260px}
+  .wrow .field.narrow{min-width:92px}
+  .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));
+         border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+         background:var(--paper)}
+  .day{padding:10px 8px;border-right:1px solid var(--line-2);text-align:center}
+  .day:last-child{border-right:none}
+  .day .d{font-size:10.5px;font-weight:600;color:var(--faint);
+          letter-spacing:.04em;text-transform:uppercase}
+  .day .t{margin-top:5px;font-size:14.5px;font-weight:620;color:var(--ink)}
+  .day .t .lo{color:#3f7ca6;font-weight:560}
+  .day .r{margin-top:3px;font-size:11.5px;color:var(--muted)}
+  .day.hit{background:var(--no-bg);box-shadow:inset 0 -3px 0 var(--no)}
+  .day.hit .t{color:var(--no)}
+  .day.warn{background:var(--mix-bg);box-shadow:inset 0 -3px 0 #d19b1f}
+  .lim .hl{font-weight:600;color:var(--ink)}
+  .banner{margin-top:26px;padding:16px 20px;border-radius:var(--r);
+      border:1px solid var(--line)}
+  .banner{border-left:4px solid var(--line)}
+  .banner.good{background:var(--ok-bg);border-color:#cfe1d6;
+      border-left-color:var(--ok)}
+  .banner.bad{background:var(--no-bg);border-color:#efd4d2;
+      border-left-color:var(--no)}
+  .banner.mixed{background:var(--mix-bg);border-color:#ecdcbd;
+      border-left-color:#d19b1f}
+  .banner.unknown{background:var(--unk-bg);border-color:#dbe3ea;
+      border-left-color:var(--unk)}
+  .banner h3{margin:0;font-size:17px;font-weight:640;color:var(--ink);
+      letter-spacing:-.012em}
+  .banner p{margin:5px 0 0;font-size:13.5px;color:var(--body)}
+
+  /* ---------- catalogue facts ---------- */
+  .facts{width:100%;border-collapse:collapse;margin-top:4px}
+  .facts td{padding:9px 0;border-bottom:1px solid var(--line-2);
+      vertical-align:top;font-size:13.5px}
+  .facts td.k{width:44%;color:var(--muted);padding-right:14px}
+  .facts td.v{color:var(--ink);font-weight:550}
+  .facts td.v.na{color:var(--faint);font-weight:400;font-style:italic}
+  .facts .src{display:block;font-weight:400;font-size:11.5px;
+      color:var(--faint);margin-top:3px}
+  .cover{font-size:12.5px;color:var(--faint);margin:2px 0 0}
+
+  /* ---------- the note where the page images used to be ---------- */
+  .gone{margin-top:26px;padding:16px 18px;background:var(--surface);
+      border:1px solid var(--line-2);border-radius:var(--r)}
+  .gone h4{margin:0 0 7px;font-size:13px;font-weight:650;color:var(--ink)}
+  .gone p{margin:0 0 8px;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .gone p:last-child{margin-bottom:0}
+
+  /* ---------- wide tables ---------- */
+  /* Ten columns will not fit a phone, and squeezing them all in makes every
+     one unreadable. Scroll the table instead, with the name column pinned so
+     a reader never loses which row they are on. */
+  .scroll{overflow-x:auto;margin:0 -2px;padding-bottom:4px}
+  table.wide{min-width:1080px}
+  table.wide th,table.wide td{padding:11px 10px}
+  table.wide .fact{font-size:12.5px;color:var(--body);line-height:1.4}
+  table.wide td.name,table.wide th:first-child{position:sticky;left:0;
+      background:var(--paper);z-index:2}
+  tbody tr:hover td.name{background:var(--surface)}
+  table.wide .why{font-size:12.5px;min-width:200px}
+  table.wide .props{white-space:normal;font-size:12px;color:var(--muted);
+      min-width:230px;line-height:1.45}
+
+  /* ---------- reasons and per-plant panels ---------- */
+  /* A coloured edge, not a filled box: the reader should be able to scan for
+     the red ones without the page turning into a traffic light. */
+  .ev.good{border-left:3px solid var(--ok)}
+  .ev.bad{border-left:3px solid var(--no)}
+  .ev.mixed{border-left:3px solid #d19b1f}
+  .ev.unknown{border-left:3px solid #9fb0bd}
+  .ev.rz .quote{font-size:13.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+  .chip{font-size:12.5px;padding:4px 10px;border-radius:100px;
+        background:var(--surface);border:1px solid var(--line);
+        color:var(--muted)}
+  .chip.have{background:var(--ok-bg);border-color:#cfe1d6;color:var(--ok);
+        font-weight:600}
+  .src{display:block;font-weight:400;font-size:12px;color:var(--muted);
+       margin-top:5px;line-height:1.45;font-style:italic;
+       border-left:2px solid var(--line);padding-left:9px}
+  /* ---------- figures ----------
+     Inline SVG and nothing else: the page is served from this machine with no
+     network and no build step, so a charting library would be a dependency it
+     cannot honour. */
+  .figs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media(max-width:860px){.figs{grid-template-columns:1fr}}
+  .fig{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);
+       padding:15px 18px 12px}
+  .fig h4{margin:0;font-size:11px;font-weight:650;color:var(--brand-dark);
+       letter-spacing:.045em;text-transform:uppercase}
+  .fig .fv{margin:6px 0 2px;font-size:22px;font-weight:660;color:var(--ink);
+       letter-spacing:-.018em}
+  .fig svg{width:100%;height:auto;display:block;margin-top:6px;overflow:visible}
+  .fig .ax{font-size:10.5px;fill:var(--faint)}
+  .fig .lb{font-size:11px;fill:var(--muted)}
+  .lgd{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:11.5px;
+       color:var(--muted)}
+  .lgd span{display:inline-flex;align-items:center;gap:6px}
+  .lgd i{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .tip{position:fixed;z-index:60;pointer-events:none;display:none;
+       background:var(--ink);color:#fff;font-size:12px;line-height:1.5;
+       padding:8px 11px;border-radius:5px;
+       box-shadow:0 8px 24px rgba(0,0,0,.24);white-space:nowrap}
+  .empty{color:var(--faint);font-size:13.5px;padding:14px 0}
+  #loading{padding:46px 0;color:var(--faint);font-size:14px}
+  .pad{padding-bottom:64px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <button id="langbtn" class="lang">हिन्दी</button>
+    <h1>The Aslofuru Algorithm</h1>
+    <p class="by">Data-Backed DPG approach for Fruit Tree Cultivar–Rootstock
+      Matching</p>
+    <p class="by2">Built at IIT Delhi in collaboration with Gram Disha Trust</p>
+  </div>
+</header>
+
+<main class="wrap pad">
+  <div class="picker">
+    <div>
+      <div class="grid3">
+        <div class="field">
+          <label data-t="District" for="district">District</label>
+          <select id="district" class="sm"></select>
+        </div>
+        <div class="field">
+          <label data-t="Tehsil" for="tehsil">Tehsil</label>
+          <select id="tehsil" class="sm"></select>
+        </div>
+        <div class="field">
+          <label data-t="Village" for="village">Village</label>
+          <select id="village" class="sm"></select>
+        </div>
+      </div>
+
+      <div class="searchwrap">
+        <label data-t="Or search any village, tehsil or research site" for="q">Or search any village, tehsil or research site</label>
+        <input id="q" autocomplete="off" data-t="Start typing a name…" placeholder="Start typing a name…">
+        <div class="sugg" id="sugg"></div>
+      </div>
+
+      <div class="latlon">
+        <div class="field">
+          <label data-t="Latitude" for="lat">Latitude</label>
+          <input id="lat" value="33.6900">
+        </div>
+        <div class="field">
+          <label data-t="Longitude" for="lon">Longitude</label>
+          <input id="lon" value="75.0100">
+        </div>
+        <div class="field" style="align-self:flex-end">
+          <button id="go" data-t="Check this land">Check this land</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mapbox">
+      <div id="map"></div>
+      <div class="cap" id="mapcap">Click a district to jump to it.</div>
+    </div>
+  </div>
+
+  <div id="loading" data-t="Reading the map layers…" style="display:none">Reading the map layers…</div>
+
+  <div id="out" style="display:none">
+    <div class="banner" id="verdict"></div>
+    <div class="site" id="sitecard"></div>
+    <div class="figs" id="sitefigs"></div>
+    <div class="limits" id="limits"></div>
+
+    <h2 data-t="Weather watch">Weather watch</h2>
+    <div class="wrow">
+      <div class="field">
+        <label data-t="Variety on this plot" for="wcult">Variety on this plot</label>
+        <select id="wcult" class="sm"></select>
+      </div>
+      <div class="field">
+        <label data-t="Period" for="wwhen">Period</label>
+        <select id="wwhen" class="sm">
+          <option value="f7">Forecast — next 7 days</option>
+          <option value="f10">Forecast — next 10 days</option>
+          <option value="f14">Forecast — next 14 days</option>
+          <option value="r2026-04-01:2026-04-30">Recorded — April 2026</option>
+          <option value="r2026-05-01:2026-05-31">Recorded — May 2026</option>
+          <option value="r2026-09-01:2026-09-30">Recorded — September 2026</option>
+          <option value="r2019-11-01:2019-11-12">Recorded — November 2019</option>
+        </select>
+      </div>
+    </div>
+    <div class="fig" id="wchart"></div>
+    <div class="limits" id="walerts" style="display:none"></div>
+
+    <h2 data-t="Varieties">Varieties</h2>
+    <div class="scroll"><table class="wide"><thead><tr>
+      <th data-t="Name">Name</th><th data-t="Can you plant it here?">Can you plant it here?</th><th data-t="Why">Why</th>
+      <th data-t="Picked">Picked</th><th data-t="Keeps">Keeps</th><th data-t="Flowers">Flowers</th><th data-t="Pollinizers">Pollinizers</th>
+      <th data-t="Resists">Resists</th><th data-t="Susceptible to">Susceptible to</th><th data-t="Properties">Properties</th>
+    </tr></thead><tbody id="cult"></tbody></table></div>
+
+    <h2 data-t="Rootstocks">Rootstocks</h2>
+    <div class="scroll"><table class="wide"><thead><tr>
+      <th data-t="Name">Name</th><th data-t="Can you plant it here?">Can you plant it here?</th><th data-t="Why">Why</th>
+      <th data-t="Vigour">Vigour</th><th data-t="Tree size">Tree size</th><th data-t="Support">Support</th><th data-t="Trees per ha">Trees per ha</th>
+      <th data-t="Resists">Resists</th><th data-t="Susceptible to">Susceptible to</th><th data-t="Properties">Properties</th>
+    </tr></thead><tbody id="root"></tbody></table></div>
+
+  </div>
+</main>
+
+<dialog id="dlg">
+  <div class="dhead">
+    <button class="close" onclick="dlg.close()">✕</button>
+    <h3 id="dtitle"></h3><p id="dsub"></p>
+  </div>
+  <div class="dbody" id="dbody"></div>
+</dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+let DATA = null;
+
+// --- Hindi -----------------------------------------------------------------
+// Interface, headings and verdicts translate. Recorded values do not: they
+// are quotations from English documents, and a machine rendering of
+// "tolerant to a wide range of soil" into Hindi would be our words presented
+// as the source's. Names of varieties and rootstocks stay as published.
+const HI = {
+  "Apple Cultivar": "सेब की किस्म",
+  "District": "ज़िला", "Tehsil": "तहसील", "Village": "गाँव",
+  "Latitude": "अक्षांश", "Longitude": "देशांतर",
+  "Check this land": "यह ज़मीन जाँचें",
+  "Or search any village, tehsil or research site":
+    "या कोई गाँव, तहसील या अनुसंधान केंद्र खोजें",
+  "Start typing a name…": "नाम लिखना शुरू करें…",
+  "Reading the map layers…": "नक्शे पढ़े जा रहे हैं…",
+  "Click a district to jump to it.": "ज़िले पर क्लिक करें।",
+
+  "Weighted score": "भारित अंक", "Published weights": "प्रकाशित भार",
+  "Elevation": "ऊँचाई", "Slope": "ढलान", "Mean temp": "औसत तापमान",
+  "Rainfall": "वर्षा", "Winter chill": "सर्दी की ठंड", "Soil pH": "मिट्टी pH",
+  "Hard limits — nothing offsets these":
+    "कठोर सीमाएँ — इनकी भरपाई कुछ नहीं करता",
+
+  "Varieties": "किस्में", "Rootstocks": "मूलवृंत",
+  "Name": "नाम", "Can you plant it here?": "क्या यहाँ लगा सकते हैं?",
+  "Why": "कारण",
+  "Picked": "तुड़ाई", "Keeps": "भंडारण", "Flowers": "फूल आने का समय",
+  "Pollinizers": "परागणकर्ता", "Resists": "प्रतिरोधी",
+  "Susceptible to": "इससे ग्रस्त",
+  "Vigour": "बढ़वार", "Tree size": "पेड़ का आकार",
+  "Support": "सहारा", "Trees per ha": "पेड़ प्रति हेक्टेयर",
+
+  "Properties": "विवरण",
+  "resists it": "इसका प्रतिरोध करती है", "prone to it": "इससे ग्रस्त होती है",
+  "When": "कब", "Control": "रोकथाम", "Spray at": "छिड़काव कब",
+  "Nothing recorded either way.": "कोई जानकारी दर्ज नहीं।",
+  "Nothing recorded beyond what the table already shows.":
+    "तालिका में दिखाई गई जानकारी के अलावा कुछ दर्ज नहीं है।",
+  "nothing recorded": "कुछ दर्ज नहीं", "fields": "क्षेत्र",
+  "source": "स्रोत", "sources": "स्रोत",
+
+  "Season": "मौसम", "Origin": "उत्पत्ति", "Parentage": "वंश",
+  "Conservation status": "संरक्षण स्थिति", "Fruit size": "फल का आकार",
+  "Fruit colour": "फल का रंग", "Taste": "स्वाद", "Firmness": "कठोरता",
+  "Tree habit": "वृद्धि रूप", "Series": "श्रृंखला",
+  "Anchorage": "जड़ पकड़", "Root system": "जड़ तंत्र",
+  "How soon it bears": "कितनी जल्दी फल",
+  "Productivity": "उत्पादकता", "Yield efficiency": "उपज दक्षता",
+  "Suckering": "जड़ से कल्ले", "Burr knots": "गाँठें",
+  "Soil it will take": "उपयुक्त मिट्टी", "Waterlogging": "जलभराव",
+  "Wet soil": "गीली मिट्टी", "Hardiness": "सहनशीलता",
+  "Replant disease": "पुनर्रोपण रोग",
+  "Needs assured irrigation": "निश्चित सिंचाई चाहिए",
+  "Ease of propagation": "प्रवर्धन में आसानी",
+  "Growth habit": "वृद्धि स्वभाव", "Recommended for": "किसके लिए संस्तुत",
+  "Winter chill it needs (hours)": "आवश्यक ठंड (घंटे)",
+  "Keeps in cold storage (months)": "शीत भंडारण (माह)",
+  "Flowering group": "पुष्पन समूह", "Picking time": "तुड़ाई का समय",
+};
+
+let LANG = localStorage.getItem("varta.lang") || "en";
+const T = k => (LANG === "hi" && HI[k]) ? HI[k] : k;
+
+function applyLang(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-t]").forEach(el => {
+    const k = el.dataset.t;
+    if (el.placeholder !== undefined && el.tagName === "INPUT")
+      el.placeholder = T(k);
+    else el.textContent = T(k);
+  });
+  $("#langbtn").textContent = LANG === "hi" ? "English" : "हिन्दी";
+  try { localStorage.setItem("varta.lang", LANG); } catch (e) {}
+  if (DATA) render();
+}
+
+const esc = s => (s ?? "").toString()
+  .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+// Field names come from the scoring code; they should not reach the reader
+// as snake_case.
+const FACTOR_NAME = {
+  soil_texture:"soil texture", lulc:"land cover", elevation:"elevation",
+  temperature:"temperature", slope:"slope", rainfall:"rainfall",
+  aspect:"aspect",
+};
+const pretty = list => list
+  .map(f => FACTOR_NAME[f] || f.replace(/_/g," "))
+  .join(", ");
+
+let GAZ = null, MAP = null, SITES = [], INDEX = [];
+
+async function init(){
+  const [g, p] = await Promise.all([
+    (await fetch("/api/gazetteer")).json(),
+    (await fetch("/api/places")).json(),
+  ]);
+  GAZ = g; MAP = g.map; SITES = p.places;
+
+
+  // One flat list powers the search box: research sites first, then tehsils,
+  // then villages. Research sites matter more and there are only a few.
+  SITES.forEach(x => INDEX.push(
+    {n:x.name, lat:x.lat, lon:x.lon, where:"research site", rank:0}));
+  for (const [t, v] of Object.entries(g.tehsil_points))
+    INDEX.push({n:t, lat:v.lat, lon:v.lon,
+                where:`tehsil · ${v.district}`, rank:1});
+  for (const [d, dv] of Object.entries(g.districts))
+    for (const [t, vs] of Object.entries(dv.tehsils))
+      for (const v of vs)
+        INDEX.push({n:v.n, lat:v.lat, lon:v.lon,
+                    where:`${t} · ${d}`, rank:2, approx:v.a});
+
+  // The wet-spell rule only fires for a variety the catalogue records as
+  // susceptible to a disease rain drives, so the watch needs to know which
+  // variety is on the plot. Left unset it checks only the rules that depend
+  // on weather alone, and says so.
+  const wc = $("#wcult");
+  wc.add(new Option("— not set —", ""));
+  p.cultivars.forEach(c => wc.add(new Option(c, c)));
+  wc.onchange = rewatch;
+  $("#wwhen").onchange = rewatch;
+
+  const ds = $("#district");
+  ds.add(new Option("— select —", ""));
+  Object.keys(g.districts).forEach(d => ds.add(new Option(d, d)));
+  ds.onchange = () => { fillTehsils(); markMap(); };
+  $("#tehsil").onchange = fillVillages;
+  $("#village").onchange = () => { useVillage(); run(); };
+
+  applyLang();
+  drawMap();
+  wireSearch();
+  $("#go").onclick = run;
+  $("#langbtn").onclick = () => { LANG = LANG === "hi" ? "en" : "hi";
+                                  applyLang(); };
+  for (const id of ["lat","lon"]){
+    $("#"+id).addEventListener("keydown", e => { if (e.key === "Enter") run(); });
+    // A coordinate typed by hand is no longer the place last chosen from the
+    // list, and labelling it with that name is how a demo ends up showing
+    // one village's name over another village's numbers.
+    $("#"+id).addEventListener("input", () => { CURRENT = ""; });
+  }
+
+  ds.value = "Kulgam"; fillTehsils(); markMap();
+  run();
+}
+
+function fillTehsils(){
+  const d = $("#district").value, t = $("#tehsil");
+  t.innerHTML = "";
+  if (!d){ t.add(new Option("—","")); $("#village").innerHTML=""; return; }
+  t.add(new Option("— select —",""));
+  Object.keys(GAZ.districts[d].tehsils).forEach(x => t.add(new Option(x,x)));
+  $("#village").innerHTML = "";
+  $("#village").add(new Option("—",""));
+}
+
+function fillVillages(){
+  const d = $("#district").value, t = $("#tehsil").value, v = $("#village");
+  v.innerHTML = "";
+  if (!d || !t){ v.add(new Option("—","")); return; }
+  const list = GAZ.districts[d].tehsils[t];
+  v.add(new Option(`— ${list.length} villages —`, ""));
+  list.forEach((x,i) => v.add(new Option(x.n + (x.a ? " *" : ""), i)));
+}
+
+function useVillage(){
+  const d = $("#district").value, t = $("#tehsil").value, i = $("#village").value;
+  if (i === "") return;
+  const v = GAZ.districts[d].tehsils[t][+i];
+  setPoint(v.lat, v.lon, `${v.n}, ${t}, ${d}`);
+}
+
+function setPoint(lat, lon, label, note){
+  $("#lat").value = lat; $("#lon").value = lon;
+  CURRENT = label;
+  markMap(lat, lon);
+}
+
+let CURRENT = "Kadder, Kulgam";
+
+/* ---------- map ---------- */
+function drawMap(){
+  const m = MAP;
+  $("#map").innerHTML =
+    `<svg viewBox="0 0 ${m.width} ${m.height}" xmlns="http://www.w3.org/2000/svg">
+       ${m.districts.map(d =>
+         `<path d="${d.d}" data-name="${d.name}"><title>${d.name}</title></path>`).join("")}
+       <circle id="pin" r="4.5" fill="#7d3b32" stroke="#fff" stroke-width="1.6"
+               style="display:none"></circle>
+     </svg>`;
+  $("#map").querySelectorAll("path").forEach(p => p.onclick = () => {
+    const d = p.dataset.name;
+    $("#district").value = d; fillTehsils();
+    const c = GAZ.districts[d].centre;
+    setPoint(c[0], c[1], d + " (district centre)",
+      "District centroid — pick a tehsil and village for a real location.");
+    run();
+  });
+}
+
+function markMap(lat, lon){
+  const d = $("#district").value;
+  $("#map").querySelectorAll("path").forEach(p =>
+    p.classList.toggle("sel", p.dataset.name === d));
+  $("#mapcap").textContent = d ? d : "Click a district to jump to it.";
+  const pin = $("#pin"); if (!pin) return;
+  lat = lat ?? parseFloat($("#lat").value);
+  lon = lon ?? parseFloat($("#lon").value);
+  if (isNaN(lat) || isNaN(lon)){ pin.style.display = "none"; return; }
+  const pr = MAP.proj;
+  pin.setAttribute("cx", pr.ox + (lon - pr.minx) * pr.scale);
+  pin.setAttribute("cy", pr.oy + (pr.maxy - lat) * pr.scale);
+  pin.style.display = "block";
+}
+
+/* ---------- search ---------- */
+function wireSearch(){
+  const box = $("#q"), sug = $("#sugg");
+  let hits = [], cur = -1;
+
+  const close = () => { sug.style.display = "none"; cur = -1; };
+
+  box.oninput = () => {
+    const q = box.value.trim().toLowerCase();
+    if (q.length < 2) return close();
+    hits = INDEX
+      .filter(x => x.n.toLowerCase().includes(q))
+      .sort((a,b) => a.rank - b.rank
+            || a.n.toLowerCase().indexOf(q) - b.n.toLowerCase().indexOf(q)
+            || a.n.length - b.n.length)
+      .slice(0, 40);
+    if (!hits.length){
+      sug.innerHTML = `<div class="w" style="cursor:default">No match</div>`;
+      sug.style.display = "block"; return;
+    }
+    sug.innerHTML = hits.map((x,i) =>
+      `<div data-i="${i}">${esc(x.n)} <span class="w">— ${esc(x.where)}</span></div>`
+    ).join("");
+    sug.querySelectorAll("div[data-i]").forEach(el =>
+      el.onclick = () => choose(hits[+el.dataset.i]));
+    sug.style.display = "block";
+  };
+
+  box.onkeydown = e => {
+    if (sug.style.display !== "block") return;
+    const items = sug.querySelectorAll("div[data-i]");
+    if (e.key === "ArrowDown" || e.key === "ArrowUp"){
+      e.preventDefault();
+      cur = Math.max(0, Math.min(items.length - 1,
+            cur + (e.key === "ArrowDown" ? 1 : -1)));
+      items.forEach((el,i) => el.classList.toggle("on", i === cur));
+      items[cur].scrollIntoView({block:"nearest"});
+    } else if (e.key === "Enter"){
+      e.preventDefault();
+      choose(hits[cur < 0 ? 0 : cur]);
+    } else if (e.key === "Escape") close();
+  };
+
+  document.addEventListener("click", e => {
+    if (!e.target.closest(".searchwrap")) close();
+  });
+
+  function choose(x){
+    if (!x) return;
+    box.value = x.n; close();
+    const parts = x.where.split(" · ");
+    if (x.rank === 2){ $("#district").value = parts[1]; fillTehsils();
+                       $("#tehsil").value = parts[0]; fillVillages(); }
+    else if (x.rank === 1){ $("#district").value = parts[1]; fillTehsils(); }
+    setPoint(x.lat, x.lon, x.n);
+    run();
+  }
+}
+
+async function run(){
+  $("#out").style.display = "none";
+  $("#loading").style.display = "block";
+  const lat = $("#lat").value, lon = $("#lon").value;
+  const name = CURRENT || "Selected point";
+  const r = await fetch(
+    `/api/report?lat=${lat}&lon=${lon}&name=${encodeURIComponent(name)}`);
+  DATA = await r.json();
+  $("#loading").style.display = "none";
+  if (DATA.error){ alert(DATA.error); return; }
+  render();
+  $("#out").style.display = "block";
+  // Not awaited. The report is already on screen and comes entirely from this
+  // machine; the forecast is a separate request to a provider that may be
+  // slow or unreachable, and it must never hold up the part that cannot fail.
+  loadWatch(lat, lon, name);
+}
+
+function cell(k, v, unit = "", lead = false){
+  const na = v === null || v === undefined;
+  return `<div class="cell${lead ? " lead" : ""}"><div class="k">${k}</div>
+    <div class="v${na ? " na" : ""}">${na ? "—" : esc(v) + unit}</div></div>`;
+}
+
+function render(){
+  const s = DATA.site, v = DATA.verdict, ch = DATA.chill || {};
+
+  // The weighted score and the hard limits are two separate tests. The banner
+  // states the combined outcome; the card and the limits block below show
+  // each test on its own, so a pass on one can never look like a pass on both.
+  $("#verdict").className = "banner " + v.tone;
+  $("#verdict").innerHTML =
+    `<h3>${esc(v.headline)}</h3>${v.sub ? `<p>${esc(v.sub)}</p>` : ""}`;
+
+  // The banner already carries the words. The card carries the number, so a
+  // reader can see how close to a class boundary the plot actually sits --
+  // 2.49 and 2.51 read as different classes and are the same land.
+  const cap = s.ls === null || s.ls === undefined ? null : s.ls.toFixed(2);
+  const today = ch.today
+    ? `${ch.today.low.toLocaleString()}–${ch.today.high.toLocaleString()}`
+    : null;
+  $("#sitecard").innerHTML =
+      cell(T("Weighted score"), cap, " / 4", true)
+    + cell(T("Published weights"), s.published_ls === null ? null
+             : s.published_ls.toFixed(2), " of 4")
+    + cell(T("Elevation"), s.elevation_m, " m")
+    + cell(T("Slope"), s.slope_deg, "°")
+    + cell(T("Mean temp"), s.mean_annual_temp_c, " °C")
+    + cell(T("Rainfall"), s.annual_rainfall_mm, " mm")
+    + cell(T("Winter chill"), today, " h")
+    + cell(T("Soil pH"), s.soil_ph);
+
+  // The paragraphs that used to sit here said in prose what the two figures
+  // below now show: where this land falls on the scale, and how much chill it
+  // actually has against the requirement.
+  renderSiteFigs(s, ch, DATA.limits || []);
+
+  renderLimits(DATA.limits || [], ch);
+
+  $("#cult").innerHTML = DATA.cultivars.map((m,i) => rowHTML(m,i,"cultivars")).join("");
+  $("#root").innerHTML = DATA.rootstocks.map((m,i) => rowHTML(m,i,"rootstocks")).join("");
+  document.querySelectorAll("#cult tr,#root tr").forEach(tr =>
+    tr.onclick = () => open_(tr.dataset.group, +tr.dataset.i));
+}
+
+function renderLimits(limits, ch){
+  if (!limits.length){ $("#limits").style.display = "none"; return; }
+  $("#limits").style.display = "block";
+  $("#limits").innerHTML =
+    `<div class="lh">${T("Hard limits — nothing offsets these")}</div>` +
+    limits.map(l => `<div class="lim ${l.status}"><span class="dot"></span>
+      <span class="nm">${esc(l.name)}</span>
+      <span class="tx">${esc(l.detail)}</span></div>`).join("");
+
+}
+// ---------------------------------------------------------------------------
+// Weather watch.
+//
+// The rules live in varta/alerts.py and every limit they test is read from
+// the catalogue at run time, so nothing here holds a threshold of its own.
+// This function's whole job is to show what came back and where each figure
+// came from, including the two answers that are easy to confuse: "nothing
+// crossed a limit" and "the forecast could not be read".
+// ---------------------------------------------------------------------------
+
+//: Rules whose exceedance destroys the crop outright, as against those that
+//: make it smaller or later. The colour follows that, not the rule count.
+const SEVERE = /^(frost\.at\.bloom|hail|snow\.load\.in\.leaf)/;
+
+function srcName(f){ return String(f || "").split("/").pop(); }
+
+// --- figures ---------------------------------------------------------------
+// One shared tooltip. A chart on a page is read with a pointer, and a value a
+// reader cannot interrogate is a value they have to take on trust.
+let TIP;
+function tipFor(el, html){
+  if (!TIP){ TIP = document.createElement("div"); TIP.className = "tip";
+             document.body.appendChild(TIP); }
+  el.addEventListener("mousemove", e => {
+    TIP.innerHTML = html; TIP.style.display = "block";
+    const w = TIP.offsetWidth, x = Math.min(e.clientX + 14, innerWidth - w - 8);
+    TIP.style.left = x + "px"; TIP.style.top = (e.clientY + 16) + "px";
+  });
+  el.addEventListener("mouseleave", () => { TIP.style.display = "none"; });
+}
+function wire(root){
+  root.querySelectorAll("[data-tip]").forEach(el => tipFor(el, el.dataset.tip));
+}
+
+const TONE = {good: "var(--ok)", bad: "var(--no)",
+              mixed: "#d19b1f", unknown: "var(--unk)"};
+
+//: Where this land sits on the suitability scale, and where the source study's
+//: own weights put it. One bar carries both, because the point is whether the
+//: two agree -- printed as two numbers side by side, that is a subtraction the
+//: reader has to do themselves.
+function scoreMeter(s, tone){
+  if (s.ls == null) return "";
+  const W = 460, L = 30, R = W - 30, Y = 30, pos = v => L + (v - 1) / 3 * (R - L);
+  const col = TONE[tone] || "var(--unk)";
+  const ticks = [1, 2, 3, 4].map(t =>
+    `<line x1="${pos(t)}" y1="${Y - 9}" x2="${pos(t)}" y2="${Y + 9}"
+       stroke="var(--line)" stroke-width="1"/>
+     <text class="ax" x="${pos(t)}" y="${Y + 24}" text-anchor="middle">${t}</text>`
+  ).join("");
+  const pub = s.published_ls != null && Math.abs(s.published_ls - s.ls) > 0.005
+    ? `<circle cx="${pos(s.published_ls)}" cy="${Y}" r="6" fill="var(--paper)"
+         stroke="var(--muted)" stroke-width="2"
+         data-tip="Published weights: ${s.published_ls.toFixed(2)}<br>${
+           esc(s.published_label || "")}"/>` : "";
+  return `<div class="fig">
+    <h4>Where this land falls</h4>
+    <div class="fv" style="color:${col}">${s.ls.toFixed(2)} <span
+      style="font-size:13px;font-weight:500;color:var(--muted)">of 4 &middot; ${
+      esc(s.label || "")}</span></div>
+    <svg viewBox="0 0 ${W} 46" role="img"
+         aria-label="Suitability ${s.ls.toFixed(2)} of 4, ${esc(s.label || "")}">
+      <rect x="${L}" y="${Y - 5}" width="${R - L}" height="10" rx="5"
+            fill="var(--surface)" stroke="var(--line)"/>
+      ${ticks}
+      <text class="lb" x="${L}" y="${Y - 14}">best</text>
+      <text class="lb" x="${R}" y="${Y - 14}" text-anchor="end">worst</text>
+      ${pub}
+      <circle cx="${pos(s.ls)}" cy="${Y}" r="8" fill="${col}"
+              stroke="var(--paper)" stroke-width="2"
+              data-tip="This plot: ${s.ls.toFixed(2)} of 4"/>
+    </svg>
+    ${pub ? `<div class="lgd">
+      <span><i style="background:${col}"></i>this plot</span>
+      <span><i style="background:var(--paper);border:2px solid var(--muted)"></i>published weights</span>
+    </div>` : ""}
+  </div>`;
+}
+
+//: Chill against the requirement. The measured figure is a range from two
+//: published lapse rates, so it is drawn as a band: a single line down the
+//: middle of it would claim a precision the evidence does not have.
+function chillBar(ch, limits){
+  const t = ch && ch.today;
+  if (!t) return "";
+  const lim = (limits || []).find(l => /chill/i.test(l.name || ""));
+  const need = lim && /([\d,]+)\s*hour/i.exec(lim.rule || "")
+    ? +RegExp.$1.replace(/,/g, "") : null;
+  const top = Math.max(t.high, need || 0) * 1.25;
+  const W = 460, L = 30, R = W - 30, Y = 30, x = v => L + v / top * (R - L);
+  const ok = need == null || t.low >= need;
+  const col = ok ? "var(--ok)" : "var(--no)";
+  const mark = need == null ? "" : `
+    <line x1="${x(need)}" y1="${Y - 14}" x2="${x(need)}" y2="${Y + 10}"
+          stroke="var(--no)" stroke-width="2" stroke-dasharray="3 3"/>
+    <text class="lb" x="${x(need)}" y="${Y - 19}" text-anchor="middle"
+          fill="var(--no)">needs ${need.toLocaleString()} h</text>`;
+  return `<div class="fig">
+    <h4>Winter chill</h4>
+    <div class="fv">${t.low.toLocaleString()}–${t.high.toLocaleString()} <span
+      style="font-size:13px;font-weight:500;color:var(--muted)">hours below 7 °C
+      &middot; ${esc(t.label || "")}</span></div>
+    <svg viewBox="0 0 ${W} 46" role="img"
+         aria-label="Winter chill ${t.low} to ${t.high} hours">
+      <rect x="${L}" y="${Y - 5}" width="${R - L}" height="10" rx="5"
+            fill="var(--surface)" stroke="var(--line)"/>
+      <rect x="${x(t.low)}" y="${Y - 7}" width="${Math.max(4, x(t.high) - x(t.low))}"
+            height="14" rx="4" fill="${col}"
+            data-tip="Measured ${t.low.toLocaleString()}–${t.high.toLocaleString()} h${
+              need ? "<br>Requirement " + need.toLocaleString() + " h" : ""}"/>
+      ${mark}
+      <text class="ax" x="${L}" y="${Y + 24}">0</text>
+      <text class="ax" x="${R}" y="${Y + 24}" text-anchor="end">${
+        Math.round(top).toLocaleString()} h</text>
+    </svg>
+  </div>`;
+}
+
+function renderSiteFigs(s, ch, limits){
+  const tone = (DATA.verdict || {}).tone;
+  $("#sitefigs").innerHTML = scoreMeter(s, tone) + chillBar(ch, limits);
+  wire($("#sitefigs"));
+}
+
+//: The forecast as a picture. Two panels stacked on one shared day axis --
+//: never one panel with two scales, which would let the eye read a rainfall
+//: number off a temperature grid line.
+function weatherChart(days, hits, warns, replay){
+  if (!days.length) return "";
+  const n = days.length, W = 760, L = 38, R = W - 14;
+  const TH = 146, RH = 38, SH = 38, GAP = 24, TOP = 14;
+  const band = (R - L) / n, cx = i => L + band * (i + 0.5);
+
+  const temps = days.flatMap(d => [d.tmin_c, d.tmax_c]).filter(v => v != null);
+  let lo = Math.min(...temps, 0), hi = Math.max(...temps, 0);
+  const pad = Math.max(2, (hi - lo) * 0.12);
+  lo -= pad; hi += pad;
+  const ty = v => TOP + TH - (v - lo) / (hi - lo) * TH;
+
+  // Each panel keeps its own scale and prints its own top figure, so an
+  // empty one reads as "none", never as "small".
+  const rainOf = d => (d.rain_only_mm != null ? d.rain_only_mm : d.rain_mm) || 0;
+  const rmax = Math.max(...days.map(rainOf), 1);
+  const smax = Math.max(...days.map(d => d.snow_cm || 0), 1);
+  const RT = TOP + TH + GAP, ry = v => RT + RH - (v / rmax) * RH;
+  const ST = RT + RH + GAP, sy = v => ST + SH - (v / smax) * SH;
+  const BOT = ST + SH;
+
+  // Horizontal rules at round temperatures, and freezing picked out: below it
+  // is where every rule on this page starts to matter.
+  const step = (hi - lo) > 26 ? 10 : 5;
+  const grid = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step){
+    const zero = v === 0;
+    grid.push(`<line x1="${L}" y1="${ty(v)}" x2="${R}" y2="${ty(v)}"
+      stroke="${zero ? "#3f7ca6" : "var(--line-2)"}" stroke-width="1"
+      ${zero ? 'stroke-dasharray="4 3"' : ""}/>
+      <text class="ax" x="${L - 7}" y="${ty(v) + 3.5}" text-anchor="end"
+        ${zero ? 'fill="#3f7ca6"' : ""}>${v}°</text>`);
+  }
+
+  const bw = Math.max(3, Math.min(11, band * 0.46));
+  const bars = days.map((d, i) => {
+    if (d.tmin_c == null || d.tmax_c == null) return "";
+    const sev = hits.has(d.on), wrn = warns.has(d.on);
+    const col = sev ? "var(--no)" : wrn ? "#d19b1f" : "var(--brand)";
+    const y0 = ty(d.tmax_c), y1 = ty(d.tmin_c);
+    return `<rect x="${cx(i) - bw / 2}" y="${y0}" width="${bw}"
+      height="${Math.max(bw, y1 - y0)}" rx="${bw / 2}" fill="${col}"/>`;
+  }).join("");
+
+  const rbars = days.map((d, i) => {
+    const mm = rainOf(d);
+    if (!mm) return "";
+    return `<rect x="${cx(i) - bw / 2}" y="${ry(mm)}" width="${bw}"
+      height="${Math.max(2, RT + RH - ry(mm))}" rx="2" fill="#5d9ec4"/>`;
+  }).join("");
+
+  const sbars = days.map((d, i) => {
+    const cm = d.snow_cm || 0;
+    if (!cm) return "";
+    return `<rect x="${cx(i) - bw / 2}" y="${sy(cm)}" width="${bw}"
+      height="${Math.max(2, ST + SH - sy(cm))}" rx="2" fill="#93a7c4"/>`;
+  }).join("");
+
+  // One hover target per day, full height, so the pointer never has to find a
+  // 4px bar.
+  const hot = days.map((d, i) => {
+    const sev = hits.has(d.on), wrn = warns.has(d.on);
+    const tip = `<b>${esc(dayLabel(d.on))}</b><br>`
+      + `high ${d.tmax_c == null ? "—" : d.tmax_c.toFixed(1)} °C &middot; `
+      + `low ${d.tmin_c == null ? "—" : d.tmin_c.toFixed(1)} °C<br>`
+      + `rain ${rainOf(d).toFixed(1)} mm &middot; snow ${
+          (d.snow_cm || 0).toFixed(0)} cm`
+      + (sev ? "<br>crop at risk this day" : wrn ? "<br>warning this day" : "");
+    return `<rect x="${cx(i) - band / 2}" y="${TOP}" width="${band}"
+      height="${BOT - TOP}" fill="transparent" data-tip="${esc(tip)}"/>`;
+  }).join("");
+
+  const every = Math.max(1, Math.round(n / 10));
+  const xlab = days.map((d, i) => (i % every) ? "" :
+    `<text class="ax" x="${cx(i)}" y="${BOT + 15}"
+       text-anchor="middle">${esc(dayLabel(d.on))}</text>`).join("");
+
+  return `<div class="fig">
+    <h4>${replay ? "Recorded weather — " + esc(replay.from) + " to "
+                 + esc(replay.to) : "The next " + n + " days"}</h4>
+    <svg viewBox="0 0 ${W} ${BOT + 22}" role="img"
+         aria-label="Daily high and low temperature, rainfall and snowfall">
+      ${grid.join("")}
+      ${bars}
+      <line x1="${L}" y1="${RT + RH}" x2="${R}" y2="${RT + RH}"
+            stroke="var(--line)"/>
+      <text class="ax" x="${L - 7}" y="${RT + 8}" text-anchor="end">${
+        rmax.toFixed(0)}mm</text>
+      <text class="lb" x="${L - 7}" y="${RT + RH}" text-anchor="end">rain</text>
+      ${rbars}
+      <line x1="${L}" y1="${ST + SH}" x2="${R}" y2="${ST + SH}"
+            stroke="var(--line)"/>
+      <text class="ax" x="${L - 7}" y="${ST + 8}" text-anchor="end">${
+        smax.toFixed(0)}cm</text>
+      <text class="lb" x="${L - 7}" y="${ST + SH}" text-anchor="end">snow</text>
+      ${sbars}
+      ${xlab}
+      ${hot}
+    </svg>
+    <div class="lgd">
+      <span><i style="background:var(--brand)"></i>high to low</span>
+      <span><i style="background:#d19b1f"></i>warning</span>
+      <span><i style="background:var(--no)"></i>crop at risk</span>
+      <span><i style="background:#5d9ec4"></i>rain</span>
+      <span><i style="background:#93a7c4"></i>snow</span>
+    </div>
+  </div>`;
+}
+    function dayLabel(iso){
+  const d = new Date(iso + "T00:00:00");
+  return d.toLocaleDateString(undefined, {weekday: "short", day: "numeric"});
+}
+
+function spanLabel(a){
+  return (a.until && a.until !== a.on)
+    ? `${dayLabel(a.on)} – ${dayLabel(a.until)} · ${a.days} ${T("days")}`
+    : dayLabel(a.on);
+}
+
+function rewatch(){
+  if (!DATA) return;
+  loadWatch($("#lat").value, $("#lon").value, CURRENT || "Selected point");
+}
+
+async function loadWatch(lat, lon, name){
+  $("#wchart").innerHTML = "";
+  $("#walerts").style.display = "none";
+
+
+  // One control chooses between a forecast of n days and a replay of a past
+  // month. They are different claims, so the page labels which it is showing
+  // rather than letting a reader assume.
+  const cult = $("#wcult").value, when = $("#wwhen").value;
+  const past = when[0] === "r";
+  const [from, to] = past ? when.slice(1).split(":") : ["", ""];
+  const days = past ? "" : when.slice(1);
+
+  let d;
+  try {
+    const r = await fetch(`/api/alerts?lat=${lat}&lon=${lon}`
+      + `&name=${encodeURIComponent(name)}`
+      + (past ? `&from=${from}&to=${to}` : `&days=${days}`)
+      + (cult ? `&cultivar=${encodeURIComponent(cult)}` : ""));
+    d = await r.json();
+  } catch (e) {
+    d = {error: "forecast unavailable", detail: String(e)};
+  }
+
+  // "Could not ask" is not "nothing to report", and an empty panel would read
+  // as the second. Short, but it still says which of the two happened.
+  if (d.error){
+    $("#wchart").innerHTML = `<h4>Weather</h4>
+      <div class="fv" style="font-size:15px;color:var(--muted)">Could not reach
+        the weather service, so nothing was checked.</div>`;
+    return;
+  }
+
+  // Shade the days an alert actually covers, so the strip and the list below
+  // are visibly the same week.
+  // Shaded by severity, not by whether any alert touched the day. A cold
+  // fortnight raises a bee warning on every one of its days, and shading all
+  // fourteen the same red as the one night that kills the blossom would hide
+  // exactly the day a grower needs to see.
+  const hits = new Set(), warns = new Set();
+  (d.alerts || []).forEach(a => {
+    const into = SEVERE.test(a.rule) ? hits : warns;
+    const end = new Date((a.until || a.on) + "T00:00:00");
+    for (let t = new Date(a.on + "T00:00:00"); t <= end; t.setDate(t.getDate() + 1))
+      into.add(t.toISOString().slice(0, 10));
+  });
+
+  $("#wchart").innerHTML = weatherChart(d.forecast || [], hits, warns, d.replay);
+  wire($("#wchart"));
+
+  // Which rules were even eligible is decided by the crop calendar, not by
+  // the weather. A reader who does not know that reads silence as a failure.
+
+  $("#walerts").style.display = "block";
+  const n = (d.alerts || []).length;
+  const period = d.replay ? `${d.replay.from} → ${d.replay.to}`
+                          : `${T("Next")} ${days} ${T("days")}`;
+  const head = `${period} — ` + (n === 0
+    ? T("nothing to report")
+    : `${n} ${n === 1 ? T("warning") : T("warnings")}`);
+
+  if (!(d.alerts || []).length){
+    $("#walerts").innerHTML = `<div class="lh">${esc(head)}</div>
+      <div class="lim pass"><span class="dot"></span>
+        <span class="nm">${T("No limit crossed")}</span>
+        <span class="tx">${T("Nothing to act on in this period.")}</span>
+      </div>`;
+  } else {
+    $("#walerts").innerHTML = `<div class="lh">${esc(head)}</div>` +
+      d.alerts.map(a => `<div class="lim ${SEVERE.test(a.rule) ? "fail" : "marginal"}">
+        <span class="dot"></span>
+        <span class="nm">${esc(spanLabel(a))}</span>
+        <span class="tx"><span class="hl">${esc(a.headline)}</span><br>${esc(a.detail)}
+        </span></div>`).join("");
+  }
+
+  // check_plots reports a variety the catalogue cannot speak for. An empty
+  // disease record is not a clean one.
+  // The footnotes that stood here are gone; what the catalogue cannot speak
+  // for is already said on the warning that depends on it.
+}
+
+// ---------------------------------------------------------------------------
+// Everything below reads the catalogue JSONs. There is no research-paper
+// ledger any more: a value is shown with the rule applied to it, the JSON
+// file it is stored in, and the document and page it came from.
+// ---------------------------------------------------------------------------
+
+const KIND_LABEL = {cultivars: "variety", rootstocks: "rootstock"};
+
+// The last column used to count sources. It now carries the properties the
+// other columns did not take, so the row is the whole record and the click
+// is only for detail.
+function propsCell(m){
+  if (!m.props || !m.props.length) return T("nothing recorded");
+  return m.props.map(r => `${T(r.label)}: ${r.value}`).join(" · ");
+}
+
+// The facts a grower scans for sit in the table itself. Clicking still opens
+// everything, but nobody should have to click to compare two varieties.
+function rowHTML(m, i, group){
+  const cols = Object.values(m.cols || {})
+    .map(v => `<td class="fact">${esc(v || "—")}</td>`).join("");
+  return `<tr data-group="${group}" data-i="${i}">
+    <td class="name">${esc(m.candidate)}</td>
+    <td><span class="pill ${m.tone}">${esc(
+      LANG === "hi" && m.headline_hi ? m.headline_hi : m.headline)}</span></td>
+    <td class="why">${esc(
+      LANG === "hi" && m.why_hi ? m.why_hi : (m.sub || ""))}</td>
+    ${cols}
+    <td class="props">${esc(propsCell(m))}<span class="chev">›</span></td>
+    </tr>`;
+}
+
+function open_(group, i){
+  const m = DATA[group][i];
+  $("#dtitle").textContent = m.candidate;
+  const hd = LANG === "hi" && m.headline_hi ? m.headline_hi : m.headline;
+  const wy = LANG === "hi" && m.why_hi ? m.why_hi : m.sub;
+  $("#dsub").textContent = hd + (wy ? " — " + wy : "");
+  // Two panels only. Nothing the table already shows is repeated here, and
+  // the prose that used to explain the reasoning is gone -- the Why column
+  // says it once, which is enough.
+  const h = propsHTML(m.props) + diseasesHTML(m.diseases);
+  $("#dbody").innerHTML = h ||
+    `<p class="empty">${T("Nothing recorded beyond what the table already shows.")}</p>`;
+  $("#dlg").showModal();
+}
+
+function propsHTML(props){
+  if (!props || !props.length) return "";
+  return `<div class="chan"><h4>${T("Properties")}</h4>
+    <table class="facts">${props.map(r => `<tr>
+      <td class="k">${esc(T(r.label))}</td>
+      <td class="v">${esc(r.value)}</td></tr>`).join("")}</table></div>`;
+}
+
+// Disease is what a grower most needs on the page, so it stays -- but only
+// the entries naming this plant, and only what to do about them.
+function diseasesHTML(d){
+  if (!d) return "";
+  const rows = d.named.map(x =>
+    `<div class="ev ${x.stance === "resists" ? "good" : "bad"}">
+      <div class="quote"><b>${esc(x.name)}</b> — ${
+        x.value ? esc(x.value)
+                : (x.stance === "resists" ? T("resists it") : T("prone to it"))}${
+        x.via_group ? ` (${esc(x.via_group)})` : ""}.</div>
+      ${x.window ? `<div class="claim">${T("When")}: ${esc(x.window)}</div>` : ""}
+      ${x.cultural ? `<div class="claim">${T("Control")}: ${esc(x.cultural)}</div>` : ""}
+      ${x.monitoring ? `<div class="claim">${T("Spray at")}: ${esc(x.monitoring)}</div>` : ""}
+    </div>`).join("");
+  return `<div class="chan"><h4>${T("Disease and pests")}</h4>
+    ${rows || `<p class="empty">${T("Nothing recorded either way.")}</p>`}</div>`;
+}
+
+init();
+</script>
+</body>
+</html>
